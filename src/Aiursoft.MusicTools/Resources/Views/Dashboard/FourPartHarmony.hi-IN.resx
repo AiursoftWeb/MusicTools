@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 बार, 4/4 समय अंक।</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>चारों भाग</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>ऑडियो नहीं चला सका। पुनः प्रयास करने के लिए प्ले हार्मोनी दबाएँ।</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>ऑडियो अधिकतम 3 बार बजेगा।</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>सेटिंग्स पर वापस जाएँ</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>बीट {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>मेरे कोर्ड जाँचें</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>प्रत्येक बीट पर कॉर्ड और इन्वर्जन चुनें।</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>तुलना करें</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>सही उत्तर</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>सही उत्तर: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>सही!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>अभ्यास लोड नहीं हो सका। कृपया पुनः प्रयास करें।</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>सुर और इनवर्जन दर्ज करें</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>अभ्यास</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>चतुर्दलीय सङ्गीत अधिमान</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>सबसे ऊपरी भाग</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>सबसे ऊँचे और सबसे नीचे स्वर की पहचान करें</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>सूचनाएँ</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>सुर</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>अंतर सुनें: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>सुनें</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>चार-स्वर सामंजस्य के 3 बार सुनें और सही प्रगति की पहचान करें।</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>हर बीट पर पियानो की सबसे ऊँची और सबसे नीची धुनें सुनें, फिर वह स्कोर चुनें जो उनकी गति से मेल खाता है।</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>लोड हो रहा है...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>निचला आंतरिक भाग</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>सबसे निचला भाग</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>मुख्य स्वर</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>माप {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>माप {0}, बीट {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>माइनर स्केल</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>संगत बजाएँ</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>संकेत से पहले तान सप्तक बजाएँ</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>परीक्षा शुरू करें</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>रोकें</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>शेष समय</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>समय समाप्त!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>ऊपरी आंतरिक भाग</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>गलत!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>आपका चयन</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>9 में से {0} स्वर सही।</value>
   </data>
 
 </root>

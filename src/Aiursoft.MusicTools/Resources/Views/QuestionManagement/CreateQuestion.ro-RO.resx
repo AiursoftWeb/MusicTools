@@ -120,6 +120,9 @@
   <data name="Select Measures" xml:space="preserve">
     <value>Selectează măsuri</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>Selectați portativul</value>
+  </data>
   <data name="Selected range:" xml:space="preserve">
     <value>Interval selectat:</value>
   </data>
@@ -161,9 +164,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>Actualizează previzualizarea</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>Selectați portativul</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>Ce face ca o întrebare să fie bună?</value>

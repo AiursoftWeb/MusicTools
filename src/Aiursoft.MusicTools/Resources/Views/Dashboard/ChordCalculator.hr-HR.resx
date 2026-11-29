@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Augmented Triad" xml:space="preserve">
+    <value>Aumentirana terca</value>
+  </data>
+  <data name="Chord Selection" xml:space="preserve">
+    <value>Odabir akorda</value>
+  </data>
+  <data name="Chord Type" xml:space="preserve">
+    <value>Vrsta akorda</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>Korijen akorda</value>
+  </data>
+  <data name="Circle of Fifths" xml:space="preserve">
+    <value>Krug kvinti</value>
+  </data>
+  <data name="Degree Selector" xml:space="preserve">
+    <value>Odabir stupnja</value>
+  </data>
+  <data name="Detected Chord Info" xml:space="preserve">
+    <value>Detektirane informacije o akordu</value>
+  </data>
+  <data name="Diatonic 7th Chords" xml:space="preserve">
+    <value>Diatonički sedmopakovni akordi</value>
+  </data>
+  <data name="Diatonic Chords" xml:space="preserve">
+    <value>Dijatonski akordi</value>
+  </data>
+  <data name="Diatonic Presets" xml:space="preserve">
+    <value>Dijatonski preseti</value>
+  </data>
+  <data name="Diatonic Triads" xml:space="preserve">
+    <value>Diatoničke tercijne akorde</value>
+  </data>
+  <data name="Diminished 7th" xml:space="preserve">
+    <value>Smanjeni sedmač</value>
+  </data>
+  <data name="Diminished Triad" xml:space="preserve">
+    <value>Smanjena tercija</value>
+  </data>
+  <data name="Dominant 7th" xml:space="preserve">
+    <value>Dominantni sedmerac</value>
+  </data>
+  <data name="Half-Diminished 7th" xml:space="preserve">
+    <value>Poluminim 7.</value>
+  </data>
+  <data name="Interactive Piano" xml:space="preserve">
+    <value>Interaktivni klavir</value>
+  </data>
+  <data name="Invalid Chord" xml:space="preserve">
+    <value>Neispravan akord</value>
+  </data>
+  <data name="Major 7th" xml:space="preserve">
+    <value>Velika septima</value>
+  </data>
+  <data name="Major Triad" xml:space="preserve">
+    <value>Većinska tercijna akord</value>
+  </data>
+  <data name="Minor 7th" xml:space="preserve">
+    <value>Mantralna sedminka</value>
+  </data>
+  <data name="Minor Triad" xml:space="preserve">
+    <value>Manja trijada</value>
+  </data>
+  <data name="Mode Selector" xml:space="preserve">
+    <value>Odabir moda</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>Napevi</value>
+  </data>
+  <data name="Reset Selection" xml:space="preserve">
+    <value>Poništi odabir</value>
+  </data>
+  <data name="Rotate Left" xml:space="preserve">
+    <value>Rotiraj ulijevo</value>
+  </data>
+  <data name="Rotate Right" xml:space="preserve">
+    <value>Rotiraj udesno</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>Ove visine same po sebi ne određuju jedinstveni tonik.</value>
+  </data>
+  <data name="Tonic" xml:space="preserve">
+    <value>Tonika</value>
+  </data>
+
+</root>

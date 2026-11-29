@@ -120,6 +120,9 @@
   <data name="Select Measures" xml:space="preserve">
     <value>เลือกท่อนเพลง</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>เลือกบรรทัดห้าเส้น</value>
+  </data>
   <data name="Selected range:" xml:space="preserve">
     <value>ช่วงที่เลือก:</value>
   </data>
@@ -161,9 +164,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>อัปเดตตัวอย่าง</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>เลือกบรรทัดห้าเส้น</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>คำถามที่ดีควรเป็นอย่างไร?</value>

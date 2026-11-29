@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="+1 Note / Lvl" xml:space="preserve">
+    <value>+1 nota / razina</value>
+  </data>
+  <data name="+4 Notes / Lvl" xml:space="preserve">
+    <value>+4 note / razina</value>
+  </data>
+  <data name="+8 Notes / Lvl" xml:space="preserve">
+    <value>+8 tonova / razinu</value>
+  </data>
+  <data name="Atonal" xml:space="preserve">
+    <value>Atonalan</value>
+  </data>
+  <data name="Bronze" xml:space="preserve">
+    <value>Bronca</value>
+  </data>
+  <data name="C Major" xml:space="preserve">
+    <value>C-dur</value>
+  </data>
+  <data name="Calculation" xml:space="preserve">
+    <value>Račun</value>
+  </data>
+  <data name="Critical Health" xml:space="preserve">
+    <value>Kritično zdravlje</value>
+  </data>
+  <data name="Diamond" xml:space="preserve">
+    <value>Dijamant</value>
+  </data>
+  <data name="Diff" xml:space="preserve">
+    <value>Diff</value>
+  </data>
+  <data name="Difficulty" xml:space="preserve">
+    <value>Težina</value>
+  </data>
+  <data name="Difficulty Rating" xml:space="preserve">
+    <value>Ocjena težine</value>
+  </data>
+  <data name="Final Score" xml:space="preserve">
+    <value>Konačni rezultat</value>
+  </data>
+  <data name="Game Over" xml:space="preserve">
+    <value>Kraj igre</value>
+  </data>
+  <data name="Gold" xml:space="preserve">
+    <value>Zlato</value>
+  </data>
+  <data name="Grandmaster" xml:space="preserve">
+    <value>Veli</value>
+  </data>
+  <data name="Hard" xml:space="preserve">
+    <value>Teško</value>
+  </data>
+  <data name="Intermediate" xml:space="preserve">
+    <value>Srednji</value>
+  </data>
+  <data name="Level Reached" xml:space="preserve">
+    <value>Postignuta razina</value>
+  </data>
+  <data name="Listen to the melody, memorize it, and replay it on the piano." xml:space="preserve">
+    <value>Poslušajte melodiju, iz memorirajte je i odsvirajte je na klaviru.</value>
+  </data>
+  <data name="Melody Memory" xml:space="preserve">
+    <value>Melodijska memorija</value>
+  </data>
+  <data name="Music Style" xml:space="preserve">
+    <value>Glazbeni stil</value>
+  </data>
+  <data name="No Preview" xml:space="preserve">
+    <value>Bez pregleda</value>
+  </data>
+  <data name="No Score" xml:space="preserve">
+    <value>Bez partiture</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>Napomene</value>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>Vježbanje</value>
+  </data>
+  <data name="Preparing your melody..." xml:space="preserve">
+    <value>Pripremamo vašu melodiju...</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Pregled</value>
+  </data>
+  <data name="Progression" xml:space="preserve">
+    <value>Progresija</value>
+  </data>
+  <data name="Random Key" xml:space="preserve">
+    <value>Nasumični ton</value>
+  </data>
+  <data name="Rookie" xml:space="preserve">
+    <value>Početnik</value>
+  </data>
+  <data name="Root Note" xml:space="preserve">
+    <value>Tonika</value>
+  </data>
+  <data name="Scale" xml:space="preserve">
+    <value>Ljestvica</value>
+  </data>
+  <data name="Silver" xml:space="preserve">
+    <value>Srebro</value>
+  </data>
+  <data name="Standard (A4)" xml:space="preserve">
+    <value>Standardna (A4)</value>
+  </data>
+  <data name="Start Game" xml:space="preserve">
+    <value>Započni igru</value>
+  </data>
+  <data name="The melody could not be loaded. Please try again." xml:space="preserve">
+    <value>Melodija se nije mogla učitati. Pokušajte ponovno.</value>
+  </data>
+  <data name="Tonal melodies are medium variations of familiar tunes, with their rhythm and repeated phrases preserved." xml:space="preserve">
+    <value>Tonalne melodije su umjerene varijacije poznatih melodija, uz očuvanje ritma i ponovljenih fraza.</value>
+  </data>
+  <data name="Try Again" xml:space="preserve">
+    <value>Pokušaj ponovno</value>
+  </data>
+
+</root>

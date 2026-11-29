@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Answer Mode" xml:space="preserve">
+    <value>Način odgovaranja</value>
+  </data>
+  <data name="Bars" xml:space="preserve">
+    <value>Taktove</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
+    <value>Točno!</value>
+  </data>
+  <data name="Listen to a short melody and dictate it." xml:space="preserve">
+    <value>Poslušajte kratku melodiju i diktirajte je.</value>
+  </data>
+  <data name="Next question" xml:space="preserve">
+    <value>Sljedeće pitanje</value>
+  </data>
+  <data name="Play Melody" xml:space="preserve">
+    <value>Sviraj melodiju</value>
+  </data>
+  <data name="Short Melody Dictation" xml:space="preserve">
+    <value>Diktat kratke melodije</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Preskoči</value>
+  </data>
+  <data name="Staff Fragments" xml:space="preserve">
+    <value>Fragmenti notnog stave</value>
+  </data>
+  <data name="Standard A4" xml:space="preserve">
+    <value>Standardni A4</value>
+  </data>
+  <data name="Start Training" xml:space="preserve">
+    <value>Započni vježbanje</value>
+  </data>
+  <data name="Time Signature" xml:space="preserve">
+    <value>Taktovna oznaka</value>
+  </data>
+  <data name="Virtual Piano" xml:space="preserve">
+    <value>Virtualno klavir</value>
+  </data>
+  <data name="Virtual Piano (Visualized)" xml:space="preserve">
+    <value>Virtualni klavir (vizualizirano)</value>
+  </data>
+  <data name="Wrong. Try again!" xml:space="preserve">
+    <value>Pogrešno. Pokušaj ponovno!</value>
+  </data>
+
+</root>

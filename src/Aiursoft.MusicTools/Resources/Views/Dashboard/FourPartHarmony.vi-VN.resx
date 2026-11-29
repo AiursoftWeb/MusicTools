@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 ô nhịp, nhịp 4/4.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Cả bốn phần</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Không thể phát âm thanh. Hãy nhấn Phát Hòa Âm để thử lại.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Âm thanh phát tối đa 3 lần.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Quay lại cài đặt</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Nhịp {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Kiểm tra hợp âm của tôi</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Chọn hợp âm và đảo hợp âm ở mỗi nhịp.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>So sánh</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Câu trả lời đúng</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Đáp án đúng: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Đúng!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Không thể tải bài tập. Vui lòng thử lại.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Nhập các hợp âm và đảo</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Bài tập</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Điền nốt hòa âm bốn bè</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>Giọng cao nhất</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>Xác định nốt cao nhất và thấp nhất</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Thông tin</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Nghe sự khác biệt tại: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Lắng nghe</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>Nghe 3 ô nhịp hòa thanh 4 phần và xác định trình tự hòa âm đúng.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Nghe các nốt cao nhất và thấp nhất của đàn piano ở mỗi nhịp, sau đó chọn bản nhạc phù hợp với cách chúng chuyển động.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Đang tải...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Giọng trong thấp</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>Giọng trầm nhất</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>Khí trưởng</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Khúc {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Khúc {0}, nhịp {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Âm thứ</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Phát Hòa âm</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Phát hợp âm chủ trước câu</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Bắt đầu làm bài</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Thời gian còn lại</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Hết giờ!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Giọng trong cao</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Sai!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Lựa chọn của bạn</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>{0} trong 9 hợp âm đúng.</value>
   </data>
 
 </root>

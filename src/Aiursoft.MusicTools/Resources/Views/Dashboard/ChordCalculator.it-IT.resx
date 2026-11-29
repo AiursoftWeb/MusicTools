@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>Queste altezze da sole non permettono di determinare un’unica fondamentale.</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>Triade aumentata</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>Tipo di accordo</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>Fondamentale dell’accordo</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>Cerchio delle quinte</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>Reimposta selezione</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>Fondamentale dell’accordo</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>Ruota a sinistra</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>Ruota a destra</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>Queste altezze da sole non permettono di determinare un’unica fondamentale.</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>Tonica</value>

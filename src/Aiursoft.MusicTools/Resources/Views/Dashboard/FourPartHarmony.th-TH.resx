@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 ท่อน จังหวะ 4/4</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>ทั้งสี่ส่วน</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>ไม่สามารถเล่นเสียงได้ กดปุ่มเล่นฮาร์โมนีเพื่อลองอีกครั้ง</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>ไฟล์เสียงจะเล่นสูงสุด 3 ครั้ง</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>กลับไปที่การตั้งค่า</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>จังหวะที่ {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>ตรวจสอบคอร์ดของฉัน</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>เลือกคอร์ดและการกลับเสียงในแต่ละจังหวะ</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>เปรียบเทียบ</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>คำตอบที่ถูกต้อง</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>คำตอบที่ถูกต้อง: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>ถูกต้อง!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>ไม่สามารถโหลดแบบฝึกหัดได้ กรุณาลองใหม่อีกครั้ง</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>กรอกคอร์ดและอินเวอร์ชัน</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>แบบฝึกหัด</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>การฟังเขียนฮาร์โมนีย์สี่ส่วน</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>เสียงสูง</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>ระบุโน้ตที่สูงที่สุดและต่ำที่สุด</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>ข้อมูล</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>คีย์</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>ฟังความแตกต่างที่: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>ฟัง</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>ฟังเสียงฮาร์โมนี่ 4 ส่วนจำนวน 3 ห้องเพลง แล้วระบุลำดับคอร์ดที่ถูกต้อง</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>ฟังโน้ตเปียโนที่สูงที่สุดและต่ำที่สุดในแต่ละจังหวะ จากนั้นเลือกโน้ตที่ตรงกับลักษณะการเคลื่อนที่ของเสียง</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>กำลังโหลด...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>ส่วนในต่ำ</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>ส่วนต่ำสุด</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>บันไดเสียงเมเจอร์</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>ท่อนที่ {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>ทัก {0}, จังหวะ {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>คีย์ไมเนอร์</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>เล่นฮาร์โมนี</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>เล่นคอร์ดโทนิคก่อนท่อนเพลง</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>เริ่มทำข้อสอบ</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>หยุด</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>เวลาที่เหลือ</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>หมดเวลา!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>เสียงในตำแหน่งสูงกว่ากลาง</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>ผิด!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>คำตอบของคุณ</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>คอร์ดถูกต้อง {0} จาก 9 คอร์ด</value>
   </data>
 
 </root>

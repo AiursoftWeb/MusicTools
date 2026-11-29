@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>Disse toner alene bestemmer ikke akkordens grundtone entydigt.</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>Forhøjet akkord</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>Akkordtype</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>Akkordens grundtone</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>Cirklen af femte</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>Nulstil valg</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>Akkordens grundtone</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>Roter venstre</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>Roter højre</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>Disse toner alene bestemmer ikke akkordens grundtone entydigt.</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>Grundtone</value>

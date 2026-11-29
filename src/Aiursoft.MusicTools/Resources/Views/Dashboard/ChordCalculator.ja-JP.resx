@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>これらの音高だけでは根音を一つに特定できません。</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>増三和音</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>コード種別</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>和音の根音</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>五度圏</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>選択をリセット</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>和音の根音</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>左へ回転</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>右へ回転</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>これらの音高だけでは根音を一つに特定できません。</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>トニック</value>

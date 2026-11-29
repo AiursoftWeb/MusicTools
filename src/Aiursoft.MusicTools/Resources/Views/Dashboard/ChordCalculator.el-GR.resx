@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>Οι φθόγγοι αυτοί από μόνοι τους δεν καθορίζουν μονοσήμαντα τη θεμέλιο της συγχορδίας.</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>Αυξημένη Τρίδα</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>Τύπος Συμφωνίας</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>Θεμέλιος της συγχορδίας</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>Κύκλος των Πέντε</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>Επαναφορά επιλογής</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>Θεμέλιος της συγχορδίας</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>Περιστροφή Αριστερά</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>Περιστροφή δεξιά</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>Οι φθόγγοι αυτοί από μόνοι τους δεν καθορίζουν μονοσήμαντα τη θεμέλιο της συγχορδίας.</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>Τονική</value>

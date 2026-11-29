@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
+    <value>&apos;Vidjeti&apos; jezik glazbe</value>
+  </data>
+  <data name="100% Free &amp; Open Source" xml:space="preserve">
+    <value>100% besplatno i otvorenog koda</value>
+  </data>
+  <data name="Connecting Everything" xml:space="preserve">
+    <value>Povezivanje svega</value>
+  </data>
+  <data name="Deconstructing the 12-Tone System" xml:space="preserve">
+    <value>Razlaganje 12-tonskog sustava</value>
+  </data>
+  <data name="Explore Major" xml:space="preserve">
+    <value>Istraži Dur</value>
+  </data>
+  <data name="Explore Minor" xml:space="preserve">
+    <value>Istraži mol</value>
+  </data>
+  <data name="Keys are not isolated. The &apos;Circle of Fifths&apos; is music&apos;s compass, revealing the order of all key signatures (C -&gt; G -&gt; D...) and their harmonic relationships. It&apos;s the core blueprint for composition, arrangement, and improvisation." xml:space="preserve">
+    <value>Tonovi nisu izolirani. &apos;Krug kvinta&apos; je kompas glazbe, koji otkriva redoslijed svih tonalnih znakova (C -&gt; G -&gt; D...) i njihove harmonijske odnose. To je temeljni plan za kompoziciju, aranžman i improvizaciju.</value>
+  </data>
+  <data name="Music isn&apos;t magic; it&apos;s a brilliant combination of math, physics, and patterns. Our tool reveals these patterns:" xml:space="preserve">
+    <value>Glazba nije magija; to je brilijantna kombinacija matematike, fizike i obrazaca. Naš alat otkriva te obrasce:</value>
+  </data>
+  <data name="MusicTools is a piece of free software. We believe that music education tools should be accessible to everyone. You can find our source code on GitHub, audit it, and even host your own instance!" xml:space="preserve">
+    <value>MusicTools je besplatni softver. Vjerujemo da alati za glazbeno obrazovanje trebaju biti dostupni svima. Naš izvorni kod možete pronaći na GitHubu, pregledati ga i čak hostirati vlastitu instancu!</value>
+  </data>
+  <data name="Play a Melody Variation" xml:space="preserve">
+    <value>Sviraj varijaciju melodije</value>
+  </data>
+  <data name="Preparing your melody..." xml:space="preserve">
+    <value>Pripremamo vašu melodiju...</value>
+  </data>
+  <data name="Self Host" xml:space="preserve">
+    <value>Vlastiti hosting</value>
+  </data>
+  <data name="The Magic of the Circle of Fifths" xml:space="preserve">
+    <value>Magija kruga kvinta</value>
+  </data>
+  <data name="The melody could not be loaded. Please try again." xml:space="preserve">
+    <value>Melodija se nije mogla učitati. Pokušajte ponovno.</value>
+  </data>
+  <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
+    <value>Teorija može biti suha, ali promatranje je u akciji zabavno. Ključna vrijednost ovog alata je &apos;sinkronizacija u stvarnom vremenu&apos;. Kada odaberete novi tonalitet, Kromatski krug, Krug kvinta, tipke klavira i notni zapis trenutno se ažuriraju. Odmah ćete shvatiti zašto G dur ima samo jednu krilicu!</value>
+  </data>
+  <data name="Tonal melodies are medium variations of familiar tunes, with their rhythm and repeated phrases preserved." xml:space="preserve">
+    <value>Tonalne melodije su umjerene varijacije poznatih melodija, pri čemu se zadržavaju njihov ritam i ponavljani frazi.</value>
+  </data>
+  <data name="Tool Interface Preview" xml:space="preserve">
+    <value>Pregled sučelja alata</value>
+  </data>
+  <data name="View Source" xml:space="preserve">
+    <value>Pregled izvora</value>
+  </data>
+  <data name="Welcome to the interactive music theory tool. We help you connect the abstract concepts of music theory—the Chromatic Scale, the Circle of Fifths, and the piano keyboard—allowing you to truly &apos;see&apos; how music works." xml:space="preserve">
+    <value>Dobro došli u interaktivno alatno sredstvo za teoriju glazbe. Pomažemo vam povezati apstraktne koncepte glazbene teorije—kromatsku ljestvicu, krug kvinti i klavirsku tipkovnicu—omogućujući vam da zaista &apos;vidite&apos; kako glazba funkcionira.</value>
+  </data>
+  <data name="Whether you are a beginner student, a curious enthusiast, or an experienced producer, this tool will provide an intuitive sandbox for exploring keys, harmony, and scale structures." xml:space="preserve">
+    <value>Biste li početnik, znatiželjan entuzijast ili iskusni producent, ovaj alat pružit će vam intuitivno okruženje za istraživanje tonaliteta, harmonije i skalnih struktura.</value>
+  </data>
+  <data name="Why is an octave divided into 12 keys? Modern music is built on &apos;12-Tone Equal Temperament,&apos; a brilliant mathematical compromise that allows all keys to sound &apos;acceptable.&apos; Our Chromatic Circle makes this abstract pitch system visually intuitive." xml:space="preserve">
+    <value>Zašto je oktava podijeljena na 12 tonaliteta? Suvremena glazba temelji se na &apos;12-tonskom jednakom temperamentu&apos;, izvrsnom matematičkom kompromisu koji omogućuje da svi tonaliteti zvuče &apos;prihvatljivo&apos;. Naš kromatski krug ovaj apstraktni sustav visina tonova čini vizualno intuitivnim.</value>
+  </data>
+  <data name="Why is music designed this way?" xml:space="preserve">
+    <value>Zašto je glazba osmišljena na ovaj način?</value>
+  </data>
+
+</root>

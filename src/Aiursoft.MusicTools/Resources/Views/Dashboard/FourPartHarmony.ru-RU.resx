@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 такта, размер 4/4.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Все четыре голоса</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Не удалось воспроизвести аудио. Нажмите «Играть гармонию», чтобы повторить.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Аудио воспроизводится не более 3 раз.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Назад к настройкам</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Доля {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Проверить мои аккорды</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Выберите аккорд и его оборот на каждой доле.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Сравнить</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Правильный ответ</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Правильный ответ: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Верно!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Не удалось загрузить упражнение. Пожалуйста, попробуйте снова.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Введите аккорды и обращения</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Упражнение</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Слушание четырехголосной гармонии</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>Верхний голос</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>Определите высшую и низшую ноты</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Информация</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Тональность</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Прослушайте различие на: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Прослушайте</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>Прослушайте 3 такта 4-голосной гармонии и определите правильную последовательность.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Прослушайте самые высокие и самые низкие ноты фортепиано на каждом ударе и выберите партитуру, которая соответствует их движению.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Загрузка...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Нижняя внутренняя часть</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>Низший голос</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>мажорный тон</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Такт {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Такт {0}, доля {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Минорный лад</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Играть Гармонию</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Звучание тоники перед фразой</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Начать тест</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Стоп</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Оставшееся время</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Время вышло!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Верхняя внутренняя партия</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Неправильно!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Ваш выбор</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>Верно {0} из 9 аккордов.</value>
   </data>
 
 </root>

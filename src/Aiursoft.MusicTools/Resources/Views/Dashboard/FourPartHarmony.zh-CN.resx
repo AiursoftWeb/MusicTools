@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="{0} of 9 chords correct." xml:space="preserve">
-    <value>{0}/9 个和弦正确。</value>
-  </data>
-  <data name="1 minute time limit per question." xml:space="preserve">
+      <data name="1 minute time limit per question." xml:space="preserve">
     <value>每题限时1分钟。</value>
   </data>
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
@@ -155,6 +152,9 @@
   </data>
   <data name="Your choice" xml:space="preserve">
     <value>你的选择</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>{0}/9 个和弦正确。</value>
   </data>
 
 </root>

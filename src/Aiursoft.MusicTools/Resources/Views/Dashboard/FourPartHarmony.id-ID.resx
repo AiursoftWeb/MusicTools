@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 bar, waktu 4/4.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Semua empat bagian</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Audio tidak dapat diputar. Tekan Play Harmony untuk mencoba lagi.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Audio diputar maksimal 3 kali.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Kembali ke pengaturan</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Beat {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Periksa akor saya</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Pilih kord dan inversi pada setiap ketukan.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Bandingkan</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Jawaban benar</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Jawaban benar: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Benar!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Latihan tidak dapat dimuat. Silakan coba lagi.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Masukkan akor dan inversinya</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Latihan</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Diktat Harmoni Empat Bagian</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>Bagian tertinggi</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>Identifikasi nada tertinggi dan terendah</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Informasi</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Tangga Nada</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Dengarkan perbedaannya di: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Dengarkan</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>Dengarkan 3 birama harmoni empat bagian dan identifikasi progresi yang benar.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Dengarkan nada piano tertinggi dan terendah pada setiap ketukan, lalu pilih partitur yang sesuai dengan cara nada-nada tersebut bergerak.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Memuat...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Bagian dalam bawah</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>Bagian terendah</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>Nada Mayor</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Biro {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Bait {0}, ketukan {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Tangga Nada Minor</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Putar Harmoni</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Bunyikan akor tonik sebelum frasa</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Mulai Ujian</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Berhenti</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Sisa waktu</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Waktu habis!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Bagian dalam atas</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Salah!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Pilihan Anda</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>{0} dari 9 kord benar.</value>
   </data>
 
 </root>

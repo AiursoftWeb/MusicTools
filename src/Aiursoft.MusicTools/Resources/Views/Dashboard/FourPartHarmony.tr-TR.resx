@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 ölçü, 4/4 ritim.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Dört bölümün tamamı</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Ses çalınamadı. Tekrar denemek için Harmony&apos;yi Oynat&apos;a basın.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Ses en fazla 3 kez çalar.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Ayarlara Dön</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Vuruş {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Akorlarımı kontrol et</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Her vuruşta akor ve çevirmeyi seçin.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Karşılaştır</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Doğru cevap</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Doğru cevap: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Doğru!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Alıştırma yüklenemedi. Lütfen tekrar deneyin.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Akortları ve ters çevirmeleri girin</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Alıştırma</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Dört Bölümlü Harmoni Diktasyonu</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>En yüksek ses</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>En yüksek ve en düşük notaları belirleyin</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Bilgi</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Ton</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Farkı şu noktada dinleyin: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Dinle</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>4 sesli harmoninin 3 ölçüsünü dinleyin ve doğru akor dizilimini belirleyin.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Her vuruştaki en yüksek ve en düşük piyano notalarını dinleyin, ardından bunların nasıl hareket ettiğine uyan notayı seçin.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Yükleniyor...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Düşük iç ses</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>En düşük ses</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>Uyandırma Anahtar</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Ölçü {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Ölçü {0}, vuruş {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Minör Ton</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Uyumlu Parça Çal</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Frazdan önce tonik akorunu çal</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Sınavı Başlat</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Durdur</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Kalan süre</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Süre doldu!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Üst iç ses</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Yanlış!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Seçiminiz</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>9 akorun {0}&apos;u doğru.</value>
   </data>
 
 </root>

@@ -27,11 +27,44 @@
   <data name="All four parts" xml:space="preserve">
     <value>全部四個聲部</value>
   </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>音訊無法播放。請按「播放和聲」重試。</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>音頻最多播放 3 次。</value>
   </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>返回設定</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>拍 {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>檢查我的和弦</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>選擇每個節拍的和弦及其轉位。</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>比較</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>正確答案</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>正確答案：{0}</value>
+  </data>
   <data name="Correct!" xml:space="preserve">
     <value>正確！</value>
+  </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>無法載入練習。請再試一次。</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>輸入和弦及其轉位</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>練習</value>
   </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>四部和聲聽寫</value>
@@ -44,6 +77,15 @@
   </data>
   <data name="Information" xml:space="preserve">
     <value>資料</value>
+  </data>
+  <data name="Key" xml:space="preserve">
+    <value>調性</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>聽聽 {0} 處嘅分別</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>聆聽</value>
   </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>聆聽3小節的四部和聲，並選出正確的和弦進行。</value>
@@ -63,6 +105,12 @@
   <data name="Major Key" xml:space="preserve">
     <value>大調</value>
   </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>第 {0} 小節</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>第 {0} 小節，第 {1} 拍</value>
+  </data>
   <data name="Minor Key" xml:space="preserve">
     <value>小調</value>
   </data>
@@ -81,8 +129,17 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>播放和聲</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>在樂句前播放主和弦</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>開始考試</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>剩餘時間</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>時間到！</value>
@@ -92,6 +149,12 @@
   </data>
   <data name="Wrong!" xml:space="preserve">
     <value>錯誤！</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>你嘅選擇</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>9 個和弦中有 {0} 個正確。</value>
   </data>
 
 </root>

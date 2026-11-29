@@ -120,6 +120,9 @@
   <data name="Select Measures" xml:space="preserve">
     <value>Chọn ô nhịp</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>Chọn khuông nhạc</value>
+  </data>
   <data name="Selected range:" xml:space="preserve">
     <value>Phạm vi đã chọn:</value>
   </data>
@@ -161,9 +164,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>Cập nhật bản xem trước</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>Chọn khuông nhạc</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>Điều gì tạo nên một câu hỏi hay?</value>

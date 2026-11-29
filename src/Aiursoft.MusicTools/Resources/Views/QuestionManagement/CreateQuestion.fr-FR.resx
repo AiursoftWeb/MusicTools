@@ -120,6 +120,9 @@
   <data name="Select Measures" xml:space="preserve">
     <value>Sélectionner les mesures</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>Choisir une portée</value>
+  </data>
   <data name="Selected range:" xml:space="preserve">
     <value>Gamme sélectionnée :</value>
   </data>
@@ -161,9 +164,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>Actualiser l’aperçu</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>Choisir une portée</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>Qu’est-ce qui fait une bonne question ?</value>

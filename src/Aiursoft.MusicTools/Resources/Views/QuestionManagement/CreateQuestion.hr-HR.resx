@@ -96,6 +96,9 @@
   <data name="Rhythm: one adjacent pair, same pitches" xml:space="preserve">
     <value>Ritam: jedan susjedni par, iste visine</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>Odaberite crtovlje</value>
+  </data>
   <data name="Shared listening guidance" xml:space="preserve">
     <value>Zajedničke smjernice za slušanje</value>
   </data>
@@ -128,9 +131,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>Ažuriraj pregled</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>Odaberite crtovlje</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>Što čini dobro pitanje?</value>
