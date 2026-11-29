@@ -99,9 +99,6 @@
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Dezvoltați exclusiv în UTC, în timp ce sistemul convertește și afișează automat datele în fereastra de timp locală a utilizatorului.</value>
   </data>
-  <data name="Listen to the piano and match the highest and lowest notes to a score, or identify the chords and their inversions." xml:space="preserve">
-    <value>Ascultă pianul și alege partitura care corespunde notelor celor mai înalte și celor mai joase sau identifică acordurile și răsturnările lor.</value>
-  </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
     <value>Dockerizat pentru o implementare ușoară</value>
   </data>
@@ -155,6 +152,9 @@
   </data>
   <data name="Listen to a short melody and dictate it on the piano or staff." xml:space="preserve">
     <value>Ascultați o melodie scurtă și dictați-o la pian sau pe portativ.</value>
+  </data>
+  <data name="Listen to the piano and match the highest and lowest notes to a score, or identify the chords and their inversions." xml:space="preserve">
+    <value>Ascultă pianul și alege partitura care corespunde notelor celor mai înalte și celor mai joase sau identifică acordurile și răsturnările lor.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
     <value>Calculatoarele pentru tonalități majore</value>

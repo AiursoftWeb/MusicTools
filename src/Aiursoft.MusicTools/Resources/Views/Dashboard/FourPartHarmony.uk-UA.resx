@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 такти, розмір 4/4.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Усі чотири голоси</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Аудіо не може відтворитися. Натисніть «Відтворити гармонію», щоб спробувати ще раз.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Аудіо відтворюється не більше 3 разів.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Повернутися до налаштувань</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Добиток {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Перевірити мої акорди</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Оберіть акорд і обернення на кожному такті.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Порівняти</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Правильна відповідь</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Правильна відповідь: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Правильно!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Не вдалося завантажити вправу. Спробуйте ще раз.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Введіть акорди та обернення</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Вправа</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Диктант чотириголосної гармонії</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>Найвища партія</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>Визначте найвищу та найнижчу ноти</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Інформація</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Тональність</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Прослухайте різницю на: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Слухайте</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>Прослухайте 3 такти чотириголосної гармонії та визначте правильний лад.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Прослухайте найвищі та найнижчі ноти фортепіано на кожному ударі, а потім оберіть нотацію, яка відповідає їхньому русу.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Завантаження...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Нижній внутрішній голос</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>Найнижча партія</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>Тональність мажор</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Такт {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Такт {0}, доля {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Мінорна тональність</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Грати Гармонію</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Відтворіть тонічний акорд перед фразою</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Розпочати тест</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Зупинити</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Залишок часу</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Час вийшов!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Верхній внутрішній голос</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Неправильно!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Ваш вибір</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>{0} з 9 акордів правильних.</value>
   </data>
 
 </root>

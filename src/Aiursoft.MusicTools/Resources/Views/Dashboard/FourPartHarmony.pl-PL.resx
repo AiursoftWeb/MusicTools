@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 taktów, rytm 4/4.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Wszystkie cztery głosy</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Nie można odtworzyć audio. Naciśnij Odtwórz Harmonię, aby spróbować ponownie.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Dźwięk odtwarzany jest max. 3 razy.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Wróć do ustawień</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Bicie {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Sprawdź moje akordy</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Wybierz akord i jego odwrócenie w każdym bicie.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Porównaj</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Poprawna odpowiedź</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Poprawna odpowiedź: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Dobrze!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Nie udało się załadować ćwiczenia. Spróbuj ponownie.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Wpisz akordy i odwrócenia</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Ćwiczenie</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Słuchanie czterościeżkowej harmonii</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>Najwyższy głos</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>Zidentyfikuj najwyższy i najniższy dźwięk</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Informacje</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Tonacja</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Posłuchaj różnicy w: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Posłuchaj</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>Posłuchaj 3 taktów czterogłosowej harmonii i wyznacz prawidłową progresję.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Posłuchaj najwyższej i najniższej nuty fortepianu w każdym uderzeniu, a następnie wybierz zapis nutowy, który odpowiada ich ruchowi.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Ładowanie...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Nижnia część wewnętrzna</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>Najniższy głos</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>Dur</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Miar {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Takt {0}, uderzenie {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Tonacja molowa</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Odtwórz harmonię</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Zagraj akord toniki przed frazą</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Rozpocznij egzamin</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Pozostały czas</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Czas się skończył!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Wewnętrzny głos górny</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Błędnie!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Twoj wybór</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>Prawidłowe akordy: {0} z 9.</value>
   </data>
 
 </root>

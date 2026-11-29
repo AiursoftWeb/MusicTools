@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>Yalnızca bu ses yüksekliklerinden akorun kök sesi kesin olarak belirlenemez.</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>Artişör Üçlü</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>Akor Türü</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>Akorun kök sesi</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>Beşliler Çemberi</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>Seçimi Sıfırla</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>Akorun kök sesi</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>Sola Döndür</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>Sağa Döndür</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>Yalnızca bu ses yüksekliklerinden akorun kök sesi kesin olarak belirlenemez.</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>Tonik</value>

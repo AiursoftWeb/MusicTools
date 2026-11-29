@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Answer 1" xml:space="preserve">
+    <value>Odgovor 1</value>
+  </data>
+  <data name="Answer 2" xml:space="preserve">
+    <value>Odgovor 2</value>
+  </data>
+  <data name="Answer 3" xml:space="preserve">
+    <value>Odgovor 3</value>
+  </data>
+  <data name="Augmented Fifth" xml:space="preserve">
+    <value>Povišena kvinta</value>
+  </data>
+  <data name="Augmented Fourth" xml:space="preserve">
+    <value>Povećana kvarta</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
+    <value>Točno!</value>
+  </data>
+  <data name="Diminished Fifth" xml:space="preserve">
+    <value>Smanjena kvinta</value>
+  </data>
+  <data name="Major Second" xml:space="preserve">
+    <value>Veća sekunda</value>
+  </data>
+  <data name="Major Seventh" xml:space="preserve">
+    <value>Velika sedma</value>
+  </data>
+  <data name="Major Sixth" xml:space="preserve">
+    <value>Velika seksta</value>
+  </data>
+  <data name="Major Third" xml:space="preserve">
+    <value>Veća terca</value>
+  </data>
+  <data name="Minor Second" xml:space="preserve">
+    <value>Mala sekunda</value>
+  </data>
+  <data name="Minor Seventh" xml:space="preserve">
+    <value>Mala sedma</value>
+  </data>
+  <data name="Minor Sixth" xml:space="preserve">
+    <value>Malosvesta šesta</value>
+  </data>
+  <data name="Minor Third" xml:space="preserve">
+    <value>Mala terca</value>
+  </data>
+  <data name="Next question" xml:space="preserve">
+    <value>Sljedeće pitanje</value>
+  </data>
+  <data name="Perfect Fifth" xml:space="preserve">
+    <value>Čista kvinta</value>
+  </data>
+  <data name="Perfect Fourth" xml:space="preserve">
+    <value>Čista kvarta</value>
+  </data>
+  <data name="Select Answer" xml:space="preserve">
+    <value>Odaberite odgovor</value>
+  </data>
+  <data name="What is the (0) of the note above?" xml:space="preserve">
+    <value>Koji je (0) gornje note?</value>
+  </data>
+  <data name="Wrong." xml:space="preserve">
+    <value>Pogrešno.</value>
+  </data>
+
+</root>

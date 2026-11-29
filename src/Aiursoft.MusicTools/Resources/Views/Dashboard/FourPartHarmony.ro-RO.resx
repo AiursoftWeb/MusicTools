@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 măsuri, măsură 4/4.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Toate cele patru părți</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Audio nu a putut fi redat. Atingeți Play Harmony pentru a încerca din nou.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Înregistrarea audio se redă de maximum 3 ori.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Înapoi la setări</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Bătăi {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Verifică acordurile mele</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Alege acordul și inversiunea la fiecare bătaie.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Compara</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Răspuns corect</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Răspuns corect: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Corect!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Nu s-a putut încărca exercițiul. Vă rugăm să încercați din nou.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Introduceți acordurile și inversiunile</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Exercițiu</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Dictare de armonie în patru voci</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>Cea mai înaltă voce</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>Identifica cele mai înalte și cele mai joase note</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Informații</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Ton</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Ascultă diferența la: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Ascultă</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>Ascultați 3 măsuri de armonie în 4 voci și identificați progresia corectă.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Ascultă cele mai înalte și cele mai joase note de pian de pe fiecare puls, apoi alege partitura care se potrivește modului în care se mișcă.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Se încarcă...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Vocea interioară inferioară</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>Cea mai joasă parte</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>Ton major</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Măsură {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Măsură {0}, bătăi {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Clemă minoră</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Redă Armonia</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Redă acordul tonic înainte de frază</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Începe examenul</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Oprește</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Timp rămas</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Timpul a expirat!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Partea interioară superioară</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Gresit!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Alegerea dvs.</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>{0} din 9 acorduri corecte.</value>
   </data>
 
 </root>

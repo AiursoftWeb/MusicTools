@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Approximate Ratio" xml:space="preserve">
+    <value>Približni omjer</value>
+  </data>
+  <data name="Augmented Eighteenth" xml:space="preserve">
+    <value>Povećani osamnaesti</value>
+  </data>
+  <data name="Augmented Eleventh" xml:space="preserve">
+    <value>Povećana jedanaestina</value>
+  </data>
+  <data name="Augmented Fourth" xml:space="preserve">
+    <value>Povišena kvarta</value>
+  </data>
+  <data name="Click a selected key again to deselect it." xml:space="preserve">
+    <value>Ponovno kliknite odabrani tipk da biste ga poništili.</value>
+  </data>
+  <data name="Click any two keys on the piano below." xml:space="preserve">
+    <value>Kliknite na bilo koja dva tipka na klaviru ispod.</value>
+  </data>
+  <data name="Dissonance" xml:space="preserve">
+    <value>Disonancija</value>
+  </data>
+  <data name="How to Use" xml:space="preserve">
+    <value>Kako koristiti</value>
+  </data>
+  <data name="Imperfect Consonance" xml:space="preserve">
+    <value>Nesavršena konsonanca</value>
+  </data>
+  <data name="Interactive Piano" xml:space="preserve">
+    <value>Interaktivni klavir</value>
+  </data>
+  <data name="Interval Calculator" xml:space="preserve">
+    <value>Kalkulator intervala</value>
+  </data>
+  <data name="Major Fourteenth" xml:space="preserve">
+    <value>Velika četrnaesta</value>
+  </data>
+  <data name="Major Ninth" xml:space="preserve">
+    <value>Velika devetina</value>
+  </data>
+  <data name="Major Second" xml:space="preserve">
+    <value>Veća sekunda</value>
+  </data>
+  <data name="Major Seventeenth" xml:space="preserve">
+    <value>Velika sedamnaesta</value>
+  </data>
+  <data name="Major Seventh" xml:space="preserve">
+    <value>Velika sedma</value>
+  </data>
+  <data name="Major Sixteenth" xml:space="preserve">
+    <value>Većeg šestnaestog</value>
+  </data>
+  <data name="Major Sixth" xml:space="preserve">
+    <value>Veća seksta</value>
+  </data>
+  <data name="Major Tenth" xml:space="preserve">
+    <value>Velika decima</value>
+  </data>
+  <data name="Major Third" xml:space="preserve">
+    <value>Velika terca</value>
+  </data>
+  <data name="Major Thirteenth" xml:space="preserve">
+    <value>Velika trinaesterica</value>
+  </data>
+  <data name="Major Twentieth" xml:space="preserve">
+    <value>Većina dvadeseta</value>
+  </data>
+  <data name="Major Twenty-First" xml:space="preserve">
+    <value>Velika dvadesetprva</value>
+  </data>
+  <data name="Minor Fourteenth" xml:space="preserve">
+    <value>Mala četrnaesta</value>
+  </data>
+  <data name="Minor Ninth" xml:space="preserve">
+    <value>Malona devetina</value>
+  </data>
+  <data name="Minor Second" xml:space="preserve">
+    <value>Mala sekunda</value>
+  </data>
+  <data name="Minor Seventeenth" xml:space="preserve">
+    <value>Manjavi sedamnaesta</value>
+  </data>
+  <data name="Minor Seventh" xml:space="preserve">
+    <value>Malosvirska sedma</value>
+  </data>
+  <data name="Minor Sixteenth" xml:space="preserve">
+    <value>Mala šestnaestina</value>
+  </data>
+  <data name="Minor Sixth" xml:space="preserve">
+    <value>Mala šesta</value>
+  </data>
+  <data name="Minor Tenth" xml:space="preserve">
+    <value>Mala deseta</value>
+  </data>
+  <data name="Minor Third" xml:space="preserve">
+    <value>Mala terca</value>
+  </data>
+  <data name="Minor Thirteenth" xml:space="preserve">
+    <value>Mala trinaesterica</value>
+  </data>
+  <data name="Minor Twentieth" xml:space="preserve">
+    <value>Manja dvadesetina</value>
+  </data>
+  <data name="Minor Twenty-First" xml:space="preserve">
+    <value>Mala dvadesetprva</value>
+  </data>
+  <data name="Perfect Consonance" xml:space="preserve">
+    <value>Savršena konsonanca</value>
+  </data>
+  <data name="Perfect Eighteenth" xml:space="preserve">
+    <value>Čist osamnaesti</value>
+  </data>
+  <data name="Perfect Eleventh" xml:space="preserve">
+    <value>Čisti 11.</value>
+  </data>
+  <data name="Perfect Fifteenth" xml:space="preserve">
+    <value>Savršena petnaestinka</value>
+  </data>
+  <data name="Perfect Fifth" xml:space="preserve">
+    <value>Čista kvinta</value>
+  </data>
+  <data name="Perfect Fourth" xml:space="preserve">
+    <value>Čista kvarta</value>
+  </data>
+  <data name="Perfect Nineteenth" xml:space="preserve">
+    <value>Čista devetnaestina</value>
+  </data>
+  <data name="Perfect Octave" xml:space="preserve">
+    <value>Čista oktava</value>
+  </data>
+  <data name="Perfect Twelfth" xml:space="preserve">
+    <value>Savršena dvanaestina</value>
+  </data>
+  <data name="Perfect Twenty-Second" xml:space="preserve">
+    <value>Savršeni dvadeset i drugi</value>
+  </data>
+  <data name="Perfect Unison" xml:space="preserve">
+    <value>Konsonantna unisona</value>
+  </data>
+  <data name="Please input with the lower note first" xml:space="preserve">
+    <value>Unesite prvo nižu notu</value>
+  </data>
+  <data name="Precise Ratio" xml:space="preserve">
+    <value>Precizni omjer</value>
+  </data>
+  <data name="Reset Selection" xml:space="preserve">
+    <value>Poništi odabir</value>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>Rezultat</value>
+  </data>
+  <data name="Sharp Dissonance" xml:space="preserve">
+    <value>Oštra disonanca</value>
+  </data>
+  <data name="The first note you select will be the root." xml:space="preserve">
+    <value>Prva nota koju odaberete bit će temeljna nota.</value>
+  </data>
+  <data name="The interval between the two notes will be calculated and displayed." xml:space="preserve">
+    <value>Interval između dvije note bit će izračunat i prikazan.</value>
+  </data>
+  <data name="Unable to recognize note name" xml:space="preserve">
+    <value>Nije moguće prepoznati naziv note</value>
+  </data>
+  <data name="to" xml:space="preserve">
+    <value>do</value>
+  </data>
+
+</root>

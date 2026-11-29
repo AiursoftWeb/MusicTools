@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>이 음들만으로는 근음을 하나로 정할 수 없습니다.</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>증가 삼화음</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>화음 종류</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>화음의 근음</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>오른쪽의 원</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>선택 초기화</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>화음의 근음</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>왼쪽으로 회전</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>오른쪽으로 회전</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>이 음들만으로는 근음을 하나로 정할 수 없습니다.</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>근음</value>

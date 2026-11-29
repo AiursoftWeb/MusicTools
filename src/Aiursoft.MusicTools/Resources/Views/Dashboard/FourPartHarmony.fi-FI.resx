@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3 tahtia, 4/4-tahtilaji.</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>Kaikki neljä ääntä</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>Ääntä ei voitu toistaa. Paina Play Harmony -painiketta yrittääksesi uudelleen.</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Ääni toistetaan enintään 3 kertaa.</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>Takaisin asetuksiin</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>Sohju {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>Tarkista sointuni</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>Valitse akordi ja sen käänne jokaisella lyhdyn.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Vertaa</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>Oikea vastaus</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>Oikea vastaus: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>Oikein!</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>Harjoitusta ei voitu ladata. Yritä uudelleen.</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>Syötä akordit ja inversiot</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>Harjoitus</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>Neliosainen harmonian kuunteluharjoitus</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>Ylin ääni</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>Tunnista korkein ja matalin sävel</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>Tiedot</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>Sävellaji</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>Kuuntele eroa kohdassa: {0}</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>Kuuntele</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>Kuuntele 3 taktia neliosaisuutta ja määritä oikea sointukulku.</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>Kuuntele korkeimmat ja matalimmat pianon nuotit jokaisella tahtivälistä ja valitse sitten nuotinteksti, joka vastaa niiden liikettä.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Ladataan...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>Matalampi sisäosa</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>Matalin ääni</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>Durimuotokieli</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>Tahti {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>Soitto {0}, tahti {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>Molli</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>Soita Harmonia</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>Soita duurisointu ennen fraasia</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>Aloita testi</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Pysäytä</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>Jäljellä oleva aika</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>Aika loppui!</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>Yläinen sisäinen ääni</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>Väärin!</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>Valintasi</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>{0} / 9 akkordia oikein.</value>
   </data>
 
 </root>

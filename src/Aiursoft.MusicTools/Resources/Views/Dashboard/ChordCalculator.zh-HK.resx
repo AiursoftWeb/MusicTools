@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>僅憑這些音高無法唯一確定根音。</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>增三和弦</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>和弦類型</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>根音</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>五度圈</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>重置選擇</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>根音</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>向左旋轉</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>向右旋轉</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>僅憑這些音高無法唯一確定根音。</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>主音</value>

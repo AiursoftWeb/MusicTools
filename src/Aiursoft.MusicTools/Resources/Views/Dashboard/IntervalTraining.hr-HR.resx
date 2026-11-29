@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Augmented Fourth" xml:space="preserve">
+    <value>Povišena kvarta</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Točno</value>
+  </data>
+  <data name="Correct Answer" xml:space="preserve">
+    <value>Točan odgovor</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
+    <value>Točno!</value>
+  </data>
+  <data name="Dissonance" xml:space="preserve">
+    <value>Disonanca</value>
+  </data>
+  <data name="Harmonic" xml:space="preserve">
+    <value>Harmonijski</value>
+  </data>
+  <data name="I give up" xml:space="preserve">
+    <value>Odbist</value>
+  </data>
+  <data name="Imperfect Consonance" xml:space="preserve">
+    <value>Nesavršena konsonanca</value>
+  </data>
+  <data name="Interval Training" xml:space="preserve">
+    <value>Vježbanje intervala</value>
+  </data>
+  <data name="Listen to the two notes and identify the interval between them." xml:space="preserve">
+    <value>Poslušajte dva tona i prepoznajte interval između njih.</value>
+  </data>
+  <data name="Major Second" xml:space="preserve">
+    <value>Veća sekunda</value>
+  </data>
+  <data name="Major Seventh" xml:space="preserve">
+    <value>Velika sedmica</value>
+  </data>
+  <data name="Major Sixth" xml:space="preserve">
+    <value>Velika seksta</value>
+  </data>
+  <data name="Major Third" xml:space="preserve">
+    <value>Veća terca</value>
+  </data>
+  <data name="Minor Second" xml:space="preserve">
+    <value>Mala sekunda</value>
+  </data>
+  <data name="Minor Seventh" xml:space="preserve">
+    <value>Mala sedminka</value>
+  </data>
+  <data name="Minor Sixth" xml:space="preserve">
+    <value>Mala šestina</value>
+  </data>
+  <data name="Minor Third" xml:space="preserve">
+    <value>Mala terca</value>
+  </data>
+  <data name="Next Question" xml:space="preserve">
+    <value>Sljedeće pitanje</value>
+  </data>
+  <data name="Perfect Consonance" xml:space="preserve">
+    <value>Savršena konsonanca</value>
+  </data>
+  <data name="Perfect Fifth" xml:space="preserve">
+    <value>Čista kvinta</value>
+  </data>
+  <data name="Perfect Fourth" xml:space="preserve">
+    <value>Čista kvarta</value>
+  </data>
+  <data name="Play Interval" xml:space="preserve">
+    <value>Reproducir intervalo</value>
+  </data>
+  <data name="Random Start" xml:space="preserve">
+    <value>Nasumični početak</value>
+  </data>
+  <data name="Sharp Dissonance" xml:space="preserve">
+    <value>Oštra disonanca</value>
+  </data>
+  <data name="Start from C" xml:space="preserve">
+    <value>Početak od C</value>
+  </data>
+  <data name="What is the interval of the notes played?" xml:space="preserve">
+    <value>Koji je interval odsviranih nota?</value>
+  </data>
+  <data name="Wrong" xml:space="preserve">
+    <value>Pogrešno</value>
+  </data>
+  <data name="Wrong." xml:space="preserve">
+    <value>Pogrešno.</value>
+  </data>
+
+</root>

@@ -99,9 +99,6 @@
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Entwickeln Sie ausschließlich in UTC, während das System Datumsangaben automatisch in die lokale Zeitzone des Benutzers konvertiert und anzeigt.</value>
   </data>
-  <data name="Listen to the piano and match the highest and lowest notes to a score, or identify the chords and their inversions." xml:space="preserve">
-    <value>Hören Sie sich das Klavier an und ordnen Sie die höchsten und tiefsten Töne einem Notentext zu, oder identifizieren Sie die Akkorde und deren Umkehrungen.</value>
-  </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
     <value>Dockerisiert für eine einfache Bereitstellung</value>
   </data>
@@ -155,6 +152,9 @@
   </data>
   <data name="Listen to a short melody and dictate it on the piano or staff." xml:space="preserve">
     <value>Hören Sie sich eine kurze Melodie an und notieren Sie diese am Klavier oder auf dem Notensystem.</value>
+  </data>
+  <data name="Listen to the piano and match the highest and lowest notes to a score, or identify the chords and their inversions." xml:space="preserve">
+    <value>Hören Sie sich das Klavier an und ordnen Sie die höchsten und tiefsten Töne einem Notentext zu, oder identifizieren Sie die Akkorde und deren Umkehrungen.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
     <value>Großton-Rechner</value>

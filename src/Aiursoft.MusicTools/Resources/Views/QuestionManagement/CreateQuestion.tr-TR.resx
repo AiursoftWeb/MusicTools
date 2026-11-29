@@ -120,6 +120,9 @@
   <data name="Select Measures" xml:space="preserve">
     <value>Ölçüleri Seçin</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>Porte seçin</value>
+  </data>
   <data name="Selected range:" xml:space="preserve">
     <value>Seçilen aralık:</value>
   </data>
@@ -161,9 +164,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>Önizlemeyi güncelle</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>Porte seçin</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>İyi bir soruyu ne iyi yapar?</value>

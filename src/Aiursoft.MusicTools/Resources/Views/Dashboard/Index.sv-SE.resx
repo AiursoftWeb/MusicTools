@@ -99,9 +99,6 @@
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Utveckla uteslutande i UTC medan systemet automatiskt konverterar och visar datum i användarens lokala tidszon.</value>
   </data>
-  <data name="Listen to the piano and match the highest and lowest notes to a score, or identify the chords and their inversions." xml:space="preserve">
-    <value>Lyssna på pianot och välj den notbild som stämmer med de högsta och lägsta tonerna, eller identifiera ackorden och deras omvändningar.</value>
-  </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
     <value>Dockeriserat för enkel distribution</value>
   </data>
@@ -155,6 +152,9 @@
   </data>
   <data name="Listen to a short melody and dictate it on the piano or staff." xml:space="preserve">
     <value>Lyssna på en kort melodi och diktera den på pianot eller i notsystemet.</value>
+  </data>
+  <data name="Listen to the piano and match the highest and lowest notes to a score, or identify the chords and their inversions." xml:space="preserve">
+    <value>Lyssna på pianot och välj den notbild som stämmer med de högsta och lägsta tonerna, eller identifiera ackorden och deras omvändningar.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
     <value>Stor räknare</value>

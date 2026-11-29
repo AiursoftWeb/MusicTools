@@ -24,26 +24,92 @@
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
     <value>3小節、4/4拍子。</value>
   </data>
+  <data name="All four parts" xml:space="preserve">
+    <value>全4声部</value>
+  </data>
+  <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
+    <value>オーディオを再生できませんでした。「Play Harmony」を押して再試行してください。</value>
+  </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>音声は最大3回再生されます。</value>
+  </data>
+  <data name="Back to settings" xml:space="preserve">
+    <value>設定に戻る</value>
+  </data>
+  <data name="Beat {0}" xml:space="preserve">
+    <value>拍 {0}</value>
+  </data>
+  <data name="Check my chords" xml:space="preserve">
+    <value>コードを確認</value>
+  </data>
+  <data name="Choose the chord and inversion at each beat." xml:space="preserve">
+    <value>各拍で和音とその転回形を選択してください。</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>比較</value>
+  </data>
+  <data name="Correct answer" xml:space="preserve">
+    <value>正解</value>
+  </data>
+  <data name="Correct answer: {0}" xml:space="preserve">
+    <value>正解: {0}</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>正解！</value>
   </data>
+  <data name="Could not load the exercise. Please try again." xml:space="preserve">
+    <value>演習を読み込めませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="Enter the chords and inversions" xml:space="preserve">
+    <value>和音と転回を入力してください</value>
+  </data>
+  <data name="Exercise" xml:space="preserve">
+    <value>練習</value>
+  </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>四部和声聴写</value>
+  </data>
+  <data name="Highest part" xml:space="preserve">
+    <value>高声部</value>
+  </data>
+  <data name="Identify the highest and lowest notes" xml:space="preserve">
+    <value>最高音と最低音を特定する</value>
   </data>
   <data name="Information" xml:space="preserve">
     <value>情報</value>
   </data>
+  <data name="Key" xml:space="preserve">
+    <value>調</value>
+  </data>
+  <data name="Listen for the difference at: {0}" xml:space="preserve">
+    <value>{0} の違いを聞いてください。</value>
+  </data>
+  <data name="Listen to" xml:space="preserve">
+    <value>聴いて</value>
+  </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
     <value>4部和声を3小節聴き、正しい進行を選びなさい。</value>
+  </data>
+  <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
+    <value>各拍のピアノの最高音と最低音を聴き、それらの動きに合うスコアを選択してください。</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>読み込み中...</value>
   </data>
+  <data name="Lower inner part" xml:space="preserve">
+    <value>下声内声</value>
+  </data>
+  <data name="Lowest part" xml:space="preserve">
+    <value>最低声部</value>
+  </data>
   <data name="Major Key" xml:space="preserve">
     <value>長調</value>
+  </data>
+  <data name="Measure {0}" xml:space="preserve">
+    <value>小節 {0}</value>
+  </data>
+  <data name="Measure {0}, beat {1}" xml:space="preserve">
+    <value>小節 {0}、拍 {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>短調</value>
@@ -63,14 +129,32 @@
   <data name="Play Harmony" xml:space="preserve">
     <value>ハーモニーを鳴らす</value>
   </data>
+  <data name="Sound the tonic chord before the phrase" xml:space="preserve">
+    <value>フレーズの前に主和音を鳴らす</value>
+  </data>
   <data name="Start Exam" xml:space="preserve">
     <value>試験開始</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Time remaining" xml:space="preserve">
+    <value>残り時間</value>
   </data>
   <data name="Time&apos;s up!" xml:space="preserve">
     <value>時間切れ！</value>
   </data>
+  <data name="Upper inner part" xml:space="preserve">
+    <value>内声（上）</value>
+  </data>
   <data name="Wrong!" xml:space="preserve">
     <value>間違い！</value>
+  </data>
+  <data name="Your choice" xml:space="preserve">
+    <value>あなたの選択</value>
+  </data>
+  <data name="{0} of 9 chords correct." xml:space="preserve">
+    <value>9つの和声中{0}個が正解です。</value>
   </data>
 
 </root>

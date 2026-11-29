@@ -120,6 +120,9 @@
   <data name="Select Measures" xml:space="preserve">
     <value>마디 선택</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>보표 선택</value>
+  </data>
   <data name="Selected range:" xml:space="preserve">
     <value>선택 범위:</value>
   </data>
@@ -161,9 +164,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>미리보기 업데이트</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>보표 선택</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>좋은 질문은 무엇일까요?</value>

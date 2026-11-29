@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="These pitches alone do not determine a unique root." xml:space="preserve">
-    <value>Chỉ dựa vào cao độ của các nốt này thì không thể xác định duy nhất âm gốc của hợp âm.</value>
-  </data>
-  <data name="Augmented Triad" xml:space="preserve">
+      <data name="Augmented Triad" xml:space="preserve">
     <value>Hợp âm tăng</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
@@ -32,6 +29,9 @@
   </data>
   <data name="Chord Type" xml:space="preserve">
     <value>Loại hợp âm</value>
+  </data>
+  <data name="Chord root" xml:space="preserve">
+    <value>Âm gốc của hợp âm</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
     <value>Vòng tròn quãng năm</value>
@@ -93,14 +93,14 @@
   <data name="Reset Selection" xml:space="preserve">
     <value>Đặt lại lựa chọn</value>
   </data>
-  <data name="Chord root" xml:space="preserve">
-    <value>Âm gốc của hợp âm</value>
-  </data>
   <data name="Rotate Left" xml:space="preserve">
     <value>Xoay trái</value>
   </data>
   <data name="Rotate Right" xml:space="preserve">
     <value>Xoay sang phải</value>
+  </data>
+  <data name="These pitches alone do not determine a unique root." xml:space="preserve">
+    <value>Chỉ dựa vào cao độ của các nốt này thì không thể xác định duy nhất âm gốc của hợp âm.</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>Nốt chủ</value>

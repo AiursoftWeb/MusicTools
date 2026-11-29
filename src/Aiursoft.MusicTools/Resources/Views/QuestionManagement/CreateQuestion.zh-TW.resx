@@ -120,6 +120,9 @@
   <data name="Select Measures" xml:space="preserve">
     <value>選擇樂節</value>
   </data>
+  <data name="Select a musical staff" xml:space="preserve">
+    <value>選擇譜表</value>
+  </data>
   <data name="Selected range:" xml:space="preserve">
     <value>已選取範圍：</value>
   </data>
@@ -161,9 +164,6 @@
   </data>
   <data name="Update preview" xml:space="preserve">
     <value>更新預覽</value>
-  </data>
-  <data name="Select a musical staff" xml:space="preserve">
-    <value>選擇譜表</value>
   </data>
   <data name="What makes a good question?" xml:space="preserve">
     <value>什麼樣的問題才算是好問題？</value>
