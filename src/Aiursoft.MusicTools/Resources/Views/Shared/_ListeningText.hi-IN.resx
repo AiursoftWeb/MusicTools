@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>उत्तर: {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>सही!</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>छोटे संस्करण लोड हो रहे हैं…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>केवल माप स्थिति {0}, स्वरित नोट {1} की तुलना करें। लय के लिए, उस नोट और अगले नोट की तुलना करें।</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>ऑडियो तैयार किया जा रहा है…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>लक्ष्य मात्रा फिर से सुनें</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>अनुरोध विफल रहा ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>मापन स्थिति {0} चुनें</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>चयन बदल गया है। ऑडियो फिर से तैयार करें।</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>लक्ष्य माप चल रहा है — यहाँ सुनें।</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>लक्ष्य माप: {0}–{1} सेकंड। आप केवल इस माप को दोबारा चला सकते हैं।</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>रिकॉर्डिंग लोड नहीं हो सकी। नया प्रयास शुरू करें या बाद में फिर से कोशिश करें।</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>स्कोर को पार्स नहीं किया जा सका।</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>इस सत्र में {0} / {1} सही</value>
   </data>
 
 </root>

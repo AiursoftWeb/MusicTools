@@ -21,6 +21,9 @@
       <data name="Answer Mode" xml:space="preserve">
     <value>Chế độ trả lời</value>
   </data>
+  <data name="Answer {0}" xml:space="preserve">
+    <value>Câu trả lời {0}</value>
+  </data>
   <data name="Bars" xml:space="preserve">
     <value>Khúc</value>
   </data>

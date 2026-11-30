@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>Απάντηση: {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>Σωστά!</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>Φόρτωση των σύντομων εκδοχών…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>Συγκρίνετε μόνο τη θέση του μέτρου {0}, τον νотаρισμένο ήχο {1}. Για τον ρυθμό, συγκρίνετε αυτόν τον ήχο με τον επόμενο.</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Προετοιμασία ήχου…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>Επανάληψη του μέτρου-στόχου</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>Αποτυχία αιτήματος ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>Επιλέξτε θέση μέτρου {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>Η επιλογή άλλαξε. Προετοιμάστε ξανά τον ήχο.</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>Παίζει το επιλεγμένο μέτρο — ακούστε εδώ.</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>Στόχος μέτρο: {0}–{1} δευτερόλεπτα. Μπορείτε να αναπαραγάγετε μόνο αυτό το μέτρο.</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Δεν ήταν δυνατή η φόρτωση της ηχογράφησης. Ξεκινήστε μια νέα προσπάθεια ή δοκιμάστε ξανά αργότερα.</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>Δεν ήταν δυνατή η ανάλυση της παρτιτούρας.</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>{0} / {1} σωστά σε αυτή τη συνεδρία</value>
   </data>
 
 </root>

@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>Відповідь: {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>Правильно!</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>Завантаження коротких версій…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>Порівнюйте лише позицію такту {0}, нота з висотою {1}. Для ритму порівняйте цю ноту та наступну.</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Підготовка аудіо…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>Відтворити цільовий такт</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>Запит не вдалося виконати ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>Оберіть позицію такту {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>Вибір змінено. Підготуйте аудіо ще раз.</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>Цільовий такт звучить — слухайте тут.</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>Цільова тактова частина: {0}–{1} секунд. Ви можете переглянути лише цю тактову частину.</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Не вдалося завантажити запис. Почніть нову спробу або повторіть спробу пізніше.</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>Не вдалося розібрати партитуру.</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>{0} / {1} правильних у цій сесії</value>
   </data>
 
 </root>

@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>Risposta: {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>Corretto!</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>Caricamento delle versioni brevi…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>Confronta solo la posizione della misura {0}, nota con altezza {1}. Per il ritmo, confronta quella nota e la successiva.</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Preparazione dell&apos;audio…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>Ripeti la battuta di destinazione</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>Richiesta non riuscita ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>Seleziona posizione della misura {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>La selezione è cambiata. Prepara di nuovo l’audio.</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>La battuta di riferimento è in riproduzione — ascolta qui.</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>Misura target: {0}–{1} secondi. Puoi riprodurre solo questa misura.</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Impossibile caricare la registrazione. Avvia un nuovo tentativo o riprova più tardi.</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>Non è stato possibile analizzare la partitura.</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>{0} / {1} corrette in questa sessione</value>
   </data>
 
 </root>

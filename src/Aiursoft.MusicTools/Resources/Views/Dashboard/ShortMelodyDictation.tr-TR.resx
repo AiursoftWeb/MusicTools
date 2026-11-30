@@ -21,6 +21,9 @@
       <data name="Answer Mode" xml:space="preserve">
     <value>Cevap Modu</value>
   </data>
+  <data name="Answer {0}" xml:space="preserve">
+    <value>Cevap {0}</value>
+  </data>
   <data name="Bars" xml:space="preserve">
     <value>Bölüm</value>
   </data>

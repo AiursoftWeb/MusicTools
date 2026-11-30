@@ -21,6 +21,9 @@
       <data name="Answer Mode" xml:space="preserve">
     <value>Τρόπος Απάντησης</value>
   </data>
+  <data name="Answer {0}" xml:space="preserve">
+    <value>Απάντηση {0}</value>
+  </data>
   <data name="Bars" xml:space="preserve">
     <value>Μέτρα</value>
   </data>

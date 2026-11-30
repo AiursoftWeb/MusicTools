@@ -21,6 +21,9 @@
       <data name="Answer Mode" xml:space="preserve">
     <value>Режим відповіді</value>
   </data>
+  <data name="Answer {0}" xml:space="preserve">
+    <value>Відповідь {0}</value>
+  </data>
   <data name="Bars" xml:space="preserve">
     <value>Такти</value>
   </data>
