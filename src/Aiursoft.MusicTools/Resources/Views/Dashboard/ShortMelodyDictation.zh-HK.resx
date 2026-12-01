@@ -21,6 +21,9 @@
       <data name="Answer Mode" xml:space="preserve">
     <value>答題模式</value>
   </data>
+  <data name="Answer {0}" xml:space="preserve">
+    <value>答案 {0}</value>
+  </data>
   <data name="Bars" xml:space="preserve">
     <value>小節</value>
   </data>

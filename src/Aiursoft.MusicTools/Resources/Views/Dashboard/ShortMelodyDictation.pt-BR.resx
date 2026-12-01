@@ -21,6 +21,9 @@
       <data name="Answer Mode" xml:space="preserve">
     <value>Modo de Resposta</value>
   </data>
+  <data name="Answer {0}" xml:space="preserve">
+    <value>Resposta {0}</value>
+  </data>
   <data name="Bars" xml:space="preserve">
     <value>compassos</value>
   </data>

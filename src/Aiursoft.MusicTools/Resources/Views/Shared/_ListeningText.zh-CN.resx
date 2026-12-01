@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>答案：{0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>正确！</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>正在加载简短版本…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>仅比较小节位置 {0}、音高音符 {1}。对于节奏，请比较该音符及其后的下一个音符。</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>正在准备音频…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>重播目标小节</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>请求失败（{0}）</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>选择小节位置 {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>所选内容已更改。请重新准备音频。</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>目标小节正在播放——请听这里。</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>目标小节：{0}–{1} 秒。您可以仅回放此小节。</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>无法加载录音。请重新开始尝试，或稍后再试。</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>无法解析乐谱。</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>本次会话正确 {0} / {1}</value>
   </data>
 
 </root>

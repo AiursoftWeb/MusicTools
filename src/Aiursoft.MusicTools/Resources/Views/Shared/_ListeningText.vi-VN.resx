@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>Đáp án: {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>Chính xác!</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>Đang tải các phiên bản ngắn…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>Chỉ so sánh vị trí ô nhịp {0}, nốt có cao độ {1}. Đối với nhịp điệu, hãy so sánh nốt đó với nốt tiếp theo.</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Đang chuẩn bị âm thanh…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>Phát lại ô nhịp mục tiêu</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>Yêu cầu thất bại ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>Chọn vị trí ô nhịp {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>Lựa chọn đã thay đổi. Vui lòng chuẩn bị lại âm thanh.</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>Đang phát ô nhịp mục tiêu — hãy nghe tại đây.</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>Oát đích: {0}–{1} giây. Bạn có thể phát lại đúng oát này.</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Không thể tải bản ghi âm. Hãy bắt đầu lượt thử mới hoặc thử lại sau.</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>Không thể phân tích bản nhạc.</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>{0} / {1} đúng trong phiên này</value>
   </data>
 
 </root>

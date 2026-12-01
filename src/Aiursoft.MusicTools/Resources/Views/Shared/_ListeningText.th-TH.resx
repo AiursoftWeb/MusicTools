@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>คำตอบ: {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>ถูกต้อง!</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>กำลังโหลดเวอร์ชันสั้น…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>เปรียบเทียบเฉพาะตำแหน่งในท่อนที่ {0} และโน้ตที่มีระดับเสียงที่ {1} สำหรับจังหวะ ให้เปรียบเทียบโน้ตนั้นกับโน้ตถัดไป</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>กำลังเตรียมเสียง…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>เล่นซ้ำห้องเพลงเป้าหมาย</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>คำขอไม่สำเร็จ ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>เลือกตำแหน่งท่อน {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>เปลี่ยนการเลือกแล้ว โปรดเตรียมเสียงอีกครั้ง</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>กำลังเล่นท่อนเป้าหมายอยู่ — ฟังตรงนี้ได้เลย</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>จังหวะเป้าหมาย: {0}–{1} วินาที คุณสามารถเล่นจังหวะนี้ซ้ำได้เฉพาะจังหวะนี้เท่านั้น</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>ไม่สามารถโหลดไฟล์บันทึกเสียงได้ โปรดลองเริ่มใหม่อีกครั้ง หรือกลับมาลองใหม่ภายหลัง</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>ไม่สามารถประมวลผลโน้ตเพลงได้</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>ถูกต้อง {0} / {1} ครั้งในเซสชันนี้</value>
   </data>
 
 </root>

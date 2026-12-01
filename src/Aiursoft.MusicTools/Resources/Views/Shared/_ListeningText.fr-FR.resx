@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>Réponse : {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>Correct !</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>Chargement des versions courtes…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>Ne comparez que la position {0} du mesure, la note pitchée {1}. Pour le rythme, comparez cette note et la suivante.</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Préparation de l’audio…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>Rejouer la mesure cible</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>Échec de la requête ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>Sélectionner la position de la mesure {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>La sélection a changé. Préparez à nouveau l’audio.</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>La mesure cible est en cours de lecture — écoutez ici.</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>Mesure cible : {0}–{1} secondes. Vous pouvez rejouer uniquement cette mesure.</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Impossible de charger l’enregistrement. Lancez une nouvelle tentative ou réessayez plus tard.</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>La partition n’a pas pu être analysée.</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>{0} / {1} bonnes réponses cette session</value>
   </data>
 
 </root>

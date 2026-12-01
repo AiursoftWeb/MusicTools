@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>答案：{0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>正確！</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>正在載入精簡版本…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>只比較第 {0} 小節位置、第 {1} 個音高音符。至於節奏，請比較該音符及下一個音符。</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>正在準備音訊…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>重播目標小節</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>請求失敗（{0}）</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>選擇小節位置 {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>選擇已更改。請重新準備音訊。</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>目標小節正在播放 — 請在此聆聽。</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>目標小節：{0}–{1} 秒。你可以重播呢個小節。</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>無法載入錄音。請重新開始嘗試，或稍後再試。</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>無法解析樂譜。</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>{0} / {1} 答對（本次練習）</value>
   </data>
 
 </root>

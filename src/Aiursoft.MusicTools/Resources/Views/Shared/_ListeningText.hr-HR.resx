@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Correct!" xml:space="preserve">
+      <data name="Answer: {0}" xml:space="preserve">
+    <value>Odgovor: {0}</value>
+  </data>
+  <data name="Correct!" xml:space="preserve">
     <value>Točno!</value>
   </data>
   <data name="Could not load this question. Please try again." xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Loading the short versions…" xml:space="preserve">
     <value>Učitavanje kratkih verzija…</value>
   </data>
+  <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
+    <value>Usporedite samo položaj takta {0}, ton s visinom {1}. Za ritam, usporedite taj ton i sljedeći.</value>
+  </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Priprema zvuka…</value>
   </data>
@@ -45,17 +51,29 @@
   <data name="Replay target measure" xml:space="preserve">
     <value>Ponovno pokreni ciljnu mjeru</value>
   </data>
+  <data name="Request failed ({0})" xml:space="preserve">
+    <value>Zahtjev nije uspio ({0})</value>
+  </data>
+  <data name="Select measure position {0}" xml:space="preserve">
+    <value>Odaberite položaj takta {0}</value>
+  </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>Odabir je promijenjen. Ponovno pripremite zvučnik.</value>
   </data>
   <data name="Target measure is playing — listen here." xml:space="preserve">
     <value>Ciljna mjera se reproducira — slušajte ovdje.</value>
   </data>
+  <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
+    <value>Ciljni taktaš: {0}–{1} sekundi. Možete ponovno reproducirati samo ovaj taktaš.</value>
+  </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Snimka se nije mogla učitati. Pokrenite novi pokušaj ili pokušajte ponovno kasnije.</value>
   </data>
   <data name="The score could not be parsed." xml:space="preserve">
     <value>Notacija nije mogla biti analizirana.</value>
+  </data>
+  <data name="{0} / {1} correct this session" xml:space="preserve">
+    <value>{0} / {1} točno u ovoj sesiji</value>
   </data>
 
 </root>
