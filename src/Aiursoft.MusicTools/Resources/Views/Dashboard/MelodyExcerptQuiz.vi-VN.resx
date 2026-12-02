@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Bài kiểm tra đoạn nhạc</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Hỗn hợp</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Câu hỏi tiếp theo</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Chỉ hiển thị ô nhịp mục tiêu. Tất cả các phiên bản đều khác nhau ở cùng một vị trí; phiên bản gốc không phải lúc nào cũng là đáp án.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Âm cao</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Phát giai điệu</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Phát lại bản ghi khi cần. Chọn một đáp án rồi gửi; chỉ đáp án bạn gửi đầu tiên được tính. Bản nhạc và phần giải thích vẫn có sẵn để bạn học sau đó.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Nhịp điệu</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Khúc nhạc phải có ít nhất 4 ô nhịp.</value>

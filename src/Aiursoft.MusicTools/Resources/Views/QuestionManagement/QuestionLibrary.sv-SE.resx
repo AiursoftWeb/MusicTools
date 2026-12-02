@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Ta bort</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Utkast</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Misslyckad</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Äldre – erbjuds inte till eleverna</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Blandad</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Inga frågor hittades. Gå till Notboken för att skapa en.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Tonhöjd</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Förhandsgranskning</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Bearbetning</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publicerad</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Frågebibliotek</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Frågor genererade från notbiblioteket.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rytm</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Källnota</value>

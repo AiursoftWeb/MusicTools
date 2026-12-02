@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Lataa alkuperäinen</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Epäonnistui</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Koko nuottikatselu</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Tuonti luo verkossa luettavan nuotin muuttamatta alkuperäistä tiedostoasi. Muunnos suoritetaan taustalla.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Soita</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Käsitellään</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Valmis</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Päivitä tila</value>

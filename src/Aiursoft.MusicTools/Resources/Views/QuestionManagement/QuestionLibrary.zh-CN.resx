@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>删除</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>草稿</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>失败</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>历史遗留 — 不向学生提供</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>混合</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>未找到问题。前往曲谱库创建一个。</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>音高</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>预览</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>处理中</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>已发布</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>题库</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>根据曲谱库生成的试题。</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>节奏</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>原曲谱</value>

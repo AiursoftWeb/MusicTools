@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Melodie Fragment Quiz</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Gemengd</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Volgende vraag</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Alleen de doelmaat wordt weergegeven. Alle versies verschillen op dezelfde plek; de bronversie is niet altijd het juiste antwoord.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Toonhoogte</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Afspelen melodietje</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Speel de opname zo nodig opnieuw af. Kies één antwoord en verzend het; alleen je eerste ingezonden antwoord telt. De notatie en uitleg blijven daarna beschikbaar om van te leren.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritmiek</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>De partituur moet minimaal 4 maten bevatten.</value>

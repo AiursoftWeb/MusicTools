@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>악절 읽기 퀴즈</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>혼합</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>다음 질문</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>대상 마디만 표시됩니다. 모든 버전은 같은 위치에서 다르며, 원본 버전이 항상 정답인 것은 아닙니다.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>음정</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>멜로디 재생</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>필요한 만큼 녹음을 다시 들으세요. 답 하나를 선택해 제출하세요. 처음 제출한 답이 최종 답으로 처리됩니다. 악보와 해설은 이후 학습을 위해 계속 확인할 수 있습니다.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>리듬</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>악보는 최소 4마디 이상이어야 합니다.</value>

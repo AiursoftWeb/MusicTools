@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Διαγραφή</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Σχέδιο</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Απέτυχε</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Παρωχημένο — δεν διατίθεται στους μαθητές</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Μικτό</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Δεν βρέθηκαν ερωτήσεις. Μεταβείτε στη Βιβλιοθήκη Μελωδιών για να δημιουργήσετε μία.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Ύψος</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Προεπισκόπηση</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Δημοσιευμένο</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Βιβλιοθήκη Ερωτήσεων</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Ερωτήσεις που δημιουργήθηκαν από τη βιβλιοθήκη παρτιTUR.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ρυθμός</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Πηγή Νوتαρρίθμου</value>

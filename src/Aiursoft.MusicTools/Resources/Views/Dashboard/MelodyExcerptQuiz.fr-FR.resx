@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Quiz d&apos;extraits de mélodies</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mixte</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Question suivante</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Seule la mesure cible est affichée. Toutes les versions diffèrent au même endroit ; la version source n’est pas toujours la bonne réponse.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Justesse</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Jouer la mélodie</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Réécoutez l’enregistrement autant que nécessaire. Sélectionnez une réponse et validez-la ; seule votre première réponse envoyée sera prise en compte. La notation et l’explication resteront disponibles pour vous permettre d’apprendre par la suite.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rythme</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>La partition doit comporter au moins 4 mesures.</value>

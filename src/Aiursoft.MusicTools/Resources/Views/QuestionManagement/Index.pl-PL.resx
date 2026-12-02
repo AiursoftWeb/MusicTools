@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Usunąć tę partyturę z biblioteki? Nie można usunąć partytur, do których odwołują się inne elementy.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Niepowodzenie</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Dziedzictwo</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>Zarządzaj nutami w celu generowania pytań quizowych.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Podgląd</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Przetwarzanie</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Gotowe</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>Biblioteka nut</value>

@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Preuzmi original</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Neuspjelo</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Pregled cijelog scorea</value>
   </data>
@@ -38,6 +41,15 @@
   </data>
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Uvoz stvara notni zapis čitljiv za web, dok vaš izvorni datoteka ostaje nepromijenjena. Pretvorba se izvršava u pozadini.</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Obrada</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Spreman</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Osvježi status</value>

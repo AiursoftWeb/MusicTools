@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Tải xuống bản gốc</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Xem trước toàn bộ bản nhạc</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Quá trình nhập tạo ra bản nhạc có thể đọc trên web mà không làm thay đổi tệp gốc của bạn. Việc chuyển đổi diễn ra ở chế độ nền.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Di sản</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Phát</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Đang xử lý</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Sẵn sàng</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Làm mới trạng thái</value>

@@ -33,6 +33,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Kviz iz melodije</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Miješano</value>
+  </data>
   <data name="Notation zoom" xml:space="preserve">
     <value>Povećanje notacije</value>
   </data>
@@ -42,11 +45,17 @@
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Prikazan je samo ciljani takt. Sve verzije razlikuju se na istom mjestu; izvorna verzija nije uvijek točan odgovor.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Visina</value>
+  </data>
   <data name="Replay target measure" xml:space="preserve">
     <value>Ponovno reproduciraj ciljanu mjeru</value>
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Ponovno reproducirajte snimku prema potrebi. Odaberite jedan odgovor i pošaljite ga; važi samo prvi poslani odgovor. Notacija i objašnjenje ostaju dostupna za učenje nakon toga.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritam</value>
   </data>
   <data name="Start / new attempt" xml:space="preserve">
     <value>Započni / nova pokušaja</value>

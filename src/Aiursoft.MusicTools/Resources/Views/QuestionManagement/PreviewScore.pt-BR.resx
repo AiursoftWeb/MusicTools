@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Baixar original</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Falhou</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Visualização da partitura completa</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>A importação cria uma partitura legível na web sem alterar o arquivo original. A conversão é executada em segundo plano.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legado</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Reproduzir</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Processando</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Pronto</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Atualizar status</value>

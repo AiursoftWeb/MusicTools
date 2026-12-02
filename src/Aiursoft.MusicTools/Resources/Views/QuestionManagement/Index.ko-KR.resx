@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>이 악보를 라이브러리에서 삭제하시겠습니까? 참조 중인 악보는 삭제할 수 없습니다.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>레거시</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>퀴즈 문제 생성을 위한 음악 악보 관리</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>미리보기</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>처리 중</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>준비됨</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>악보 라이브러리</value>

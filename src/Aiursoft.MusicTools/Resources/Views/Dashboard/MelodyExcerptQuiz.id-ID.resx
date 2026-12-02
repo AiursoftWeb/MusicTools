@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Kuis cuplikan Melodi</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Campuran</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Pertanyaan Berikutnya</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Hanya birama target yang ditampilkan. Semua versi berbeda di lokasi yang sama; versi sumber tidak selalu menjadi jawabannya.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Nada</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Putar Melodi</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Putar ulang rekaman sesuai kebutuhan. Pilih satu jawaban lalu kirim; hanya jawaban pertama yang dikirim yang akan dihitung. Notasi dan penjelasan tetap tersedia untuk dipelajari setelahnya.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Irama</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Partitur harus memiliki minimal 4 birama.</value>

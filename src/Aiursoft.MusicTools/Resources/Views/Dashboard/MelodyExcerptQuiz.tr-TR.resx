@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Melikzi Örneği Sınavı</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Karışık</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Sonraki Soru</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Yalnızca hedef ölçü gösterilir. Tüm sürümler aynı konumda farklılık gösterir; kaynak sürüm her zaman doğru yanıt değildir.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Piyas</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Melodiyi Çal</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Kaydı gerektiği kadar yeniden dinleyin. Bir yanıt seçip gönderin; gönderdiğiniz ilk yanıt geçerli sayılır. Nota ve açıklama, daha sonra öğrenme amacıyla erişilebilir olacaktır.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritim</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Not en az 4 ölçüye sahip olmalıdır.</value>

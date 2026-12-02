@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Șterge</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Ciornă</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Moștenită — nu este oferită elevilor</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Amestecat</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Nicio întrebare găsită. Mergeți la Biblioteca de partituri pentru a crea una.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Ton</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Previzualizare</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>În procesare</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publicat</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Bibliotecă de Întrebări</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Întrebări generate din biblioteca de partituri.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritm</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Piese sursă</value>

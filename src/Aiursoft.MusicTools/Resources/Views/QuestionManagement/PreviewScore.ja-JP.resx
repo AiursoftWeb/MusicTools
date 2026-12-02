@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>オリジナルをダウンロード</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>楽譜全体のプレビュー</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>インポートすると、元のファイルを変更せずに、Webで読み取り可能な楽譜が作成されます。変換はバックグラウンドで実行されます。</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>レガシー</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>再生</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>処理中</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>準備完了</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>ステータスを更新</value>

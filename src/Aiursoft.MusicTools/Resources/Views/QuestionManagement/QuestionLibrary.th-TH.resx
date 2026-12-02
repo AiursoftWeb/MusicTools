@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>ลบ</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>ฉบับร่าง</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>ล้มเหลว</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>รายการเดิม — ไม่เปิดให้นักเรียนใช้งาน</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>ผสม</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>ไม่พบคำถาม กรุณาไปที่คลังคะแนนเพื่อสร้างคำถามใหม่</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>ระดับเสียง</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>ตัวอย่างคำถาม</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>กำลังประมวลผล</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>เผยแพร่แล้ว</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>ห้องสมุดคำถาม</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>คำถามที่สร้างจากไลบรารีโน้ตเพลง</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>จังหวะ</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>ต้นฉบับโน้ตเพลง</value>

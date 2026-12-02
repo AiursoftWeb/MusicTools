@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Download original</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Fejlet</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Forhåndsvisning af hele partituret</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Importen opretter en webvisbar nodefil, mens din oprindelige fil forbliver uændret. Konverteringen kører i baggrunden.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Afspil</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Behandling</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Klar</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Opdater status</value>

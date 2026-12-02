@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>क्या इस स्कोर को लाइब्रेरी से हटाना है? संदर्भित स्कोर हटाए नहीं जा सकते।</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>विफल</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>प्राचीन</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>क्विज प्रश्न तैयार करने के लिए संगीत स्कोरों का प्रबंधन।</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>पूर्वावलोकन</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>प्रोसेसिंग</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>तैयार</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>स्कोर लाइब्रेरी</value>

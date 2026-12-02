@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Soru Oluştur</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Taslak</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Aynı hedef konumu düzenle</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Alıntı Önizleme</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Başarısız</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Her versiyonu bağlam içinde dinleyip değerlendirdim. Her biri müzikal açıdan makul, işitilebilir biçimde farklı ve yanıt olarak seçilmeye uygundur.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Ölçüler</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Karışık</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Sürümler arasında yalnızca hedef ölçü değişir. Öğrenciler bu ölçüyü görür; bu bağlamda seçilen sürümü dinler.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Alıştırmayı aç</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Perde</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Çal</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>İşleniyor</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Yayınlandı</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Yayımlandı ve alıştırmaya hazır</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Sesi yeniden dene</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritim</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Sürümü kaydet ve sesi hazırla</value>

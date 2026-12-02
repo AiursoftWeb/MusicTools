@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Hapus</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Draf</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Gagal</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Versi lama — tidak ditawarkan kepada siswa</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Campuran</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Tidak ada pertanyaan yang ditemukan. Buka Pustaka Skor untuk membuat satu.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Nada</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Pratinjau</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Memproses</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Diterbitkan</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Perpustakaan Soal</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Pertanyaan yang dihasilkan dari perpustakaan skor.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Irama</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Sumber Musik</value>

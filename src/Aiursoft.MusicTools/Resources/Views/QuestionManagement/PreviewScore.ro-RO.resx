@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Descărcați originalul</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Previzualizare completă a partiturii</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Importul generează o partitură care poate fi citită pe web, păstrând neschimbat fișierul original. Conversia se desfășoară în fundal.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Redare</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Se procesează</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Gata</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Reîmprospătează starea</value>

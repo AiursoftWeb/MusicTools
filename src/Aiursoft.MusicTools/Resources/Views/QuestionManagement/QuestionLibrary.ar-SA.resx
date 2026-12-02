@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>حذف</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>مسودة</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>فشل</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>قديم — غير متاح للطلاب</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>مختلط</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>لم يتم العثور على أسئلة. انتقل إلى مكتبة الدرجات لإنشاء واحد.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>النغمة</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>معاينة</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>قيد المعالجة</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>منشور</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>مكتبة الأسئلة</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>أسئلة مُولَّدة من مكتبة النوتات الموسيقية.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>الإيقاع</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>منشأ النوتة</value>

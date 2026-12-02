@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>मूल फ़ाइल डाउनलोड करें</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>असफल</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>पूर्ण स्कोर का पूर्वावलोकन</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>आयात करने से वेब पर पढ़ने योग्य स्कोर बनता है और आपकी मूल फ़ाइल अपरिवर्तित रहती है। रूपांतरण बैकग्राउंड में चलता है।</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>प्राचीन</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>चलाएं</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>प्रोसेसिंग</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>तैयार</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>स्थिति रीफ़्रेश करें</value>

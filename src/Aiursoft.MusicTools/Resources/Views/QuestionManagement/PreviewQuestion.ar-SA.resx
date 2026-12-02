@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>إنشاء سؤال</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>مسودة</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>عدّل الموقع المستهدف نفسه</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>معاينة المقتطف</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>فشل</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>اختبرتُ كل نسخة في سياقها. وكل نسخة معقولة موسيقيًا، ومتميزة بوضوح عند الاستماع، ومناسبة للاختيار بوصفها الإجابة.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>إيقاعات</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>مختلط</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>يتغير المازور المستهدف فقط بين الإصدارات. يرى الطلاب ذلك المازور، ويسمعون الإصدار المحدد ضمن هذا السياق.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>افتح التدريب</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>الطبقة</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>تشغيل</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>قيد المعالجة</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>منشور</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>تم النشر وأصبحت جاهزة للتدريب</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>إعادة محاولة الصوت</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>الإيقاع</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>احفظ النسخة وجهّز الصوت</value>

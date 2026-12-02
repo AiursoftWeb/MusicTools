@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Bu nota kütüphaneden silinsin mi? Başka yerlerde kullanılan notalar silinemez.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Eski</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>Sınav soruları oluşturmak için müzik partitürleri yönetiliyor.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Önizleme</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>İşleniyor</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Hazır</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>Partitür Kitaplığı</value>

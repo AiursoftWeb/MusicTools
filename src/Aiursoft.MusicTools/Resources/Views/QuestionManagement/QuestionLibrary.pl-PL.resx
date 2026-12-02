@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Usuń</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Szkic</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Niepowodzenie</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Wersja archiwalna — nie jest oferowana uczniom</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mieszany</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Nie znaleziono pytań. Przejdź do Biblioteki partytur, aby je utworzyć.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Dźwięk</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Podgląd</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Przetwarzanie</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Opublikowany</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Biblioteka pytań</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Pytania wygenerowane z biblioteki nut.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rytm</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Narodzina nut</value>

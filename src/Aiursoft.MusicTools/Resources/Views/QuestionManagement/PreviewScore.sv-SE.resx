@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Ladda ner originalet</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Förhandsgranskning av hela notbilden</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Importen skapar en poäng som kan läsas på webben utan att ändra originalfilen. Konverteringen körs i bakgrunden.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Äldre</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Spela</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Bearbetar</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Klar</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Uppdatera status</value>

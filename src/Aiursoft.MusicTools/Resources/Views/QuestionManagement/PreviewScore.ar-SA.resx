@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>تنزيل الأصل</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>فشل</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>معاينة النوتة الموسيقية كاملة</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>ينشئ الاستيراد نسخة من النوتة الموسيقية قابلة للعرض على الويب، مع إبقاء الملف الأصلي دون تغيير. وتتم عملية التحويل في الخلفية.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>تراثي</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>تشغيل</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>جارٍ المعالجة</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>جاهز</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>تحديث الحالة</value>

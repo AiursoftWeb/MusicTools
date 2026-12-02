@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Crea domanda</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Bozza</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Modifica la stessa posizione di destinazione</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Anteprima estratto</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Non riuscita</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Ho ascoltato ogni versione nel contesto. Ciascuna è musicalmente plausibile, chiaramente distinguibile all’ascolto e adatta a essere selezionata come risposta.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Misura</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Misto</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Tra le versioni cambia solo la battuta di riferimento. Gli studenti vedono quella battuta e ascoltano la versione selezionata in questo contesto.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Apri l’esercizio</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Intonazione</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Riproduci</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>In elaborazione</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Pubblicato</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Pubblicato e pronto per esercitarsi</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Riprova l’audio</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritmo</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Salva la versione e prepara l’audio</value>

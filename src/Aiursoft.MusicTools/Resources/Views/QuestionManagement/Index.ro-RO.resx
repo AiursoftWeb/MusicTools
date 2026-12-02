@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Ștergeți această partitură din bibliotecă? Partiturile referențiate nu pot fi șterse.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Moștenit</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>Partituri muzicale gestionate pentru generarea întrebărilor de quiz.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Previzualizare</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>În curs de procesare</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Gata</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>Bibliotecă de partituri</value>

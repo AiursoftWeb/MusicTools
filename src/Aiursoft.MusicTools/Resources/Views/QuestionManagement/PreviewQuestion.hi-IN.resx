@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>प्रश्न बनाएँ</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>प्रारूप</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>उसी लक्षित स्थान को संपादित करें</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>उद्धरण पूर्वावलोकन</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>विफल</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>मैंने हर संस्करण को संदर्भ में सुनकर परखा। हर संस्करण संगीत की दृष्टि से विश्वसनीय, सुनने में अलग और उत्तर के रूप में चुने जाने योग्य है।</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>बाद</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>मिश्रित</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>संस्करणों के बीच केवल लक्षित माप बदलता है। विद्यार्थी वही माप देखते हैं; इस संदर्भ में वे चुना हुआ संस्करण सुनते हैं।</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>अभ्यास खोलें</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>सुर</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>चलाएं</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>प्रोसेसिंग</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>प्रकाशित</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>प्रकाशित और अभ्यास के लिए तैयार</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>ऑडियो फिर से आज़माएँ</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>लय</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>संस्करण सहेजें और ऑडियो तैयार करें</value>

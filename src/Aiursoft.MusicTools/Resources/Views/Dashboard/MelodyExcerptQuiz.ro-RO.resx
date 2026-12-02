@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Test de Extrase Muzicale</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mixt</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Întrebarea următoare</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Este afișată doar măsura-țintă. Toate versiunile diferă în același loc; versiunea-sursă nu este întotdeauna răspunsul.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Înălțimea</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Redă melodia</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Reascultați înregistrarea ori de câte ori este necesar. Selectați un singur răspuns și trimiteți-l; se ia în considerare primul răspuns trimis. Notația și explicația vor rămâne disponibile ulterior, pentru învățare.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritm</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Partitura trebuie să aibă cel puțin 4 măsuri.</value>

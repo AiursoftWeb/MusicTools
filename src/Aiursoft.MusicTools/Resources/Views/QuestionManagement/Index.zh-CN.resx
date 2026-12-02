@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>要从曲库中删除此乐谱吗？已被引用的乐谱无法删除。</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>旧版</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>管理用于生成测验题目的乐谱。</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>预览</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>处理中</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>就绪</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>乐谱库</value>

@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>هل تريد حذف هذا النوتة الموسيقية من المكتبة؟ لا يمكن حذف النوتات الموسيقية المرتبطة بعناصر أخرى.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>فشل</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>تراثي</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>إدارة التسجيلاًت الموسيقية لتوليد أسئلة الاختبار.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>معاينة</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>قيد المعالجة</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>جاهز</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>مكتبة النوتات الموسيقية</value>

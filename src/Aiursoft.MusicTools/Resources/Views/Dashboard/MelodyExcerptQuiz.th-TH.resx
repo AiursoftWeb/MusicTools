@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>แบบทดสอบบทเพลงส่วนหนึ่ง</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>ผสม</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>คำถามถัดไป</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>แสดงเฉพาะห้องเพลงเป้าหมายเท่านั้น โน้ตเพลงทุกเวอร์ชันแตกต่างกันที่ตำแหน่งเดียวกัน โดยเวอร์ชันต้นฉบับไม่ได้เป็นคำตอบที่ถูกต้องเสมอไป</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>ระดับเสียง</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>เปิดเสียงเพลง</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>เล่นเสียงบันทึกซ้ำได้ตามต้องการ เลือกคำตอบหนึ่งข้อแล้วส่งคำตอบ โดยคำตอบที่ส่งครั้งแรกจะถูกนับ คุณยังดูโน้ตเพลงและคำอธิบายเพื่อเรียนรู้เพิ่มเติมได้หลังจากนั้น</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>จังหวะ</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>บทเพลงต้องมีอย่างน้อย 4 ห้อง</value>

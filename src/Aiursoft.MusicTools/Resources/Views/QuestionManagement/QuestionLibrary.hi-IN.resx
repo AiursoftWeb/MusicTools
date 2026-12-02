@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>हटाएँ</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>प्रारूप</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>असफल</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>पुराना — विद्यार्थियों को उपलब्ध नहीं</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>मिश्रित</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>कोई प्रश्न नहीं मिला। एक बनाने के लिए स्कोर लाइब्रेरी पर जाएं।</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>स्वर</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>पूर्वावलोकन</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>प्रोसेसिंग</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>प्रकाशित</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>प्रश्न संग्रह</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>स्कोर लाइब्रेरी से उत्पन्न प्रश्न।</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>लय</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>मूल स्कोर</value>

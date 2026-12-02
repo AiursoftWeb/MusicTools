@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>สร้างคำถาม</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>ฉบับร่าง</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>แก้ไขตำแหน่งเป้าหมายเดิม</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>ตัวอย่างการตัดมา</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>ล้มเหลว</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>ฉันได้ฟังทุกรูปแบบในบริบทจริงแล้ว แต่ละรูปแบบมีความเป็นไปได้ทางดนตรี แตกต่างกันอย่างชัดเจนเมื่อฟัง และเหมาะที่จะเลือกเป็นคำตอบ</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>จำนวนท่อน</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>ผสม</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>มีเพียงห้องเพลงเป้าหมายเท่านั้นที่เปลี่ยนไปในแต่ละเวอร์ชัน นักเรียนจะเห็นห้องเพลงนั้น และได้ยินเวอร์ชันที่เลือกในบริบทนี้</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>เปิดแบบฝึกหัด</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>ระดับเสียง</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>เล่น</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>กำลังประมวลผล</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>เผยแพร่แล้ว</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>เผยแพร่แล้วและพร้อมฝึก练</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>ลองเล่นเสียงอีกครั้ง</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>จังหวะ</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>บันทึกเวอร์ชันและเตรียมเสียง</value>

@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Diesen Notensatz aus der Bibliothek löschen? Notensätze, auf die verwiesen wird, können nicht gelöscht werden.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Fehlgeschlagen</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>Verwaltete Musiknoten zum Erstellen von Quizfragen.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Vorschau</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Wird verarbeitet</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Bereit</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>Notenbibliothek</value>

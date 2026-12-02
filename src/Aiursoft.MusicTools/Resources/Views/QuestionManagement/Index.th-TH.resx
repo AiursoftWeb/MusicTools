@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>ลบโน้ตเพลงนี้ออกจากคลังหรือไม่? ไม่สามารถลบโน้ตเพลงที่มีการอ้างอิงได้</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>ล้มเหลว</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>เดิม</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>จัดการโน้ตเพลงสำหรับสร้างคำถามแบบทดสอบ</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>แสดงตัวอย่าง</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>กำลังประมวลผล</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>พร้อมใช้งาน</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>ห้องสมุดโน้ตดนตรี</value>
