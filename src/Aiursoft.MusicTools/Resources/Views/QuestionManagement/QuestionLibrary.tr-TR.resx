@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Sil</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Taslak</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Başarısız</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Eski — öğrencilere sunulmaz</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Karışık</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Soru bulunamadı. Oluşturmak için Puan Kitaplığı&apos;na gidin.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Perde</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Önizleme</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>İşleniyor</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Yayınlandı</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Soru Kitaplığı</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Soru kütüphanesinden oluşturulan sorular.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritim</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Kaynak Piyano Parçası</value>

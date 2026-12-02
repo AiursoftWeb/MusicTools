@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>اختبار مقتطفات الألحان</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>مختلط</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>السؤال التالي</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>يُعرض المازور المستهدف فقط. تختلف جميع النسخ في الموضع نفسه؛ ولا تكون النسخة الأصلية هي الإجابة الصحيحة دائمًا.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>طبقة</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>تشغيل اللحن</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>أعِد تشغيل التسجيل حسب الحاجة. اختر إجابة واحدة وأرسلها؛ تُحتسب إجابتك الأولى المُرسلة. تظل النوتة الموسيقية والشرح متاحَين للتعلّم بعد ذلك.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>الإيقاع</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>يجب أن يحتوي المسار على 4 مقاطع على الأقل.</value>

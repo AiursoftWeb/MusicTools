@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>問題を作成</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>下書き</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>同じ対象箇所を編集</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>抜粋プレビュー</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>失敗</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>各バージョンを文脈の中で一つずつ試聴しました。どのバージョンも音楽的に妥当で、聴いて明確に区別でき、解答として選択するのに適しています。</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>小节数</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>混合</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>各バージョンで変わるのは、対象の小節だけです。生徒にはその小節が表示され、この文脈の中で選択したバージョンを聴くことができます。</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>練習を開く</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>ピッチ</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>再生</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>処理中</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>公開済み</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>公開済みです。練習を始められます</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>音声を再試行</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>リズム</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>バージョンを保存して音声を準備</value>

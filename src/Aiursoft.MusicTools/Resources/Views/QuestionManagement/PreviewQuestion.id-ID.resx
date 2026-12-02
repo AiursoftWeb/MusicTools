@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Buat Pertanyaan</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Draf</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Edit lokasi sasaran yang sama</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Pratinjau Cuplikan</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Gagal</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Saya telah mendengarkan setiap versi dalam konteksnya. Masing-masing masuk akal secara musikal, terdengar berbeda, dan layak dipilih sebagai jawaban.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Takarir</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Campuran</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Hanya birama sasaran yang berubah di antara versi. Siswa melihat birama tersebut; mereka mendengar versi yang dipilih dalam konteks ini.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Buka latihan</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Nada</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Putar</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Diproses</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Diterbitkan</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Dipublikasikan dan siap untuk berlatih</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Coba audio lagi</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Irama</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Simpan versi dan siapkan audio</value>

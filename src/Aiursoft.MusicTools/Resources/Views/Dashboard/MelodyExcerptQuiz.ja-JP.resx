@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>メロディ断片クイズ</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>混合</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>次の問題</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>対象の小節のみが表示されます。すべての譜例は同じ箇所が異なりますが、元の譜例が常に正解とは限りません。</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>ピッチ</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>メロディを再生</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>必要に応じて録音を再生してください。回答を1つ選んで送信してください。最初に送信した回答が採点対象になります。譜面と解説は、後から学習に活用できます。</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>リズム</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>スコアは少なくとも4小節が必要です。</value>

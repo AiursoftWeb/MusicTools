@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Xóa</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Bản nháp</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Phiên bản cũ — không cung cấp cho học sinh</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Trộn</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Không tìm thấy câu hỏi. Hãy đến Thư viện Bài kiểm tra để tạo mới.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Âm cao</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Xem trước</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Đang xử lý</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Đã xuất bản</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Thư viện câu hỏi</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Các câu hỏi được tạo từ thư viện bản nhạc.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Nhịp điệu</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Tài Nguyên Âm Nhạc</value>

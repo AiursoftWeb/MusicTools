@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Delete</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Draft</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Legacy — not available to students</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mixed</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>No questions found. Go to Score Library to create one.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Pitch</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Preview</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Processing</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Published</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Question Bank</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Questions generated from the score library.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rhythm</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Source Score</value>

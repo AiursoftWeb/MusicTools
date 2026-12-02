@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Creați întrebarea</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Ciornă</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Editează aceeași poziție țintă</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Previzualizare extras</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Eșuat</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Am ascultat fiecare versiune în context. Fiecare este plauzibilă din punct de vedere muzical, distinctă auditiv și potrivită pentru a fi aleasă drept răspuns.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Măsurile</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Amestecat</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Între versiuni se modifică doar măsura țintă. Elevii văd acea măsură; versiunea selectată este cea pe care o aud în acest context.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Deschide exercițiul</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Înălțimea</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Redă</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>În curs de procesare</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publicat</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Publicat și gata pentru exersare</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Reîncercați redarea audio</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritm</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Salvează versiunea și pregătește fișierul audio</value>

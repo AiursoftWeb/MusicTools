@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Melodiautdragskvizz</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Blandad</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Nästa fråga</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Endast den aktuella takten visas. Alla versioner skiljer sig åt på samma ställe; originalversionen är inte alltid det rätta svaret.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Tonhöjd</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Spela melodin</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Spela upp inspelningen igen vid behov. Välj ett svar och skicka in det; det första svaret du skickar in räknas. Notbilden och förklaringen finns kvar så att du kan lära dig mer efteråt.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rytm</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Notatverket måste bestå av minst 4 taktarter.</value>

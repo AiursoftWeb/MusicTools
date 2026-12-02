@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Λήψη πρωτότυπου</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Αποτυχία</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Προεπισκόπηση πλήρους παρτιτούρας</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Η εισαγωγή δημιουργεί μια παρτιτούρα αναγνώσιμη από το διαδίκτυο, διατηρώντας αναλλοίωτο το αρχικό σας αρχείο. Η μετατροπή εκτελείται στο παρασκήνιο.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Κληρονομικό</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Αναπαραγωγή</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Έτοιμο</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Ανανέωση κατάστασης</value>

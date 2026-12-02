@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Supprimer</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Brouillon</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Échec</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Ancienne version — non proposée aux élèves</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mixte</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Aucune question trouvée. Accédez à la Bibliothèque de partitions pour en créer une.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Hauteur</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Aperçu</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Traitement en cours</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publié</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Bibliothèque de questions</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Questions générées à partir de la bibliothèque de partitions.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rythme</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Partition source</value>

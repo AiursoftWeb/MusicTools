@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Удалить</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Черновик</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Устаревшие — не предлагаются учащимся</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Смешанный</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Вопросы не найдены. Перейдите в Библиотеку партитур, чтобы создать один.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Высота тона</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Просмотр</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Обработка</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Опубликован</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Библиотека вопросов</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Вопросы, сгенерированные из библиотеки партитур.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ритм</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Источник нот</value>

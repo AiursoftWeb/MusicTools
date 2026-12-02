@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Завантажити оригінал</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Не вдалося</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Попередній перегляд повної партитури</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>Імпорт створює версію нотного тексту, доступну для перегляду в браузері, не змінюючи оригінальний файл. Перетворення відбувається у фоновому режимі.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Застарілий</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Відтворити</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Обробка</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Готово</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Оновити статус</value>

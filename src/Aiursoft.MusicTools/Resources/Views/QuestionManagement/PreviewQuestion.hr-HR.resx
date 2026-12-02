@@ -36,11 +36,17 @@
   <data name="Create Question" xml:space="preserve">
     <value>Kreiraj pitanje</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Nacrt</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Uredi istu ciljanu lokaciju</value>
   </data>
   <data name="Equal (1:1)" xml:space="preserve">
     <value>Jednako (1:1)</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Neuspjelo</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Poslušao/la sam svaku verziju u kontekstu. Svaka je glazbeno vjerodostojna, zvučno različita i prikladna za odabir kao odgovor.</value>
@@ -54,11 +60,23 @@
   <data name="May be the answer" xml:space="preserve">
     <value>Može biti odgovor</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Miješano</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Izmjenjuje se samo ciljni takt između verzija. Učenici vide taj jedan takt; čuju odabranu verziju unutar tog konteksta.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Otvori vježbu</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Visina</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Obrada</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Objavljeno</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Objavljeno i spremno za vježbanje</value>
@@ -68,6 +86,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Ponovi zvuk</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritam</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Spremi verziju i pripremi audio</value>

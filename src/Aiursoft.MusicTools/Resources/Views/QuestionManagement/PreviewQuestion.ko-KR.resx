@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>문제 만들기</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>초안</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>같은 대상 위치 편집</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>간편 보기</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>실패</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>저는 각 버전을 실제 맥락에서 들어 보았습니다. 각 버전은 음악적으로 타당하고, 소리로 구별되며, 정답으로 선택하기에 적합합니다.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>마디 수</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>혼합</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>버전 간에 바뀌는 것은 대상 마디뿐입니다. 학생들은 그 마디 하나를 보고, 이 맥락에서 선택한 버전을 듣습니다.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>연습 열기</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>음정</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>재생</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>처리 중</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>게시됨</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>게시되어 연습할 준비가 되었습니다</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>오디오 재시도</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>리듬</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>버전을 저장하고 오디오 준비</value>

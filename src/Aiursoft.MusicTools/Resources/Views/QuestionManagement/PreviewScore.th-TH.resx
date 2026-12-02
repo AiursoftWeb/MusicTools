@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>ดาวน์โหลดไฟล์ต้นฉบับ</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>ล้มเหลว</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>ตัวอย่างโน้ตเพลงฉบับเต็ม</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>การนำเข้าจะสร้างโน้ตเพลงที่อ่านได้บนเว็บโดยไม่เปลี่ยนแปลงไฟล์ต้นฉบับของคุณ การแปลงจะทำงานอยู่เบื้องหลัง</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>เวอร์ชันเก่า</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>เล่น</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>กำลังประมวลผล</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>พร้อม</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>รีเฟรชสถานะ</value>

@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>संभ्रम नमुना प्रश्नोत्तरी</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>मिश्रित</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>अगला प्रश्न</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>केवल लक्ष्य माप दिखाया गया है। सभी संस्करणों में एक ही स्थान पर अंतर है; स्रोत संस्करण हमेशा सही उत्तर नहीं होता।</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>सुर</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>स्वर बजाएँ</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>आवश्यकतानुसार रिकॉर्डिंग दोबारा सुनें। एक उत्तर चुनकर सबमिट करें; आपका पहली बार सबमिट किया गया उत्तर ही गिना जाएगा। सीखने के लिए नोटेशन और व्याख्या बाद में भी उपलब्ध रहेंगे।</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>लय</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>स्कोर में कम से कम 4 माप होनी चाहिए।</value>

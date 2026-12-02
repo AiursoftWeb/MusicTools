@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Excluir esta partitura da biblioteca? Partituras referenciadas não podem ser excluídas.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Falhou</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legado</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>Partituras musicais gerenciadas para gerar questões de questionário.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Visualizar</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Processando</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Pronto</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>Biblioteca de Partituras</value>

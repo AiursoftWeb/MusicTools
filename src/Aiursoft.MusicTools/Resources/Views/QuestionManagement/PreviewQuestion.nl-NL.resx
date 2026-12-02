@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Vraag aanmaken</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Concept</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Bewerk dezelfde doellocatie</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Uittrekselvoorvertoning</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Mislukt</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Ik heb elke versie in de context beluisterd. Elke versie is muzikaal geloofwaardig, duidelijk te onderscheiden op gehoor en geschikt om als antwoord te worden gekozen.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Maten</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Gemengd</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Alleen de doelmaat verandert tussen de versies. Studenten zien die ene maat; ze horen de geselecteerde versie binnen deze context.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Oefening openen</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Toonhoogte</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Afspelen</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Verwerken</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Gepubliceerd</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Gepubliceerd en klaar om te oefenen</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Audio opnieuw proberen</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritme</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Versie opslaan en audio voorbereiden</value>

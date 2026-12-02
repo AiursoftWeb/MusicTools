@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Verwijder</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Concept</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Verouderd — niet aan studenten aangeboden</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Gemengd</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Geen vragen gevonden. Ga naar de Score Library om er een te maken.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Toonhoogte</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Voorbeeld</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Verwerking</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Gepubliceerd</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Vragenbank</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Vragen gegenereerd uit de partituurbibliotheek.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritme</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Bronnoot</value>

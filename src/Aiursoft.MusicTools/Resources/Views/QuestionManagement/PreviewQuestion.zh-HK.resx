@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>建立問題</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>草稿</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>編輯相同的目標位置</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>樂譜預覽</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>失敗</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>我已在實際聆聽情境中試聽每個版本。每個版本在音樂上都合理可行，聽感上亦各有分別，而且都適合作為答案選項。</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>小節數</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>混合</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>不同版本之間只有目標小節會改變。學生會看到該小節，並在此語境下聽到所選版本。</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>開始練習</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>音高</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>播放</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>處理中</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>已發佈</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>已發布，可以開始練習</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>重試音訊</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>節奏</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>儲存版本並準備音訊</value>

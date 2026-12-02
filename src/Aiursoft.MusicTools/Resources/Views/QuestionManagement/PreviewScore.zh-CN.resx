@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>下载原文件</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>失败</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>完整乐谱预览</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>导入会生成可在网页中查看的乐谱，同时保持原始文件不变。转换将在后台进行。</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>遗留</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>播放</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>处理中</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>就绪</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>刷新状态</value>

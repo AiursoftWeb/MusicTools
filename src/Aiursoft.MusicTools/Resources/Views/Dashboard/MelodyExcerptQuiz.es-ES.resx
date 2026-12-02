@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Quiz de fragmentos melódicos</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mixto</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Siguiente pregunta</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Solo se muestra el compás objetivo. Todas las versiones difieren en el mismo lugar; la versión original no siempre es la respuesta.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Altura</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Reproducir melodía</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Reproduce la grabación tantas veces como necesites. Selecciona una respuesta y envíala; solo contará la primera que envíes. Después, podrás consultar la partitura y la explicación para aprender.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritmo</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>La partitura debe tener al menos 4 compases.</value>

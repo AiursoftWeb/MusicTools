@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>旋律片段测验</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>混合</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>下一题</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>仅显示目标小节。所有版本都在同一位置存在差异；源版本不一定是正确答案。</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>音高</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>播放旋律</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>可根据需要重放录音。选择一个答案并提交；首次提交的答案将计入结果。之后仍可查看乐谱和解析，以供学习。</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>节奏</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>乐曲必须至少有4个小节。</value>

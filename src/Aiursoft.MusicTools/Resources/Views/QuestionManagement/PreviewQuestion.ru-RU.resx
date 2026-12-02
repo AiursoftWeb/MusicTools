@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Создать вопрос</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Черновик</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Изменить ту же целевую позицию</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Предпросмотр фрагмента</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Ошибка</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Я прослушал каждый вариант в контексте. Каждый из них музыкально правдоподобен, отчетливо отличается на слух и подходит для выбора в качестве ответа.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Такты</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Смешанный</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Между версиями меняется только целевой такт. Учащиеся видят этот такт, а слышат выбранную версию в данном контексте.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Открыть тренировку</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Высотность</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Воспроизвести</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Обработка</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Опубликован</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Опубликовано и готово к практике</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Повторить аудио</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ритм</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Сохранить версию и подготовить аудио</value>

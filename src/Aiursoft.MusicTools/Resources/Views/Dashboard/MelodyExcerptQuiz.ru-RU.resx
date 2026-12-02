@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Тест на определение музыкальной мелодии</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Смешанный</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Следующий вопрос</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Показан только целевой такт. Все варианты различаются в одном и том же месте; исходный вариант не всегда является правильным ответом.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Высота тона</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Воспроизвести мелодию</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Повторяйте запись при необходимости. Выберите один вариант ответа и отправьте его; засчитывается первый отправленный ответ. Нотная запись и объяснение останутся доступны для изучения после этого.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ритм</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Нотный текст должен содержать не менее 4 тактов.</value>

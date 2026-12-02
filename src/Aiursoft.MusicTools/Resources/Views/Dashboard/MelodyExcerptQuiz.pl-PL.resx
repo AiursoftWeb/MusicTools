@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Quiz z fragmentów melodii</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mieszany</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Następne pytanie</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Wyświetlany jest tylko takt docelowy. Wszystkie wersje różnią się w tym samym miejscu; wersja źródłowa nie zawsze jest poprawną odpowiedzią.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Wysokość dźwięku</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Odtwórz Melodię</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Odtwarzaj nagranie w razie potrzeby. Wybierz jedną odpowiedź i ją prześlij; liczy się pierwsza przesłana odpowiedź. Zapis nutowy i wyjaśnienie będą nadal dostępne do nauki po zakończeniu.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rytm</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Nutoryst musi mieć co najmniej 4 takty.</value>

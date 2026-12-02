@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Create Question</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Draft</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Edit the same target location</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Excerpt Preview</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Failed</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>I auditioned every version in context. Each is musically plausible, audibly distinct and suitable to be selected as the answer.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Measures</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mixed</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Only the target bar changes between versions. Students see that one bar; they hear the selected version in this context.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Open practice</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Pitch</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Play</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Processing</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Published</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Published and ready to practise</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Retry audio</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rhythm</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Save version and prepare audio</value>

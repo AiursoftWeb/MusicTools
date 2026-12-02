@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Να διαγραφεί αυτή η παρτιτούρα από τη βιβλιοθήκη; Οι παρτιτούρες που αναφέρονται αλλού δεν μπορούν να διαγραφούν.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Αποτυχία</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Κληρονομικό</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>Διαχειριζόμενα μουσικά κομμάτια για τη δημιουργία ερωτήσεων.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Προεπισκόπηση</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Έτοιμο</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>Βιβλιοθήκη Παρτιτούρας</value>

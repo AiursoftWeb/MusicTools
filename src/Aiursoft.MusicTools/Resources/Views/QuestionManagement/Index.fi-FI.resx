@@ -36,6 +36,12 @@
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Poistetaanko tämä nuotti kirjastosta? Viitattuja nuotteja ei voi poistaa.</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Epäonnistui</value>
+  </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Legacy</value>
+  </data>
   <data name="Managed music scores for generating quiz questions." xml:space="preserve">
     <value>Puhdistetut nuotit kvizzien kysymysten luomiseen.</value>
   </data>
@@ -47,6 +53,12 @@
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Esikatselu</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Käsitellään</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Valmis</value>
   </data>
   <data name="Score Library" xml:space="preserve">
     <value>Nuottakirjasto</value>

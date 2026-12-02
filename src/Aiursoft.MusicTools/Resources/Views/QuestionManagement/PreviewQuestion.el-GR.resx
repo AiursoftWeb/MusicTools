@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Δημιουργία ερώτησης</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Σχέδιο</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Επεξεργασία της ίδιας θέσης-στόχου</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Προεπισκόπηση αποσπάσματος</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Αποτυχία</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Άκουσα κάθε εκδοχή μέσα στο μουσικό της πλαίσιο. Καθεμία είναι μουσικά εύλογη, ακούγεται ξεχωριστή και μπορεί να επιλεγεί ως απάντηση.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Μέτρα</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Μικτό</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Μόνο το μέτρο-στόχος αλλάζει μεταξύ των εκδοχών. Οι μαθητές βλέπουν αυτό το μέτρο· ακούν την επιλεγμένη εκδοχή μέσα σε αυτό το πλαίσιο.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Άνοιγμα εξάσκησης</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Ύψος</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Αναπαραγωγή</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Δημοσιευμένο</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Δημοσιεύτηκε και είναι έτοιμο για εξάσκηση</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Επανάληψη ήχου</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ρυθμός</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Αποθήκευση έκδοσης και προετοιμασία ήχου</value>

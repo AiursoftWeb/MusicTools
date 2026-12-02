@@ -36,6 +36,9 @@
   <data name="Create Question" xml:space="preserve">
     <value>Opret spørgsmål</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Udkast</value>
+  </data>
   <data name="Edit the same target location" xml:space="preserve">
     <value>Rediger den samme målplacering</value>
   </data>
@@ -44,6 +47,9 @@
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
     <value>Uddragsforhåndsvisning</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Fejlet</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Jeg har lyttet til hver version i sammenhæng. Hver version er musikalsk plausibel, tydeligt adskillelig i lyd og egnet til at blive valgt som svar.</value>
@@ -60,14 +66,26 @@
   <data name="Measures" xml:space="preserve">
     <value>Takter</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Blandet</value>
+  </data>
   <data name="Only the target measure changes between versions. Students see that one measure; they hear the selected version within this context." xml:space="preserve">
     <value>Kun måltakten ændres mellem versionerne. Eleverne ser den pågældende takt; de hører den valgte version i denne sammenhæng.</value>
   </data>
   <data name="Open practice" xml:space="preserve">
     <value>Åbn øvelsen</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Tonhøjde</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Afspil</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Behandling</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publiceret</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
     <value>Udgivet og klar til øvelse</value>
@@ -83,6 +101,9 @@
   </data>
   <data name="Retry audio" xml:space="preserve">
     <value>Prøv lyden igen</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rytme</value>
   </data>
   <data name="Save version and prepare audio" xml:space="preserve">
     <value>Gem versionen, og klargør lyden</value>

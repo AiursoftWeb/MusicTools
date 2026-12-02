@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Melody Excerpt Quiz</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mixed</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Next Question</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Only the target bar is shown. All versions differ at the same point; the source version is not always the answer.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Pitch</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Play Melody</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Replay the recording as needed. Select one answer and submit it; your first submitted answer counts. The notation and explanation will still be available afterwards for learning.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Rhythm</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>The score must have at least four bars.</value>

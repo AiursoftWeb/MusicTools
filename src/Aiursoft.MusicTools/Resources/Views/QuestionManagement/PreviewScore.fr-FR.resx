@@ -27,6 +27,9 @@
   <data name="Download original" xml:space="preserve">
     <value>Télécharger l’original</value>
   </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Échec</value>
+  </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Aperçu complet de la partition</value>
   </data>
@@ -42,8 +45,17 @@
   <data name="Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background." xml:space="preserve">
     <value>L’importation crée une partition lisible sur le Web sans modifier votre fichier d’origine. La conversion s’effectue en arrière-plan.</value>
   </data>
+  <data name="Legacy" xml:space="preserve">
+    <value>Légacy</value>
+  </data>
   <data name="Play" xml:space="preserve">
     <value>Lire</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Traitement en cours</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Prêt</value>
   </data>
   <data name="Refresh status" xml:space="preserve">
     <value>Actualiser le statut</value>

@@ -66,6 +66,9 @@
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Διαγωνισμός Αποσπασμάτων Μελωδίας</value>
   </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Μικτό</value>
+  </data>
   <data name="Next Question" xml:space="preserve">
     <value>Επόμενο Ερώτημα</value>
   </data>
@@ -80,6 +83,9 @@
   </data>
   <data name="Only the target measure is shown. All versions differ at the same location; the source version is not always the answer." xml:space="preserve">
     <value>Εμφανίζεται μόνο το μέτρο-στόχος. Όλες οι εκδοχές διαφέρουν στο ίδιο σημείο· η αρχική εκδοχή δεν είναι πάντα η σωστή απάντηση.</value>
+  </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Ύψος</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Αναπαραγωγή μελωδίας</value>
@@ -98,6 +104,9 @@
   </data>
   <data name="Replay the recording as needed. Select one answer and submit; your first submitted answer counts. Notation and explanation remain available for learning afterward." xml:space="preserve">
     <value>Ακούστε ξανά την ηχογράφηση όσες φορές χρειάζεται. Επιλέξτε μία απάντηση και υποβάλετέ την· υπολογίζεται η πρώτη απάντηση που υποβάλατε. Η μουσική σημειογραφία και η επεξήγηση θα παραμείνουν διαθέσιμες για μελέτη στη συνέχεια.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ρυθμός</value>
   </data>
   <data name="Score must have at least 4 measures." xml:space="preserve">
     <value>Το παρτιτούρα πρέπει να έχει τουλάχιστον 4 μέτρα.</value>

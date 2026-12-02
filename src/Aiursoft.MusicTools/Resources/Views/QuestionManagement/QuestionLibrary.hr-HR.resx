@@ -33,20 +33,41 @@
   <data name="Delete" xml:space="preserve">
     <value>Obriši</value>
   </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Nacrt</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Neuspjelo</value>
+  </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Legacy — nije dostupan studentima</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>Mješovito</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
     <value>Nema pronađenih pitanja. Idite u Score Library da biste stvorili jedno.</value>
   </data>
+  <data name="Pitch" xml:space="preserve">
+    <value>Visina tona</value>
+  </data>
   <data name="Preview" xml:space="preserve">
     <value>Pregled</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Obrada</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Objavljeno</value>
   </data>
   <data name="Question Library" xml:space="preserve">
     <value>Biblioteka pitanja</value>
   </data>
   <data name="Questions generated from the score library." xml:space="preserve">
     <value>Pitanja generirana iz biblioteke partitura.</value>
+  </data>
+  <data name="Rhythm" xml:space="preserve">
+    <value>Ritam</value>
   </data>
   <data name="Source Score" xml:space="preserve">
     <value>Izvorena nota</value>
