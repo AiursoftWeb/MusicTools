@@ -1,3 +1,4 @@
+@using Aiursoft.MusicTools.Entities
 @using Aiursoft.WebTools
 @model Aiursoft.MusicTools.Models.QuestionManagementViewModels.QuestionLibraryViewModel
 <div class="row mb-2 mb-xl-3">
@@ -26,7 +27,25 @@
             @foreach (var item in Model.Questions)
             {
                 <tr>
-                    <td><strong>@item.Title</strong><div class="small text-muted">@Localizer[item.Skill.ToString()] · @Localizer[item.Status.ToString()]</div>
+                    <td>
+                        <strong>@item.Title</strong>
+                        <div class="small text-muted">
+                            @(item.Skill switch
+                            {
+                                ListeningSkill.Pitch => Localizer["Pitch"],
+                                ListeningSkill.Rhythm => Localizer["Rhythm"],
+                                ListeningSkill.Mixed => Localizer["Mixed"],
+                                _ => Localizer["Pitch"]
+                            }) ·
+                            @(item.Status switch
+                            {
+                                QuestionStatus.Draft => Localizer["Draft"],
+                                QuestionStatus.Processing => Localizer["Processing"],
+                                QuestionStatus.Published => Localizer["Published"],
+                                QuestionStatus.Failed => Localizer["Failed"],
+                                _ => Localizer["Draft"]
+                            })
+                        </div>
                         @if (!item.IsFocused) { <span class="badge bg-secondary">@Localizer["Legacy — not offered to students"]</span> }
                         else { <span class="small">@Localizer["Target measure"] @(item.FocusMeasureIndex + 1) · @item.OptionCount @Localizer["versions"]</span> }
                     </td>
