@@ -36,7 +36,20 @@
             @foreach (var item in Model.Scores)
             {
                 <tr>
-                    <td><strong>@item.Name</strong><div class="small text-muted">@item.Author · @Localizer[item.ImportStatus.ToString()]</div></td>
+                    <td>
+                        <strong>@item.Name</strong>
+                        <div class="small text-muted">
+                            @item.Author ·
+                            @(item.ImportStatus switch
+                            {
+                                ScoreImportStatus.Legacy => Localizer["Legacy"],
+                                ScoreImportStatus.Processing => Localizer["Processing"],
+                                ScoreImportStatus.Ready => Localizer["Ready"],
+                                ScoreImportStatus.Failed => Localizer["Failed"],
+                                _ => Localizer["Legacy"]
+                            })
+                        </div>
+                    </td>
                     <td><span data-utc-time="@item.UploadTime.ToHtmlDateTime()"></span></td>
                     <td class="text-end">
                         <a asp-action="PreviewScore" asp-route-id="@item.Id" class="btn btn-sm btn-outline-info">

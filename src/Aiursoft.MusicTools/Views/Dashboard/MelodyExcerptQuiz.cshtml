@@ -1,3 +1,4 @@
+@using Aiursoft.MusicTools.Entities
 @model Aiursoft.MusicTools.Models.DashboardViewModels.MelodyExcerptQuizViewModel
 <div class="listening-hero mb-4">
     <span class="listening-eyebrow">@Localizer["LISTEN · NOTICE · UNDERSTAND"]</span>
@@ -26,7 +27,13 @@ else
                     <select id="question-picker" name="questionId" class="form-select">
                         @foreach (var question in Model.AvailableQuestions)
                         {
-                            <option value="@question.Id">@question.Title · @Localizer[question.Skill.ToString()] · @Localizer["Level"] @question.Difficulty</option>
+                            <option value="@question.Id">@question.Title · @(question.Skill switch
+                            {
+                                ListeningSkill.Pitch => Localizer["Pitch"],
+                                ListeningSkill.Rhythm => Localizer["Rhythm"],
+                                ListeningSkill.Mixed => Localizer["Mixed"],
+                                _ => Localizer["Pitch"]
+                            }) · @Localizer["Level"] @question.Difficulty</option>
                         }
                     </select>
                 </div>

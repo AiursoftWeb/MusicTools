@@ -19,7 +19,14 @@
 @if (score.ImportStatus != ScoreImportStatus.Ready)
 {
     <div class="card"><div class="card-body">
-        <h3>@Localizer[score.ImportStatus.ToString()]</h3>
+        <h3>@(score.ImportStatus switch
+        {
+            ScoreImportStatus.Legacy => Localizer["Legacy"],
+            ScoreImportStatus.Processing => Localizer["Processing"],
+            ScoreImportStatus.Ready => Localizer["Ready"],
+            ScoreImportStatus.Failed => Localizer["Failed"],
+            _ => Localizer["Legacy"]
+        })</h3>
         <p>@Localizer["Import creates a web-readable score while keeping your original file unchanged. Conversion runs in the background."]</p>
         @if (score.ImportError != null) { <p class="text-danger">@score.ImportError</p> }
         <a asp-action="PreviewScore" asp-route-id="@score.Id" class="btn btn-primary">@Localizer["Refresh status"]</a>

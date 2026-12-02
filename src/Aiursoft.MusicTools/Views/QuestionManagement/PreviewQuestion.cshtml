@@ -9,7 +9,24 @@
 <div class="listening-hero mb-4">
     <span class="listening-eyebrow">@Localizer["MUSICIAN'S REVIEW DESK"]</span>
     <h1>@question.Title</h1>
-    <p>@question.Score.Name · @(question.StartMeasureIndex + 1)–@(question.StartMeasureIndex + question.MeasureCount) · @Localizer[question.Skill.ToString()] · @Localizer[question.Status.ToString()]</p>
+    <p>
+        @question.Score.Name · @(question.StartMeasureIndex + 1)–@(question.StartMeasureIndex + question.MeasureCount) ·
+        @(question.Skill switch
+        {
+            ListeningSkill.Pitch => Localizer["Pitch"],
+            ListeningSkill.Rhythm => Localizer["Rhythm"],
+            ListeningSkill.Mixed => Localizer["Mixed"],
+            _ => Localizer["Pitch"]
+        }) ·
+        @(question.Status switch
+        {
+            QuestionStatus.Draft => Localizer["Draft"],
+            QuestionStatus.Processing => Localizer["Processing"],
+            QuestionStatus.Published => Localizer["Published"],
+            QuestionStatus.Failed => Localizer["Failed"],
+            _ => Localizer["Draft"]
+        })
+    </p>
     @if (question.IsFocused)
     {
         <p>@Localizer["Target measure"] @(question.FocusMeasureIndex + 1) · @Localizer["Target pitched note"] @(question.FocusNoteIndex + 1)</p>
