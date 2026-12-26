@@ -22,19 +22,19 @@
     <value>Hoàn thành lúc</value>
   </data>
   <data name="Error message" xml:space="preserve">
-    <value>Lỗi</value>
+    <value>Thông báo lỗi</value>
   </data>
   <data name="Job ID" xml:space="preserve">
     <value>Mã công việc</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Tên tác vụ</value>
+    <value>Tên công việc</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Tên hàng đợi</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Đã xếp hàng vào</value>
+    <value>Đã xếp hàng lúc</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Loại dịch vụ</value>

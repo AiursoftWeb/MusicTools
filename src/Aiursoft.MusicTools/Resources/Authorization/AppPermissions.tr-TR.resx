@@ -43,16 +43,16 @@
     <value>Kullanıcı hesaplarının kalıcı olarak silinmesine izin verir.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>Genel uygulama ayarlarının görüntülenmesine ve düzenlenmesine izin verir.</value>
+    <value>Genel uygulama ayarlarını görüntüleme ve değiştirme izni verir.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Sistem düzeyindeki bilgileri ve ayarları görüntülemeye izin verir.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>Arka plan görev panosuna erişimi ve görevleri yönetmeyi sağlar.</value>
+    <value>Arka plan işi panosunu görüntülemeye ve işleri yönetmeye izin verir.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Rol ve kullanıcılar için tüm izinleri ve atamalarını görüntüleme izni verir.</value>
+    <value>Tüm izinlerin listesini ve bunların roller ve kullanıcılara atanmalarını görüntülemeye izin verir.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Tüm kullanıcıların listesini görüntülemeye izin verir.</value>

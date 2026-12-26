@@ -55,13 +55,13 @@
     <value>คอร์ดสามเสียงไดอาโทนิก</value>
   </data>
   <data name="Diminished 7th" xml:space="preserve">
-    <value>diminished seventh</value>
+    <value>คอร์ดดิมินิชด์ 7</value>
   </data>
   <data name="Diminished Triad" xml:space="preserve">
     <value>คอร์ดสามเสียงลดทอน</value>
   </data>
   <data name="Dominant 7th" xml:space="preserve">
-    <value>Dominant 7th</value>
+    <value>คอร์ดโดมิแนนท์ 7</value>
   </data>
   <data name="Half-Diminished 7th" xml:space="preserve">
     <value>แฮฟ-ดิมินิชชด์ 7th</value>
@@ -82,7 +82,7 @@
     <value>คอร์ดไมเนอร์ 7</value>
   </data>
   <data name="Minor Triad" xml:space="preserve">
-    <value>คอร์ดตรีคายน้อย</value>
+    <value>คอร์ดสามเสียงไมเนอร์</value>
   </data>
   <data name="Mode Selector" xml:space="preserve">
     <value>ตัวเลือกโหมด</value>

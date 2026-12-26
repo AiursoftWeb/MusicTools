@@ -25,7 +25,7 @@
     <value>الثامنة عشر الموسعة</value>
   </data>
   <data name="Augmented Eleventh" xml:space="preserve">
-    <value>الخامس عشر المدّيد</value>
+    <value>الحادية عشرة الزائدة</value>
   </data>
   <data name="Augmented Fourth" xml:space="preserve">
     <value>الرابعة الزائدة</value>
@@ -55,7 +55,7 @@
     <value>الرابعة عشرة الكبرى</value>
   </data>
   <data name="Major Ninth" xml:space="preserve">
-    <value>التربة الكبيرة</value>
+    <value>التاسعة الكبرى</value>
   </data>
   <data name="Major Second" xml:space="preserve">
     <value>الدرجة الثانية الكبيرة</value>
@@ -76,7 +76,7 @@
     <value>العاشرة الكبرى</value>
   </data>
   <data name="Major Third" xml:space="preserve">
-    <value>الثلث الكبير</value>
+    <value>الثالثة الكبرى</value>
   </data>
   <data name="Major Thirteenth" xml:space="preserve">
     <value>الثلاثة عشر الكبير</value>
@@ -85,13 +85,13 @@
     <value>العشرون الكبير</value>
   </data>
   <data name="Major Twenty-First" xml:space="preserve">
-    <value>البيتان الحادي والعشرين الكبير</value>
+    <value>الحادية والعشرون الكبرى</value>
   </data>
   <data name="Minor Fourteenth" xml:space="preserve">
     <value>الرابعة عشرة الصغيرة</value>
   </data>
   <data name="Minor Ninth" xml:space="preserve">
-    <value>التراس التاسع الصغير</value>
+    <value>التاسعة الصغرى</value>
   </data>
   <data name="Minor Second" xml:space="preserve">
     <value>ثانية صغيرة</value>
@@ -127,7 +127,7 @@
     <value>الانسجام التام</value>
   </data>
   <data name="Perfect Eighteenth" xml:space="preserve">
-    <value>الخامس عشر التام</value>
+    <value>الثامنة عشرة التامة</value>
   </data>
   <data name="Perfect Eleventh" xml:space="preserve">
     <value>الخامس عشر التام</value>
@@ -148,10 +148,10 @@
     <value>الأوكتاف التام</value>
   </data>
   <data name="Perfect Twelfth" xml:space="preserve">
-    <value>الخامسة عشرة التامة</value>
+    <value>الثانية عشرة التامة</value>
   </data>
   <data name="Perfect Twenty-Second" xml:space="preserve">
-    <value>الخامسة والعشرون التامة</value>
+    <value>الثانية والعشرون التامة</value>
   </data>
   <data name="Perfect Unison" xml:space="preserve">
     <value>الطبقة الأولى التامة</value>
@@ -175,7 +175,7 @@
     <value>النغمة الأولى التي تختارها ستكون الأساس.</value>
   </data>
   <data name="The interval between the two notes will be calculated and displayed." xml:space="preserve">
-    <value>سيتم حساب الفاصل الزمني بين النوتتين وعرضه.</value>
+    <value>سيتم حساب المسافة الموسيقية بين النغمتين وعرضها.</value>
   </data>
   <data name="Unable to recognize note name" xml:space="preserve">
     <value>غير قادر على التعرف على اسم النوتة</value>

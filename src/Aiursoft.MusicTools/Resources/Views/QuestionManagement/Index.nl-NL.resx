@@ -31,7 +31,7 @@
     <value>Vraag maken</value>
   </data>
   <data name="Delete" xml:space="preserve">
-    <value>Verwijder</value>
+    <value>Verwijderen</value>
   </data>
   <data name="Delete this score from the library? Referenced scores cannot be deleted." xml:space="preserve">
     <value>Deze partituur uit de bibliotheek verwijderen? Partituren waarnaar wordt verwezen, kunnen niet worden verwijderd.</value>

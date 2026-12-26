@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>“火速执行”支持长时间运行的任务（如发送邮件或人工智能），配备用于队列管理、并行处理和取消的图形用户界面。</value>
+    <value>支持“即发即弃”的长时间运行任务（如邮件或 AI），配备用于队列管理、并行处理和取消的图形化界面。</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>“看见”音乐的语言</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>内置的角色权限访问控制（RBAC）系统，支持细粒度的权限管理。</value>
+    <value>内置基于角色的访问控制（RBAC）系统，用于细粒度权限管理。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>用户身份验证和资料管理的完整解决方案</value>
+    <value>用户身份验证和资料管理的完整解决方案。</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>一个完全响应式的布局，在桌面和移动设备上都能呈现出色效果。</value>
+    <value>完全响应式布局，在桌面和移动设备上都能完美呈现。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>一个现代化、功能丰富且高度可扩展的平台，用于构建您的下一个 Web 应用程序。</value>
+    <value>一个现代化、功能丰富且高度可扩展的基础框架，为您的下一个Web应用程序奠定坚实基础。</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>专业的调音器，帮助您校准乐器。</value>
@@ -43,10 +43,10 @@
     <value>一个简单可靠的节拍器，帮助您掌握节奏。</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI驱动的翻译</value>
+    <value>AI驱动翻译</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>所有依赖项都会自动注册，并始终可通过构造函数注入使用。</value>
+    <value>所有依赖项都会自动注册，并始终可通过构造函数注入方式使用。</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>自动深色模式</value>
@@ -58,7 +58,7 @@
     <value>自动时区处理</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>自动、由AI驱动的28种语言翻译。</value>
+    <value>自动、由人工智能驱动的 28 种语言翻译。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>后台任务处理</value>
@@ -82,10 +82,10 @@
     <value>和弦训练</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>提供 Docker 支持，实现简化且一致的部署。</value>
+    <value>自带 Docker 支持，实现简化且一致的部署。</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>全面的文档</value>
+    <value>完整文档</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>融会贯通</value>
@@ -97,19 +97,19 @@
     <value>解构十二音体系</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>在开发时请始终使用 UTC 时间，系统会自动将日期转换并显示为用户的本地时间。</value>
+    <value>在开发时仅使用 UTC，系统会自动将日期转换并显示为用户的本地时间。</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>支持 Docker，轻松部署</value>
+    <value>支持 Docker，部署更轻松</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>动态导航栏</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>轻松在多种数据库提供程序之间切换，包括 SQLite、MySQL、SQL Server，以及用于测试的内存数据库。</value>
+    <value>轻松在各种数据库提供者之间切换，包括 SQLite、MySQL、SQL Server，以及用于测试的内存数据库。</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>轻松使用内存数据库、临时文件系统、内置模拟和真实世界的 HTTP 请求模拟编写集成测试。</value>
+    <value>轻松编写集成测试，使用内存数据库、临时文件系统、内置模拟功能以及真实的 HTTP 请求模拟。</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>探索大调</value>
@@ -124,7 +124,7 @@
     <value>四部和声</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>轻松管理如清理和同步等重复任务，通过全面的图形界面监控执行历史和日志。</value>
+    <value>轻松处理如清理和同步等重复性任务，并通过功能全面的图形界面监控执行历史和日志。</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>你好，世界！</value>
@@ -133,7 +133,7 @@
     <value>识别您所听到的旋律的正确乐谱。</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>包含详尽的文档和实用示例，助您快速上手。</value>
+    <value>包含详尽的文档和实用示例，助您快速入门。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>集成文件管理</value>
@@ -196,7 +196,7 @@
     <value>播放随机旋律</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>基于角色的权限控制</value>
+    <value>基于角色的访问控制 (RBAC) 授权</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>阅读文档</value>
@@ -211,7 +211,7 @@
     <value>定时任务管理</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>无缝集成任意 OpenID Connect 提供商，支持自动角色同步。</value>
+    <value>无缝集成任何 OpenID Connect 提供商，并自动同步角色信息。</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>短旋律听写</value>
@@ -232,7 +232,7 @@
     <value>开始新项目</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>支持环境变量和数据库配置，自动优先使用环境变量以实现无缝覆盖。</value>
+    <value>支持环境变量和数据库配置，环境变量具有自动优先级，可实现无缝覆盖。</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>通过识别音乐音程来测试你的听力。</value>
@@ -247,7 +247,7 @@
     <value>乐理可能枯燥，但亲眼见证理论付诸实践却充满乐趣。本工具的核心价值在于&quot;实时同步&quot;。当您选择一个新的调时，半音圈、五度圈、钢琴键与五线谱会即刻更新。您将瞬间明白为何G大调仅有一个升号！</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>这是一个模板项目，我们将启程探索...</value>
+    <value>这是一个模板项目，我们将从这里开启探索之旅...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>工具界面预览</value>
@@ -283,7 +283,7 @@
     <value>音乐为何如此设计？</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>为什么使用 Aiursoft 模板？</value>
+    <value>为何选择 Aiursoft 模板？</value>
   </data>
 
 </root>

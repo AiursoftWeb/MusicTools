@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>「即發即忘」支援長時間執行的任務（例如電郵或人工智慧），具備圖形使用者介面以管理佇列、平行處理及取消功能。</value>
+    <value>「即發即忘」支援長時間執行的任務（例如電郵或人工智慧），具備用於佇列管理、平行處理及取消的圖形使用者介面。</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
-    <value>「睇」見音樂嘅語言</value>
+    <value>「看」見音樂的語言</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>內建的基於角色的存取控制（RBAC）系統，支援細粒度的權限管理。</value>
+    <value>內置基於角色的存取控制（RBAC）系統，用於精細化權限管理。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>一套完整的用戶身分驗證及個人資料管理方案</value>
+    <value>用戶身分認證及個人資料管理的完整解決方案。</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>一個完全響應式的佈局，無論在桌面還是流動裝置上都能呈現出優秀的外觀。</value>
+    <value>完全響應式的版面設計，在桌面及流動裝置上均呈現出色效果。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>一個現代、功能豐富且高度可擴展的基礎架構，助您打造下一個網頁應用程式。</value>
+    <value>一個現代化、功能豐富且高度可擴展的基礎，為您的下一個網頁應用程式提供強大支援。</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>專業調音器，助您調校樂器。</value>
@@ -43,10 +43,10 @@
     <value>一個簡單而可靠的節拍器，助你準確掌握節奏。</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>人工智能驅動翻譯</value>
+    <value>人工智能翻譯</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>所有相依項目均會自動註冊，並可透過建構函式注入隨時存取。</value>
+    <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>自動深色模式</value>
@@ -58,7 +58,7 @@
     <value>自動時區處理</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>自動、由人工智能驅動的28種語言翻譯。</value>
+    <value>自動、由人工智能驅動的翻譯，支援 28 種語言。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>背景工作處理</value>
@@ -85,7 +85,7 @@
     <value>內建 Docker 支援，簡化並確保部署的一致性。</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>全面文件</value>
+    <value>完整說明文件</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>融匯貫通</value>
@@ -97,19 +97,19 @@
     <value>解構十二音體系</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>在 UTC 獨立開發，系統會自動將日期轉換並顯示為用戶的本地時間。</value>
+    <value>在開發時一律使用 UTC，系統會自動將日期轉換並以用戶的本地時間顯示。</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Docker化以方便部署</value>
+    <value>Docker 化，輕鬆部署</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
-    <value>動態導航列</value>
+    <value>動態導航欄</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>輕鬆切換不同的資料庫提供者，包括 SQLite、MySQL、SQL Server，以及用於測試的記憶體資料庫。</value>
+    <value>輕鬆切換資料庫提供者，包括 SQLite、MySQL、SQL Server，以及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>輕鬆撰寫整合測試，使用記憶體資料庫、暫存檔案系統、內建模擬功能，以及真實世界的 HTTP 請求模擬。</value>
+    <value>輕鬆編寫整合測試，使用記憶體資料庫、暫存檔案系統、內建模擬功能，以及真實世界的 HTTP 請求模擬。</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>探索大調</value>
@@ -124,7 +124,7 @@
     <value>四部和聲</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>處理重複執行的工作，例如清理和同步，並透過全面的圖形使用者介面監控執行歷史記錄和日誌。</value>
+    <value>處理重複執行的工作，例如清理及同步，並透過全面的圖形介面監控執行歷史記錄及日誌。</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>你好世界！</value>
@@ -133,7 +133,7 @@
     <value>聽出旋律後，請選出正確的樂譜。</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>提供詳盡的文件及實用範例，助您快速上手。</value>
+    <value>包含詳盡的說明文件及實用範例，助您快速上手。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>整合式檔案管理</value>
@@ -172,7 +172,7 @@
     <value>小調計算機</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
-    <value>模型會根據資料註釋，在客戶端及伺服器端同時進行驗證。</value>
+    <value>模型會根據資料註解，在客戶端及伺服器端同時進行驗證。</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>支援多個資料庫提供者</value>
@@ -181,7 +181,7 @@
     <value>音樂</value>
   </data>
   <data name="Music isn&apos;t magic; it&apos;s a brilliant combination of math, physics, and patterns. Our tool reveals these patterns:" xml:space="preserve">
-    <value>音樂並非魔法，而係數學、物理同規律嘅絕妙結合。我哋嘅工具正係要揭示呢啲規律：</value>
+    <value>音樂並非魔法，而是數學、物理與規律的絕妙結合。我們的工具正是要揭示這些規律：</value>
   </data>
   <data name="MusicTools provides a collection of essential tools for musicians and students. Explore our calculators and ear training tests to enhance your musical skills." xml:space="preserve">
     <value>MusicTools 提供一系列對音樂人及學生而言不可或缺的工具。透過我們的計算機及聽力訓練測試，提升你的音樂技巧。</value>
@@ -190,28 +190,28 @@
     <value>開啟</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
-    <value>OpenID Connect 集成</value>
+    <value>OpenID Connect 整合</value>
   </data>
   <data name="Play Random Melody" xml:space="preserve">
     <value>播放隨機旋律</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC 權限管理</value>
+    <value>基於角色的存取控制授權</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>閱讀文件</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>響應式設計</value>
+    <value>自適應設計</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>穩健的整合測試</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
-    <value>排程工作管理</value>
+    <value>定時工作管理</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>無縫整合任何 OpenID Connect 提供者，並自動同步角色</value>
+    <value>無縫整合任何 OpenID Connect 供應商，並自動同步角色權限。</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>短旋律聽寫</value>
@@ -220,7 +220,7 @@
     <value>智能設定覆蓋</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>智能深色模式，可根據用戶系統設定自動調整。</value>
+    <value>智能暗黑模式，可根據用戶系統設定自動調整。</value>
   </data>
   <data name="Start Test" xml:space="preserve">
     <value>開始測試</value>
@@ -229,7 +229,7 @@
     <value>開始訓練</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
-    <value>開始新專案</value>
+    <value>開始新項目</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>支援環境變數及資料庫支援的設定，並自動優先使用環境變數以實現無縫覆蓋。</value>
@@ -238,16 +238,16 @@
     <value>測試你的聽覺，辨認音樂音程。</value>
   </data>
   <data name="The Magic of the Circle of Fifths" xml:space="preserve">
-    <value>五度圈嘅魔力</value>
+    <value>五度圈的魔力</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>導航欄會根據用戶角色和權限自動調整。</value>
+    <value>導覽列會根據用戶角色和權限自動調整。</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
-    <value>理論可能好枯燥，但睇住佢實際應用就好有趣。呢個工具嘅核心價值係『實時同步』。當你揀選一個新調時，色環、五度圈、鋼琴鍵同埋五線譜都會即刻更新。你即刻就會明白點解G大調只有一個升號！</value>
+    <value>理論或許枯燥，但觀察其實際運作卻充滿樂趣。本工具的核心價值在於「實時同步」。當您選擇一個新調時，半音階圓環、五度圈、鋼琴鍵盤及五線譜都會即時更新。您將立刻明白為何 G 大調只有一個升號！</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>這是一個範本專案，我們將啟程展開探索之旅…</value>
+    <value>這是一個模板項目，我們在此展開探索之旅...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>工具介面預覽</value>
@@ -271,19 +271,19 @@
     <value>歡迎使用 MusicTools</value>
   </data>
   <data name="Welcome to the interactive music theory tool. We help you connect the abstract concepts of music theory—the Chromatic Scale, the Circle of Fifths, and the piano keyboard—allowing you to truly &apos;see&apos; how music works." xml:space="preserve">
-    <value>歡迎使用互動式樂理工具。我們幫助你連結樂理的抽象概念——包括半音階、五度循環以及鋼琴鍵盤——讓你真正「睇」透音樂嘅運作原理。</value>
+    <value>歡迎使用互動式樂理工具。我們助您連結樂理的抽象概念——包括半音階、五度圈以及鋼琴鍵盤——讓您真正「看」透音樂的運作原理。</value>
   </data>
   <data name="Whether you are a beginner student, a curious enthusiast, or an experienced producer, this tool will provide an intuitive sandbox for exploring keys, harmony, and scale structures." xml:space="preserve">
-    <value>無論你係初學學生、充滿好奇心嘅愛好者，抑或係經驗豐富嘅製作人，呢個工具都會提供一個直觀嘅沙盒環境，讓你探索調性、和聲同音階結構。</value>
+    <value>無論您是初學者、充滿好奇心的愛好者，還是經驗豐富的製作人，本工具都提供直觀的沙盒環境，讓您探索調性、和聲與音階結構。</value>
   </data>
   <data name="Why is an octave divided into 12 keys? Modern music is built on &apos;12-Tone Equal Temperament,&apos; a brilliant mathematical compromise that allows all keys to sound &apos;acceptable.&apos; Our Chromatic Circle makes this abstract pitch system visually intuitive." xml:space="preserve">
-    <value>點解一個八度要分成12個音？現代音樂建基於「十二平均律」，呢個係一個絕妙嘅數學折衷方案，令到所有調聽起嚟都「可以接受」。我哋嘅「Chromatic Circle」就令到呢個抽象嘅音高系統變得一目了然。</value>
+    <value>為何一個八度分為 12 個音？現代音樂建基於「十二平均律」，這是一個精妙的數學折衷方案，使所有調性聽起來都和諧自然。我們的半音階圓環讓這個抽象的音高系統一目了然。</value>
   </data>
   <data name="Why is music designed this way?" xml:space="preserve">
-    <value>點解音樂係咁樣設計嘅？</value>
+    <value>為何音樂會如此設計？</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>點解要使用 Aiursoft 模板？</value>
+    <value>為何要使用 Aiursoft 模板？</value>
   </data>
 
 </root>

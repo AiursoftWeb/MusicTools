@@ -37,7 +37,7 @@
     <value>Φόρτωση των σύντομων εκδοχών…</value>
   </data>
   <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
-    <value>Συγκρίνετε μόνο τη θέση του μέτρου {0}, τον νотаρισμένο ήχο {1}. Για τον ρυθμό, συγκρίνετε αυτόν τον ήχο με τον επόμενο.</value>
+    <value>Συγκρίνετε μόνο τη θέση του μέτρου {0}, τη νότα με τονικό ύψος {1}. Για τον ρυθμό, συγκρίνετε αυτή τη νότα με την επόμενη.</value>
   </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Προετοιμασία ήχου…</value>

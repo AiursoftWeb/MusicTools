@@ -88,7 +88,7 @@
     <value>एप्लिकेशन चलाने के लिए `F5` दबाएं।</value>
   </data>
   <data name="Property" xml:space="preserve">
-    <value>गुणवत्ता</value>
+    <value>गुण</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
     <value>पुल रिक्वेस्ट</value>
@@ -124,7 +124,7 @@
     <value>निम्नलिखित स्क्रिप्ट आपके Ubuntu सर्वर पर इस एप्लिकेशन को इंस्टॉल/अपडेट करेगी। Ubuntu 25.04 का समर्थन करता है।</value>
   </data>
   <data name="Value" xml:space="preserve">
-    <value>मूल्य</value>
+    <value>मान</value>
   </data>
   <data name="Visit http://localhost:5000." xml:space="preserve">
     <value>http://localhost:5000 पर जाएं।</value>

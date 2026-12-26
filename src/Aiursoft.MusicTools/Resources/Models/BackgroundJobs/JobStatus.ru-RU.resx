@@ -22,7 +22,7 @@
     <value>Отменено</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Сбой</value>
+    <value>Ошибка</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Ожидание</value>
@@ -31,7 +31,7 @@
     <value>Обработка</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Успешно</value>
+    <value>Успех</value>
   </data>
 
 </root>

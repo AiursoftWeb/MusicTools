@@ -79,7 +79,7 @@
     <value>Informazioni</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Tonalità</value>
+    <value>Chiave</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Ascolta la differenza in: {0}</value>

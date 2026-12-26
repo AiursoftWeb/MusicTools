@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Suport pentru sarcini de lungă durată (cum ar fi e-mailurile sau AI) de tip &quot;fire-and-forget&quot;, cu o interfață grafică pentru gestionarea cozii, procesare paralelă și anulare.</value>
+    <value>Suport „fire-and-forget” pentru sarcini de lungă durată (cum ar fi emailurile sau AI), cu o interfață grafică pentru gestionarea cozii, procesare paralelă și anulare.</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>„Vedeți” Limba Muzicii</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Un sistem integrat de control al accesului bazat pe roluri (RBAC) pentru gestionarea fină a permisiunilor.</value>
+    <value>Un sistem integrat de Control al Accesului Bazat pe Roluri (RBAC) pentru gestionarea granulară a permisiunilor.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>O soluție completă pentru autentificarea utilizatorilor și gestionarea profilurilor.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>Un layout complet responsive care arată excelent atât pe desktop, cât și pe dispozitive mobile.</value>
+    <value>Un layout complet responsive care arată excelent atât pe dispozitive desktop, cât și pe cele mobile.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>O bază modernă, bogată în funcționalități și extrem de extensibilă pentru aplicația web următoare.</value>
+    <value>O fundație modernă, bogată în funcționalități și extrem de extensibilă pentru următoarea ta aplicație web.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>Un acordor profesional pentru a vă ajuta să acordați instrumentele.</value>
@@ -43,16 +43,16 @@
     <value>Un metronom simplu și sigur pentru a vă ajuta să păstrați ritmul.</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Traduceri accelerate de inteligență artificială</value>
+    <value>Traduceri alimentate de Inteligență Artificială</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Toate dependențele sunt înregistrate automat și sunt întotdeauna disponibile prin injecția de constructor.</value>
+    <value>Toate dependențele sunt înregistrate automat și sunt întotdeauna disponibile prin injectare în constructor.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
-    <value>Mod automat întunecat</value>
+    <value>Mod Întunecat Automat</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Injecție automată de dependențe</value>
+    <value>Injectare Automată de Dependințe</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Gestionare automată a fusurilor orare</value>
@@ -64,7 +64,7 @@
     <value>Procesare sarcini în fundal</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
-    <value>Gestionare utilizatori integrată</value>
+    <value>Gestionare Utilizatori Integrată</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
     <value>Calculează scale și acorduri majore pe baza unei note de bază.</value>
@@ -85,7 +85,7 @@
     <value>Include suport pentru Docker pentru implementări simplificate și consistente.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>Documentație completă</value>
+    <value>Documentație Cuprinzătoare</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>Conectând totul</value>
@@ -97,19 +97,19 @@
     <value>Deconstrucția Sistemului de 12 Tonuri</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Dezvoltați exclusiv în UTC, în timp ce sistemul convertește și afișează automat datele în fereastra de timp locală a utilizatorului.</value>
+    <value>Dezvoltați exclusiv în UTC, în timp ce sistemul convertește și afișează automat datele în fusul orar local al utilizatorului.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerizat pentru o implementare ușoară</value>
+    <value>Dockerizat pentru implementare ușoară</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
-    <value>Bară de navigare dinamică</value>
+    <value>Bara de Navigare Dinamică</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Schimba ușor între furnizorii de baze de date, inclusiv SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
+    <value>Schimbați ușor între furnizorii de baze de date, inclusiv SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Scrieți ușor teste de integrare folosind baze de date în memorie, sisteme de fișiere temporare, mock-uri integrate și simulare de cereri HTTP din lumea reală.</value>
+    <value>Scrieți ușor teste de integrare folosind baze de date în memorie, sisteme de fișiere temporare, mocking integrat și simulare a cererilor HTTP din lumea reală.</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>Explorează Tonurile Majore</value>
@@ -118,7 +118,7 @@
     <value>Explorează Minorul</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Oferește un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarelor și protecția confidențialității.</value>
+    <value>Oferă un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarurilor și protecție a confidențialității.</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>Harmonie pe patru voci</value>
@@ -127,16 +127,16 @@
     <value>Gestionează sarcinile periodice, cum ar fi curățarea și sincronizarea, cu o interfață grafică completă pentru monitorizarea istoricului de execuție și a jurnalelor.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
-    <value>Salut lume!</value>
+    <value>Salut Lume!</value>
   </data>
   <data name="Identify the correct musical notation for the melody you hear." xml:space="preserve">
     <value>Identificați notația muzicală corectă pentru melodia pe care o auziți.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Include documentație extensivă și exemple practice pentru a începe rapid.</value>
+    <value>Include documentație extinsă și exemple practice pentru a te pune rapid pe drum.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
-    <value>Gestionare integrată de fișiere</value>
+    <value>Gestionare Integrată a Fișierelor</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Calculator de Intervale</value>
@@ -175,7 +175,7 @@
     <value>Modelele sunt validate pe ambele părți, client și server, pe baza anotărilor de date.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Suport pentru mai multe furnizori de baze de date</value>
+    <value>Suport pentru mai mulți furnizori de baze de date</value>
   </data>
   <data name="Music" xml:space="preserve">
     <value>Muzică</value>
@@ -199,10 +199,10 @@
     <value>Autorizare RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Citește documentul</value>
+    <value>Citește documentația</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Design responsiv</value>
+    <value>Design Responsiv</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Testare de integrare robustă</value>
@@ -211,13 +211,13 @@
     <value>Gestionarea sarcinilor programate</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Integrează ușor cu orice furnizor OpenID Connect, cu sincronizare automată a rolurilor.</value>
+    <value>Integrați-vă fără probleme cu orice furnizor OpenID Connect, cu sincronizare automată a rolurilor.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Ditare a unei melodii scurte</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Supravățuiri inteligente de configurare</value>
+    <value>Suprascrieri inteligente de configurare</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mod întunecat inteligent care se adaptează la setările sistemului utilizatorului.</value>
@@ -229,10 +229,10 @@
     <value>Începe antrenamentul</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
-    <value>Începe un proiect nou</value>
+    <value>Începeți un proiect nou</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Suportă atât variabilele de mediu, cât și setările stocate în baza de date, cu prioritate automată acordată variabilelor de mediu pentru suprascrieri fără probleme.</value>
+    <value>Suportă atât variabilele de mediu, cât și setările stocate în baza de date, cu prioritate automată acordată variabilelor de mediu pentru suprascrieri fără efort.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Testează-ți auzul identificând intervale muzicale.</value>
@@ -247,7 +247,7 @@
     <value>Teoria poate fi aridă, dar este distractiv să o vezi în acțiune. Valoarea de bază a acestui instrument este &apos;sincronizarea în timp real&apos;. Când selectezi o nouă tonalitate, Cercul Cromatic, Cercul cvintelor, clapele de pian și notația pe portativ se actualizează instantaneu. Vei înțelege imediat de ce Sol Major are un singur diez!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Acesta este un proiect tip, unde începem călătoria...</value>
+    <value>Acesta este un proiect tip, de unde începem călătoria...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Previzualizare Interfață Instrument</value>
@@ -265,7 +265,7 @@
     <value>Tunere</value>
   </data>
   <data name="Welcome" xml:space="preserve">
-    <value>Bine ați venit</value>
+    <value>Bun venit</value>
   </data>
   <data name="Welcome to MusicTools" xml:space="preserve">
     <value>Bine ați venit la MusicTools</value>
@@ -283,7 +283,7 @@
     <value>De ce este muzica concepută în acest fel?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>De ce să folosești șablonul Aiursoft?</value>
+    <value>De ce să folosești Șablonul Aiursoft?</value>
   </data>
 
 </root>

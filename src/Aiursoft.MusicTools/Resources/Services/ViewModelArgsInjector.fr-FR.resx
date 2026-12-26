@@ -109,7 +109,7 @@
     <value>Harmonie à quatre voix</value>
   </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
-    <value>Dictée de harmonie à quatre voix</value>
+    <value>Dictée d'harmonie à quatre voix</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Paramètres globaux</value>
@@ -148,7 +148,7 @@
     <value>Connectez-vous pour accéder à toutes les fonctionnalités.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>Calculateur Majeur</value>
+    <value>Calculateur de gammes majeures</value>
   </data>
   <data name="Manage" xml:space="preserve">
     <value>Gérer</value>
@@ -253,7 +253,7 @@
     <value>Non autorisé</value>
   </data>
   <data name="Upload Score" xml:space="preserve">
-    <value>Télécharger la partition</value>
+    <value>Téléverser une partition</value>
   </data>
   <data name="User Details" xml:space="preserve">
     <value>Détails de l&apos;utilisateur</value>

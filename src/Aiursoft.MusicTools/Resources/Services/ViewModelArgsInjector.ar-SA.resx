@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>الوصول مرفوض</value>
+    <value>الوصول ممنوع</value>
   </data>
   <data name="Admin" xml:space="preserve">
     <value>المشرف</value>
@@ -49,7 +49,7 @@
     <value>تغيير الملف الشخصي</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
-    <value>حاسبة النغمات</value>
+    <value>حاسبة التآلفات</value>
   </data>
   <data name="Chord training" xml:space="preserve">
     <value>تدريب الأوتار</value>
@@ -124,16 +124,16 @@
     <value>خطأ الخادم الداخلي</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
-    <value>حاسبة الفواصل الزمنية</value>
+    <value>حاسبة المسافات الموسيقية</value>
   </data>
   <data name="Interval Exam" xml:space="preserve">
-    <value>امتحان الفترات</value>
+    <value>اختبار المسافات الموسيقية</value>
   </data>
   <data name="Interval test" xml:space="preserve">
-    <value>اختبار الفترة</value>
+    <value>اختبار المسافات الموسيقية</value>
   </data>
   <data name="Interval training" xml:space="preserve">
-    <value>التدريب الفاصل</value>
+    <value>تدريب المسافات الموسيقية</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>حظر الحساب</value>
@@ -145,7 +145,7 @@
     <value>سجّل الدخول للوصول إلى جميع الميزات.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>حاسبة المقام الرئيسي</value>
+    <value>حاسبة السلم الكبير</value>
   </data>
   <data name="Manage" xml:space="preserve">
     <value>إدارة</value>
@@ -211,7 +211,7 @@
     <value>مكتبة النوتات</value>
   </data>
   <data name="Score Preview" xml:space="preserve">
-    <value>معاينة النتيجة</value>
+    <value>معاينة النوتة الموسيقية</value>
   </data>
   <data name="Self Host" xml:space="preserve">
     <value>استضافة ذاتية</value>
@@ -223,7 +223,7 @@
     <value>الإعدادات</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
-    <value>دكتاتية لحن قصيرة</value>
+    <value>إملاء لحن قصير</value>
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>تسجيل الخروج</value>
@@ -244,13 +244,13 @@
     <value>أدوات</value>
   </data>
   <data name="Tuner" xml:space="preserve">
-    <value>مُنَظِّم</value>
+    <value>موالف</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>غير مصرح</value>
   </data>
   <data name="Upload Score" xml:space="preserve">
-    <value>تحميل المصاحبة</value>
+    <value>رفع نوتة موسيقية</value>
   </data>
   <data name="User Details" xml:space="preserve">
     <value>تفاصيل المستخدم</value>

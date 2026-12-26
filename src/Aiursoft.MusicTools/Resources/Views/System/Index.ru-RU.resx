@@ -25,7 +25,7 @@
     <value>Обзор серверного окружения приложения, его процессов и текущего контекста запроса.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
-    <value>Применено / Определено</value>
+    <value>Примененные / Определенные</value>
   </data>
   <data name="Are you sure you want to restart the application? This action is irreversible and will terminate all active connections." xml:space="preserve">
     <value>Вы уверены, что хотите перезапустить приложение? Это действие необратимо и завершит все активные подключения.</value>
@@ -34,7 +34,7 @@
     <value>Архитектура процессора</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Ядра ЦП</value>
+    <value>Ядра процессора</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
@@ -43,7 +43,7 @@
     <value>Подтвердите перезапуск приложения</value>
   </data>
   <data name="Created" xml:space="preserve">
-    <value>Создана</value>
+    <value>Создано</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>Зона опасности</value>
@@ -61,13 +61,13 @@
     <value>Контейнер Docker</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Среда</value>
+    <value>Окружение</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>Память GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
-    <value>Режим ГС</value>
+    <value>Режим сборщика мусора</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
     <value>Количество дескрипторов</value>
@@ -100,7 +100,7 @@
     <value>Путь</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Ожидают: {0}</value>
+    <value>В ожидании: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Архитектура процесса</value>

@@ -25,7 +25,7 @@
     <value>Aiursoft Music Tools - 音楽理論の抽象的な概念——全音階、五度圏、ピアノの鍵盤——をつなげ、音楽がどのように機能しているかを本当に「見る」ことができるようになります。</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Aiursoft Template - 次のウェブアプリケーションのためのモダンで機能豊富かつ拡張性の高い基盤</value>
+    <value>Aiursoft Template - モダンで機能豊富、そして高い拡張性を備えた、次世代のWebアプリケーションの基盤。</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>コミュニティ</value>
@@ -34,16 +34,16 @@
     <value>貢献</value>
   </data>
   <data name="Documentation" xml:space="preserve">
-    <value>ドキュメンテーション</value>
+    <value>ドキュメント</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>開始する</value>
+    <value>はじめに</value>
   </data>
   <data name="Github" xml:space="preserve">
-    <value>Github</value>
+    <value>GitHub</value>
   </data>
   <data name="Legal" xml:space="preserve">
-    <value>法的</value>
+    <value>法的情報</value>
   </data>
   <data name="Licence" xml:space="preserve">
     <value>ライセンス</value>
@@ -52,7 +52,7 @@
     <value>プロジェクト</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
-    <value>問題を報告する</value>
+    <value>問題を報告</value>
   </data>
   <data name="Resources" xml:space="preserve">
     <value>リソース</value>

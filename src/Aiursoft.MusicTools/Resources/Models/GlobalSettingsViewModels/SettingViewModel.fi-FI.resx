@@ -40,7 +40,7 @@
     <value>Avain</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Enimmäiskoko (Mt)</value>
+    <value>Maksimikoko (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nimi</value>

@@ -52,7 +52,7 @@
     <value>Putar</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Sedang Diproses</value>
+    <value>Diproses</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>Siap</value>

@@ -64,7 +64,7 @@
     <value>قد تكون الإجابة</value>
   </data>
   <data name="Measures" xml:space="preserve">
-    <value>إيقاعات</value>
+    <value>الموازير</value>
   </data>
   <data name="Mixed" xml:space="preserve">
     <value>مختلط</value>
@@ -82,7 +82,7 @@
     <value>تشغيل</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>قيد المعالجة</value>
+    <value>جاري المعالجة</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>منشور</value>
@@ -118,10 +118,10 @@
     <value>قصير–طويل (1:3)</value>
   </data>
   <data name="Source Score" xml:space="preserve">
-    <value>درجة المصدر</value>
+    <value>النوتة المصدر</value>
   </data>
   <data name="Start Measure" xml:space="preserve">
-    <value>بداية الميزا</value>
+    <value>مازورة البداية</value>
   </data>
   <data name="Suggest another version at this location" xml:space="preserve">
     <value>اقترح نسخة أخرى في هذا الموضع</value>
@@ -148,7 +148,7 @@
     <value>سحب السؤال القديم</value>
   </data>
   <data name="Withdraw to edit" xml:space="preserve">
-    <value>سحب للنعديل</value>
+    <value>سحب للتعديل</value>
   </data>
 
 </root>

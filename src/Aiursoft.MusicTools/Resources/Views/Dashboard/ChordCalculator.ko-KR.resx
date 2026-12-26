@@ -34,10 +34,10 @@
     <value>화음의 근음</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
-    <value>오른쪽의 원</value>
+    <value>5도권</value>
   </data>
   <data name="Degree Selector" xml:space="preserve">
-    <value>음계 선택기</value>
+    <value>도수 선택기</value>
   </data>
   <data name="Detected Chord Info" xml:space="preserve">
     <value>감지된 코드 정보</value>
@@ -49,7 +49,7 @@
     <value>디아토닉 화음</value>
   </data>
   <data name="Diatonic Presets" xml:space="preserve">
-    <value>다성음 사전 설정</value>
+    <value>디아토닉 프리셋</value>
   </data>
   <data name="Diatonic Triads" xml:space="preserve">
     <value>디아토닉 3 화음</value>
@@ -70,10 +70,10 @@
     <value>인터랙티브 피아노</value>
   </data>
   <data name="Invalid Chord" xml:space="preserve">
-    <value>음표가 유효하지 않습니다</value>
+    <value>유효하지 않은 코드</value>
   </data>
   <data name="Major 7th" xml:space="preserve">
-    <value>마이너 7th</value>
+    <value>메이저 7th</value>
   </data>
   <data name="Major Triad" xml:space="preserve">
     <value>장화음</value>
@@ -82,7 +82,7 @@
     <value>마이너 7th</value>
   </data>
   <data name="Minor Triad" xml:space="preserve">
-    <value>단음화음</value>
+    <value>단3화음</value>
   </data>
   <data name="Mode Selector" xml:space="preserve">
     <value>모드 선택기</value>

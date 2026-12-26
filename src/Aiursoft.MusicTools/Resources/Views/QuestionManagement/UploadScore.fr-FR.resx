@@ -46,10 +46,10 @@
     <value>Montrez-moi comment exporter</value>
   </data>
   <data name="Upload New Score" xml:space="preserve">
-    <value>Télécharger une nouvelle partition</value>
+    <value>Téléverser une nouvelle partition</value>
   </data>
   <data name="Upload and Save" xml:space="preserve">
-    <value>Télécharger et enregistrer</value>
+    <value>Téléverser et enregistrer</value>
   </data>
   <data name="e.g. Mozart Sonata No. 16" xml:space="preserve">
     <value>ex. Sonate no 16 de Mozart</value>

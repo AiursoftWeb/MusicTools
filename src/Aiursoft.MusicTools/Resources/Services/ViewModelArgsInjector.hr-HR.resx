@@ -61,13 +61,13 @@
     <value>Nadzorna ploča</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
-    <value>Brisanje računa</value>
+    <value>Obriši račun</value>
   </data>
   <data name="Delete Role" xml:space="preserve">
-    <value>Brisanje uloge</value>
+    <value>Obriši ulogu</value>
   </data>
   <data name="Delete User" xml:space="preserve">
-    <value>Obriši korisnika</value>
+    <value>Briši korisnika</value>
   </data>
   <data name="Deploy" xml:space="preserve">
     <value>Postavi</value>
@@ -91,7 +91,7 @@
     <value>Izvoz MusicXML-a iz MuseScorea</value>
   </data>
   <data name="Features" xml:space="preserve">
-    <value>Značajke</value>
+    <value>Funkcionalnosti</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>Četvorodijelna harmonija</value>
@@ -100,7 +100,7 @@
     <value>Diktatura četvorglasne harmonije</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Početna</value>
@@ -133,7 +133,7 @@
     <value>Prijava</value>
   </data>
   <data name="Login to get access to all features." xml:space="preserve">
-    <value>Prijavite se da biste dobili pristup svim funkcijama.</value>
+    <value>Prijavite se za pristup svim funkcijama.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
     <value>Kalkulator za velike tone</value>
@@ -160,10 +160,10 @@
     <value>Nije pronađeno</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalji dozvola</value>
+    <value>Detalji dopuštenja</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Dovrjene</value>
+    <value>Dozvole</value>
   </data>
   <data name="Personal" xml:space="preserve">
     <value>Osobno</value>

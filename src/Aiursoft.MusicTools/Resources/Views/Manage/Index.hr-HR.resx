@@ -25,7 +25,7 @@
     <value>Promijenite postavke svog računa</value>
   </data>
   <data name="Change your avatar" xml:space="preserve">
-    <value>Promijenite svoju avatara</value>
+    <value>Promijenite svoj avatar</value>
   </data>
   <data name="Change your password" xml:space="preserve">
     <value>Promijenite svoju lozinku</value>
@@ -43,13 +43,13 @@
     <value>Izbrišite podatke svog računa</value>
   </data>
   <data name="Success!" xml:space="preserve">
-    <value>Uspjeh!</value>
+    <value>Uspješno!</value>
   </data>
   <data name="You can&apos;t change your password because local authentication is disabled. Please edit your profile from the" xml:space="preserve">
     <value>Ne možete promijeniti lozinku jer je lokalna autentifikacija onemogućena. Molimo vas da uredite svoj profil putem</value>
   </data>
   <data name="auth provider" xml:space="preserve">
-    <value>davatelj autenticacije</value>
+    <value>pružatelja autentifikacije</value>
   </data>
 
 </root>

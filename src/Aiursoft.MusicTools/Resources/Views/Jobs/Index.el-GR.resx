@@ -22,7 +22,7 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Εργασίες στο Παρασκήνιο</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -31,16 +31,16 @@
     <value>Ακυρώθηκε</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Δημιουργεί δοκιμαστικές εργασίες σε διαφορετικές ουρές (15-30s ύπνος, 10% ρυθμός αποτυχίας). Οι εργασίες σε διαφορετικές ουρές εκτελούνται παράλληλα.</value>
+    <value>Δημιουργεί δοκιμαστικές εργασίες σε διαφορετικές ουρές (αναμονή 15-30 δευτ., ποσοστό αποτυχίας 10%). Οι εργασίες σε διαφορετικές ουρές εκτελούνται παράλληλα.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Απέτυχε</value>
   </data>
   <data name="Finished At" xml:space="preserve">
-    <value>Ολοκληρώθηκε Στις</value>
+    <value>Ολοκληρώθηκε στις</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Όνομα Εργασίας</value>
+    <value>Όνομα εργασίας</value>
   </data>
   <data name="Last run" xml:space="preserve">
     <value>Τελευταία εκτέλεση</value>
@@ -49,13 +49,13 @@
     <value>Παρακολουθήστε και διαχειριστείτε ουρές εργασιών στο παρασκήνιο και την κατάσταση εκτέλεσής τους.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Παρακολούθηση και διαχείριση δεικτών εργασιών παρασκηνίου. Εκτέλεση οποιασδήποτε εγγεγραμμένης εργασίας χειροκίνητα ή αφήστε τον προγραμματιστή να την εκτελέσει αυτόματα.</value>
+    <value>Παρακολούθηση και διαχείριση ουρών εργασιών παρασκηνίου. Εκκινήστε οποιαδήποτε καταχωρημένη εργασία χειροκίνητα ή επιτρέψτε στον προγραμματιστή να την εκτελεί αυτόματα.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>Δεν εκτελέστηκε ποτέ</value>
+    <value>Δεν εκτελέστηκε</value>
   </data>
   <data name="New Job A" xml:space="preserve">
-    <value>Νέος Α Εργασία</value>
+    <value>Νέο Έργο Α</value>
   </data>
   <data name="New Job B" xml:space="preserve">
     <value>Νέο Έργο B</value>
@@ -64,31 +64,31 @@
     <value>Δεν έχουν καταχωρηθεί εργασίες παρασκηνίου. Προσθέστε εργασίες χρησιμοποιώντας τις services.AddBackgroundJob&lt;TJob&gt;() στο Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
-    <value>Κανένα εργασίες</value>
+    <value>Καμία εργασία</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
     <value>Δεν έχουν εκτελεστεί εργασίες την τελευταία ώρα.</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Εκκρεμεί</value>
+    <value>Αναμονή</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>Επεξεργασία</value>
   </data>
   <data name="Queue" xml:space="preserve">
-    <value>Πίνακας Ουρών</value>
+    <value>Δομή αναμονής</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Όνομα Ουράς</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>Ουράστηκε Στις</value>
+    <value>Προστέθηκε στην Ουρά Στις</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>Πρόσφατο Ιστορικό Εκτελέσεων</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
-    <value>Κατεγεγραμμένες Εργασίες</value>
+    <value>Εγγεγραμμένες Εργασίες</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>
@@ -97,7 +97,7 @@
     <value>Επιτυχία</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>Εκτέλεση Τώρα</value>
+    <value>Εκτέλεση τώρα</value>
   </data>
   <data name="last hour" xml:space="preserve">
     <value>τελευταία ώρα</value>

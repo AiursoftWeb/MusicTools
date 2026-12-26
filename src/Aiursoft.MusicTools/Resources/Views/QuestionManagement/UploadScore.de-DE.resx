@@ -40,7 +40,7 @@
     <value>Die Originaldateien bleiben vertraulich. Der Import läuft im Hintergrund; Sie können die normalisierte Partitur vor dem Erstellen von Fragen in der Vorschau ansehen.</value>
   </data>
   <data name="Score Name" xml:space="preserve">
-    <value>Notenname</value>
+    <value>Partiturname</value>
   </data>
   <data name="Show me how to export" xml:space="preserve">
     <value>Zeig mir, wie ich exportieren kann</value>

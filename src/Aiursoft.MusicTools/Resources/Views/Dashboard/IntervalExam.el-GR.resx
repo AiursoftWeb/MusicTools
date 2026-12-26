@@ -91,4 +91,7 @@
     <value>Λάθος.</value>
   </data>
 
+  <data name="What is the {0} of the note above?" xml:space="preserve">
+    <value>Ποια είναι η {0} της παραπάνω νότας;</value>
+  </data>
 </root>

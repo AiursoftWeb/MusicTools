@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;Fire-and-forget&quot;-støtte til langvarige opgaver (som emails eller AI), med en brugergrænseflade til køhåndtering, parallell behandling og afbrydelse.</value>
+    <value>"Fire-and-forget"-støtte til langvarige opgaver (som e-mails eller AI), med en brugergrænseflade til køstyring, parallel behandling og annullering.</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>&apos;Se&apos; Musikens Sprog</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>En indbygget system til adgangsstyring baseret på roller (RBAC) til detaljeret tilladelsesstyring.</value>
+    <value>Et indbygget Role-Based Access Control (RBAC)-system til finjusteret tilladelseshåndtering.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>En komplet løsning til brugerautentificering og profilhåndtering.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>En fuldt responsiv layout, der ser flot ud på både desktop- og mobilenheder.</value>
+    <value>Et fuldt responsivt layout, der ser fantastisk ud på både stationære og mobile enheder.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>En moderne, funktionstæt og højt udvidelsesbar grundlag til din næste webapplikation.</value>
+    <value>Et moderne, funktionsrigt og højgradigt udvideligt fundament til din næste webapplikation.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>En professionel stemmer til at hjælpe dig med at stemme dine instrumenter.</value>
@@ -46,25 +46,25 @@
     <value>AI-drevne oversættelser</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Alle afhængigheder registreres automatisk og er altid tilgængelige via konstruktør-injektion.</value>
+    <value>Alle afhængigheder registreres automatisk og er altid tilgængelige via konstruktor-injektion.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
-    <value>Automatisk mørk tilstand</value>
+    <value>Automatisk Mørk Tilstand</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Automatisk afhængighedsinjektion</value>
+    <value>Automatisk Afhængighedsinjektion</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Automatisk tidszonenhåndtering</value>
+    <value>Automatisk tidszonestyring</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>Automatisk, AI-drevet oversættelse til 28 sprog.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Baggrundsjobhåndtering</value>
+    <value>Behandling af baggrundsjob</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
-    <value>Indbygget brugerstyring</value>
+    <value>Indbygget brugeradministration</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
     <value>Beregn store skaler og akkorder ud fra en grundtone.</value>
@@ -82,10 +82,10 @@
     <value>Akkoordtræning</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Kommer med Docker-understøttelse til forenklet og konsekvent implementering.</value>
+    <value>Kommer med Docker-understøttelse til forenklet og konsistent implementering.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>Udførlig dokumentation</value>
+    <value>Omfattende Dokumentation</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>Forbinder alt</value>
@@ -103,13 +103,13 @@
     <value>Dockeriseret til nem installation</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
-    <value>Dynamisk navigation</value>
+    <value>Dynamisk Navigationslinje</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Skift nemt mellem databaseudbydere, herunder SQLite, MySQL, SQL Server og en i-hukommelsesdatabase til test.</value>
+    <value>Skift nemt mellem databaseudbydere, herunder SQLite, MySQL, SQL Server og en in-memory-database til test.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Skriv integrations-tester let og nemt ved hjælp af minnebaserede databaser, midlertidige filsystemer, indbygget mockning og simulering af virkelige HTTP-anmodninger.</value>
+    <value>Skriv integreringstests uden problemer ved hjælp af hukommelsesbaserede databaser, midlertidige filsystemer, indbygget mockning og simulering af virkelige HTTP-anmodninger.</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>Udforsk Dur</value>
@@ -118,13 +118,13 @@
     <value>Udforsk Dur</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Funktioner et indbygget filhåndteringssystem med automatisk avatarkomprimering og privatlivsbeskyttelse.</value>
+    <value>Har et indbygget filhåndteringssystem med automatisk avatarkomprimering og privatlivsbeskyttelse.</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>Firestemt harmoni</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Håndter gentagende opgaver som rydning og synkronisering med en omfattende brugergrænseflade til overvågning af udførelseshistorik og logfiler.</value>
+    <value>Håndtér gentagende opgaver som rydning og synkronisering med en omfattende brugergrænseflade til overvågning af udførelseshistorik og logfiler.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Hej Verden!</value>
@@ -133,10 +133,10 @@
     <value>Find den korrekte musikalske notation for melodien, du hører.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Inkluderer omfattende dokumentation og praktiske eksempler, så du hurtigt kan komme i gang.</value>
+    <value>Inkluderer omfattende dokumentation og praktiske eksempler, så du kan komme i gang hurtigt.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
-    <value>Integreret filhåndtering</value>
+    <value>Integreret Filhåndtering</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Intervalregner</value>
@@ -172,7 +172,7 @@
     <value>Mindre beregner</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
-    <value>Modeller valideres på både klient- og serversiden baseret på dataanmeldelser.</value>
+    <value>Modeller valideres på både klient- og serversiden baseret på dataanmærkninger.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>Støtte for flere databaseudbydere</value>
@@ -196,31 +196,31 @@
     <value>Afspil tilfældig melodi</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC-autorisering</value>
+    <value>RBAC-godkendelse</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Læs dokumentet</value>
+    <value>Læs dokumentationen</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Responsiv design</value>
+    <value>Responsivt Design</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
-    <value>Robust integrationsprøvning</value>
+    <value>Robust integrationstest</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Planlagt opgavestyring</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Integrationer uden afbrydelser med enhver OpenID Connect-leverandør, med automatisk rollesynkronisering.</value>
+    <value>Integrer problemfrit med enhver OpenID Connect-udbyder, med automatisk rolle-synkronisering.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Kort melodidiktat</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Smart Konfigurations-Overrides</value>
+    <value>Smarte konfigurations-overskrivninger</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Smart mørk tilstand, der tilpasser sig brugerenes systemindstillinger.</value>
+    <value>Smart mørk tilstand, der tilpasser sig brugerens systemindstillinger.</value>
   </data>
   <data name="Start Test" xml:space="preserve">
     <value>Start test</value>
@@ -232,7 +232,7 @@
     <value>Start et nyt projekt</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Støtter både miljøvariabler og databasebaserede indstillinger, med automatisk prioritet til miljøvariabler for smidige genoptagelser.</value>
+    <value>Understøtter både miljøvariabler og databasebaserede indstillinger med automatisk prioritet til miljøvariabler for problemfrie tilsidesættelser.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Test dit øre ved at identificere musikalske intervaller.</value>
@@ -241,13 +241,13 @@
     <value>Cirklen af Kvinters Magi</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>Navigationsbaren tilpasses automatisk baseret på brugerroller og tilladelser.</value>
+    <value>Navigationslinjen tilpasser sig automatisk baseret på brugerroller og tilladelser.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
     <value>Teori kan være tør, men at se den i aktion er sjovt. Kernen i dette værktøj er &apos;realtidssynkronisering.&apos; Når du vælger en ny toneart, opdateres den kromatiske cirkel, kvintcirklen, klaverets tangenter og nodalskriften øjeblikkeligt. Du vil med det samme forstå, hvorfor G-dur kun har ét kryds!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Dette er et skabelonprojekt, hvor vi starter rejseføreren...</value>
+    <value>Dette er et skabelonprojekt, hvor vi begynder rejsen...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Eksempel på værktøjets grænseflade</value>
@@ -283,7 +283,7 @@
     <value>Hvorfor er musik designet på denne måde?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Hvorfor bruge Aiursoft-skabelonen?</value>
+    <value>Hvorfor bruge Aiursoft Template?</value>
   </data>
 
 </root>

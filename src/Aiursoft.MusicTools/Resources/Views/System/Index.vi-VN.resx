@@ -34,7 +34,7 @@
     <value>Kiến trúc CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Số nhân CPU</value>
+    <value>Nhân CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Hủy</value>
@@ -49,10 +49,10 @@
     <value>Khu Vực Nguy Hiểm</value>
   </data>
   <data name="Database Migrations" xml:space="preserve">
-    <value>Di chuyển Cơ sở dữ liệu</value>
+    <value>Chuyển đổi Cơ sở dữ liệu</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Đếm số bảng cơ sở dữ liệu</value>
+    <value>Số lượng bảng cơ sở dữ liệu</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Thư mục</value>

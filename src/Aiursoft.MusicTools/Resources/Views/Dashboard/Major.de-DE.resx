@@ -37,7 +37,7 @@
     <value>Vorzeichen</value>
   </data>
   <data name="Loop Playback" xml:space="preserve">
-    <value>Wiedergabe schleife</value>
+    <value>Wiedergabeschleife</value>
   </data>
   <data name="Play" xml:space="preserve">
     <value>Abspielen</value>
@@ -79,7 +79,7 @@
     <value>Grundton</value>
   </data>
   <data name="Use the &apos;Rotate&apos; buttons under either circle to select a new key." xml:space="preserve">
-    <value>Verwenden Sie die &apos;Rotate&apos;-Schaltflächen unter einem der Kreise, um eine neue Tonart auszuwählen.</value>
+    <value>Verwenden Sie die „Drehen“-Schaltflächen unter einem der Kreise, um eine neue Tonart auszuwählen.</value>
   </data>
   <data name="Welcome!" xml:space="preserve">
     <value>Willkommen!</value>

@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>長時間実行タスク（メールやAIなど）に対する「ファイア・アンド・フォーゲット」サポート。キュー管理、並列処理、キャンセルに対応するGUIを備えています。</value>
+    <value>長期実行タスク（メールやAIなど）に対する「ファイア・アンド・フォーゲット」サポート。キュー管理、並列処理、キャンセルに対応するGUIを備えています。</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>音楽の言葉を「見る」</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>細粒度の権限管理向けに組み込みのロールベースアクセス制御 (RBAC) システム。</value>
+    <value>きめ細かい権限管理のための組み込みロールベースアクセス制御(RBAC)システム。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>ユーザー認証およびプロファイル管理のための包括的なソリューション</value>
+    <value>ユーザー認証およびプロフィール管理の完全なソリューション</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>デスクトップおよびモバイルデバイスの両方で見栄えが素晴らしい完全に応答性のあるレイアウト</value>
+    <value>デスクトップとモバイルデバイスの両方で美しく表示される、完全なレスポンシブレイアウト。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>次回のWebアプリケーション用のモダンで機能豊富かつ高拡張性の基盤です。</value>
+    <value>モダンで機能豊富、そして高い拡張性を備えた、次世代のWebアプリケーションの基盤。</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>プロフェッショナルなチューナーで、楽器のチューニングをお手伝いします。</value>
@@ -43,22 +43,22 @@
     <value>シンプルで信頼性の高いメトロノームで、正確なリズムを保つお手伝いをします。</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI対応翻訳</value>
+    <value>AIによる翻訳</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>すべての依存関係が自動的に登録され、コンストラクタインジェクション経由で常に利用可能になります。</value>
+    <value>すべての依存関係は自動的に登録され、コンストラクタインジェクションを通じて常に利用可能です。</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>自動ダークモード</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>自動依存関係注入</value>
+    <value>自動依存性注入</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>自動時間帯処理</value>
+    <value>自動タイムゾーン処理</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>自動、AI駆動の28言語への翻訳</value>
+    <value>28言語への自動AI翻訳。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>バックグラウンドジョブ処理</value>
@@ -67,10 +67,10 @@
     <value>組み込みユーザー管理</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
-    <value>ルートノートに基づいて主要スケールとコードを計算します。</value>
+    <value>ルート音に基づいてメジャースケールとコードを計算します。</value>
   </data>
   <data name="Calculate minor scales and chords (natural, harmonic, and melodic)." xml:space="preserve">
-    <value>マイナー音階とコードを計算する（自然音階、和音音階、メロディ音階）。</value>
+    <value>マイナースケールとコード（自然短音階、和声短音階、旋律短音階）を計算します。</value>
   </data>
   <data name="Calculate musical intervals between two notes." xml:space="preserve">
     <value>2つの音の間の音程を計算します。</value>
@@ -82,7 +82,7 @@
     <value>コードトレーニング</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Dockerサポートを備えており、シンプルで一貫性のあるデプロイが可能になります。</value>
+    <value>Docker対応を備えており、シンプルで一貫性のあるデプロイを実現します。</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>包括的なドキュメント</value>
@@ -97,7 +97,7 @@
     <value>12音階システムの解体</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>UTCで専用に開発し、システムが日時をユーザーのローカルタイムゾーンに自動的に変換して表示します。</value>
+    <value>開発はUTCのみで行い、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
     <value>Docker対応でデプロイが簡単</value>
@@ -109,7 +109,7 @@
     <value>SQLite、MySQL、SQL Server、およびテスト用のインメモリデータベースを含む、データベースプロバイダ間を簡単に切り替えられます。</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>メモリ内データベース、一時ファイルシステム、組み込みモック、そして現実世界のHTTPリクエストシミュレーションを使って、簡単に統合テストを書くことができます。</value>
+    <value>メモリ内データベース、一時ファイルシステム、組み込みモック、そして現実世界のHTTPリクエストシミュレーションを使用して、ストレスフリーで統合テストを記述できます。</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>長調を探る</value>
@@ -118,22 +118,22 @@
     <value>短調を探る</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>自動アバター圧縮およびプライバシー保護機能を備えた組み込みファイル管理システムを搭載しています。</value>
+    <value>自動アバターの圧縮とプライバシー保護機能を備えた内蔵ファイル管理システムを搭載しています。</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>4部和声</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>クリーンアップや同期などの繰り返し実行ジョブを、実行履歴およびログの監視が可能な包括的なGUIで管理します。</value>
+    <value>定期実行されるジョブ（クリーンアップや同期など）を、実行履歴およびログの監視が可能な包括的なGUIで管理します。</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
-    <value>こんにちは世界！</value>
+    <value>こんにちは、世界！</value>
   </data>
   <data name="Identify the correct musical notation for the melody you hear." xml:space="preserve">
     <value>聴覚から得たメロディに対応する正しい楽譜を選択してください。</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>すぐに使い始められるように、詳細なドキュメントと実用的な例を豊富に用意しています。</value>
+    <value>豊富なドキュメントと実用的なサンプルが含まれており、素早く使い始めることができます。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>統合ファイル管理</value>
@@ -160,7 +160,7 @@
     <value>メジャー計算機</value>
   </data>
   <data name="Melody Excerpt Quiz" xml:space="preserve">
-    <value>旋律模写クイズ</value>
+    <value>メロディ断片クイズ</value>
   </data>
   <data name="Melody Memory Test" xml:space="preserve">
     <value>メロディーメモリーテスト</value>
@@ -172,7 +172,7 @@
     <value>マイナー計算機</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
-    <value>モデルは、データ注釈に基づいて、クライアントおよびサーバーの両方で検証されます。</value>
+    <value>モデルはデータ注釈に基づいて、クライアントおよびサーバーの両方で検証されます。</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>複数のデータベースプロバイダーサポート</value>
@@ -190,19 +190,19 @@
     <value>開く</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
-    <value>OpenID Connect 統合</value>
+    <value>OpenID Connect連携</value>
   </data>
   <data name="Play Random Melody" xml:space="preserve">
     <value>ランダムなメロディを再生</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC 認証</value>
+    <value>RBAC認可</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>ドキュメントを読む</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>応答性のあるデザイン</value>
+    <value>レスポンシブデザイン</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>堅牢な統合テスト</value>
@@ -211,7 +211,7 @@
     <value>スケジュールタスク管理</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>任意のOpenID Connectプロバイダーとシームレスに統合でき、ロールの自動同期が可能です。</value>
+    <value>あらゆるOpenID Connectプロバイダーとシームレスに統合し、ロールの自動同期を実現します。</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>短旋律記譜</value>
@@ -220,7 +220,7 @@
     <value>スマート設定オーバーライド</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>ユーザーのシステム設定に合わせて自動調整されるスマートなダークモード。</value>
+    <value>ユーザーのシステム設定に合わせて自動調整されるスマートなダークモード</value>
   </data>
   <data name="Start Test" xml:space="preserve">
     <value>テスト開始</value>
@@ -229,10 +229,10 @@
     <value>トレーニングを開始</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
-    <value>新しいプロジェクトの開始</value>
+    <value>新規プロジェクトを開始</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>環境変数とデータベースベースの設定の両方をサポートしており、環境変数に自動的に優先順位が与えられ、スムーズな上書きが可能になります。</value>
+    <value>環境変数とデータベースバックエンド設定の両方をサポートしており、環境変数に自動的に優先順位が与えられ、スムーズな上書きが可能になります。</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>音程を聞き分けることで耳を鍛えましょう。</value>
@@ -241,13 +241,13 @@
     <value>五度圏の魔法</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>ナビゲーションバーは、ユーザーのロールと権限に基づいて自動的に調整されます。</value>
+    <value>ナビゲーションバーはユーザーの役割と権限に基づいて自動的に調整されます。</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
     <value>理論は退屈になりがちですが、実際に動きを見ると楽しいものです。このツールの核となる価値は「リアルタイム同期」にあります。新しいキーを選択すると、クロマティックサークル、五度圏、ピアノキー、五線譜が即座に更新されます。なぜト長調（G Major）にシャープが1つしかないのか、すぐに理解できるでしょう！</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>これはテンプレートプロジェクトです。ここから探検家（voyager）を始めます...</value>
+    <value>これはテンプレートプロジェクトです。ここから航海が始まります...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>ツールインターフェースのプレビュー</value>
@@ -283,7 +283,7 @@
     <value>音楽はなぜこのように設計されているのでしょうか？</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Aiursoft テンプレートを使うのはなぜですか？</value>
+    <value>Aiursoftテンプレートを使用する理由</value>
   </data>
 
 </root>

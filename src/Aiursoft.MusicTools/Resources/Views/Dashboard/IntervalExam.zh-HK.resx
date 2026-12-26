@@ -88,7 +88,7 @@
     <value>上面音符的(0)是甚麼？</value>
   </data>
   <data name="What is the {0} of the note above?" xml:space="preserve">
-    <value>上面音符嘅{0}係咩？</value>
+    <value>上方音符的 {0} 是甚麼？</value>
   </data>
   <data name="Wrong." xml:space="preserve">
     <value>錯誤。</value>

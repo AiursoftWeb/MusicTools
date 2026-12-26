@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Augmented Fifth" xml:space="preserve">
-    <value>الخامسة المصاعدة</value>
+    <value>الخامسة الزائدة</value>
   </data>
   <data name="Augmented Fourth" xml:space="preserve">
-    <value>رابع معزز</value>
+    <value>الرابعة الزائدة</value>
   </data>
   <data name="Correct" xml:space="preserve">
     <value>صحيح</value>
@@ -73,7 +73,7 @@
     <value>سابع صغير</value>
   </data>
   <data name="Minor Sixth" xml:space="preserve">
-    <value>ستة صغير</value>
+    <value>السادسة الصغرى</value>
   </data>
   <data name="Minor Third" xml:space="preserve">
     <value>ثالث صغير</value>
@@ -85,7 +85,7 @@
     <value>التناغم المثالي</value>
   </data>
   <data name="Perfect Fifth" xml:space="preserve">
-    <value>الخمسة المثالية</value>
+    <value>الخامسة التامة</value>
   </data>
   <data name="Perfect Fourth" xml:space="preserve">
     <value>رابع كامل</value>
@@ -103,7 +103,7 @@
     <value>بداية عشوائية</value>
   </data>
   <data name="Sharp Dissonance" xml:space="preserve">
-    <value>تناغم حاد</value>
+    <value>تنافر حاد</value>
   </data>
   <data name="Start from C" xml:space="preserve">
     <value>ابدأ من دو</value>

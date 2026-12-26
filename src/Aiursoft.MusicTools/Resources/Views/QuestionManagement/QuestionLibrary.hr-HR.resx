@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Actions" xml:space="preserve">
-    <value>Radnje</value>
+    <value>Akcije</value>
   </data>
   <data name="All Quiz Questions" xml:space="preserve">
     <value>Sva kviz pitanja</value>
@@ -37,7 +37,7 @@
     <value>Nacrt</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Neuspjelo</value>
+    <value>Neuspješno</value>
   </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Legacy — nije dostupan studentima</value>

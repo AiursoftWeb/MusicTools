@@ -31,7 +31,7 @@
     <value>Peruutettu</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Luo testityötehtäviä eri jonoihin (15–30 sekunnin odotusaika, 10 % epäonnistumisprosentti). Työtehtävät eri jonoissa suoritetaan rinnakkain.</value>
+    <value>Luo testitehtäviä eri jonoihin (15–30 s odotusaika, 10 % epäonnistumisprosentti). Eri jonoissa olevat tehtävät suoritetaan rinnakkain.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Epäonnistui</value>
@@ -43,13 +43,13 @@
     <value>Tehtävän nimi</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>Viimeksi suoritettu</value>
+    <value>Viimeksi suoritettu:</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Seuraa ja hallinnoi taustatehtävien jonot ja niiden suoritusstatus.</value>
+    <value>Seuraa ja hallinnoi taustatehtäväjonoja ja niiden suoritustilaa.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Seuraa ja hallinnoi taustatehtäväjonkia. Käynnistä rekisteröity tehtävä manuaalisesti tai anna ajoittimen suorittaa se automaattisesti.</value>
+    <value>Seuraa ja hallinnoi taustatehtäväjonoja. Käynnistä mikä tahansa rekisteröity tehtävä manuaalisesti tai anna ajastimen suorittaa se automaattisesti.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Ei suoritettu</value>
@@ -97,7 +97,7 @@
     <value>Onnistui</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>Aja nyt</value>
+    <value>Käynnistä nyt</value>
   </data>
   <data name="last hour" xml:space="preserve">
     <value>viimeisen tunnin</value>

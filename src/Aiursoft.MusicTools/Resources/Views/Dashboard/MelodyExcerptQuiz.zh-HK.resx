@@ -37,7 +37,7 @@
     <value>難度</value>
   </data>
   <data name="Easy (Stepwise)" xml:space="preserve">
-    <value>簡單（階梯式）</value>
+    <value>簡單（級進）</value>
   </data>
   <data name="Failed to load the custom score: " xml:space="preserve">
     <value>載入自訂樂譜失敗：</value>
@@ -127,7 +127,7 @@
     <value>目前尚未有已發布的聆聽題目。待音樂家審閱首批題目後，請再回來。</value>
   </data>
   <data name="Time Signature" xml:space="preserve">
-    <value>節拍</value>
+    <value>拍號</value>
   </data>
   <data name="Upload Music Score (MXL or XML)" xml:space="preserve">
     <value>上傳樂譜 (MXL 或 XML)</value>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Actions" xml:space="preserve">
-    <value>الإجراءات</value>
+    <value>إجراءات</value>
   </data>
   <data name="All Quiz Questions" xml:space="preserve">
     <value>كل أسئلة الاختبار</value>
@@ -46,7 +46,7 @@
     <value>مختلط</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
-    <value>لم يتم العثور على أسئلة. انتقل إلى مكتبة الدرجات لإنشاء واحد.</value>
+    <value>لم يتم العثور على أسئلة. انتقل إلى مكتبة النوتات الموسيقية لإنشاء سؤال.</value>
   </data>
   <data name="Pitch" xml:space="preserve">
     <value>النغمة</value>
@@ -55,7 +55,7 @@
     <value>معاينة</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>قيد المعالجة</value>
+    <value>جاري المعالجة</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>منشور</value>
@@ -73,7 +73,7 @@
     <value>منشأ النوتة</value>
   </data>
   <data name="Start Measure" xml:space="preserve">
-    <value>البطلة الافتتاحية</value>
+    <value>مازورة البداية</value>
   </data>
   <data name="Target measure" xml:space="preserve">
     <value>المقطع المستهدف</value>

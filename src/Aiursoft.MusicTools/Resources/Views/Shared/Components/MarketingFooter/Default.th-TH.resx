@@ -25,7 +25,7 @@
     <value>Aiursoft Music Tools - เราช่วยให้คุณเชื่อมโยงแนวคิดเชิงนามธรรมของทฤษฎีดนตรี ได้แก่ ระบบทonal ทั้งหมด วงกลมของห้า รวมถึงคีย์บอร์ดเปียโน ทำให้คุณสามารถ &quot;เห็น&quot; ได้อย่างแท้จริงว่าดนตรีทำงานอย่างไร</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Aiursoft Template - โครงสร้างพื้นฐานที่ทันสมัย ครบครันด้วยคุณสมบัติ และขยายได้อย่างสูง สำหรับแอปพลิเคชันเว็บของคุณในครั้งต่อไป</value>
+    <value>Aiursoft Template - พื้นฐานที่ทันสมัย อุดมไปด้วยคุณสมบัติ และขยายได้สูงสำหรับเว็บแอปพลิเคชันถัดไปของคุณ</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>ชุมชน</value>
@@ -40,13 +40,13 @@
     <value>เริ่มต้นใช้งาน</value>
   </data>
   <data name="Github" xml:space="preserve">
-    <value>Github</value>
+    <value>GitHub</value>
   </data>
   <data name="Legal" xml:space="preserve">
     <value>ข้อกฎหมาย</value>
   </data>
   <data name="Licence" xml:space="preserve">
-    <value>สิทธิบัตร</value>
+    <value>ใบอนุญาต</value>
   </data>
   <data name="Project" xml:space="preserve">
     <value>โครงการ</value>
@@ -61,7 +61,7 @@
     <value>โซเชียล</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>รหัสต้นฉบับ</value>
+    <value>ซอร์สโค้ด</value>
   </data>
 
 </root>

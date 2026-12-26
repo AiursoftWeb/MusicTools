@@ -31,7 +31,7 @@
     <value>Περιγραφή</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Έχει ρυθμιστεί</value>
+    <value>Είναι Ρυθμισμένο</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>Παρακάμπτεται από τις ρυθμίσεις</value>
@@ -40,7 +40,7 @@
     <value>Κλειδί</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Μέγεθος (MB)</value>
+    <value>Μέγιστο Μέγεθος (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Όνομα</value>
@@ -49,7 +49,7 @@
     <value>Υποφάκελος</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Το πεδίο {0} είναι υποχρεωτικό.</value>
+    <value>Το {0} είναι υποχρεωτικό.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Τύπος</value>

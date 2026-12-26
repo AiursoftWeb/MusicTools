@@ -22,10 +22,10 @@
     <value>Aiursoft Music Tools</value>
   </data>
   <data name="Aiursoft Template" xml:space="preserve">
-    <value>Aiursoft Template</value>
+    <value>Aiursoft Mall</value>
   </data>
   <data name="Community" xml:space="preserve">
-    <value>Community</value>
+    <value>Gemenskap</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>Dokumentation</value>
@@ -37,7 +37,7 @@
     <value>Källkod</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
-    <value>Prova instrumentbrädet</value>
+    <value>Testa instrumentpanelen</value>
   </data>
 
 </root>

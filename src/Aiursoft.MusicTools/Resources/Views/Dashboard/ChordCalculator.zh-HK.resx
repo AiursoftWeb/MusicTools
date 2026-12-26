@@ -43,7 +43,7 @@
     <value>已偵測的和弦資訊</value>
   </data>
   <data name="Diatonic 7th Chords" xml:space="preserve">
-    <value>七和弦音階和弦</value>
+    <value>自然音階七和弦</value>
   </data>
   <data name="Diatonic Chords" xml:space="preserve">
     <value>自然音階和弦</value>
@@ -52,7 +52,7 @@
     <value>音階預設</value>
   </data>
   <data name="Diatonic Triads" xml:space="preserve">
-    <value>正三和弦</value>
+    <value>自然音階三和弦</value>
   </data>
   <data name="Diminished 7th" xml:space="preserve">
     <value>減七和弦</value>

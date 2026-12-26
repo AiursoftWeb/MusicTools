@@ -37,7 +37,7 @@
     <value>Να διαγραφεί αυτή η παρτιτούρα από τη βιβλιοθήκη; Οι παρτιτούρες που αναφέρονται αλλού δεν μπορούν να διαγραφούν.</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Αποτυχία</value>
+    <value>Απέτυχε</value>
   </data>
   <data name="Legacy" xml:space="preserve">
     <value>Κληρονομικό</value>

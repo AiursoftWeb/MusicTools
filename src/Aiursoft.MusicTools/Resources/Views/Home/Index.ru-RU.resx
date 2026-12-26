@@ -37,7 +37,7 @@
     <value>Исследовать минор</value>
   </data>
   <data name="Keys are not isolated. The &apos;Circle of Fifths&apos; is music&apos;s compass, revealing the order of all key signatures (C -&gt; G -&gt; D...) and their harmonic relationships. It&apos;s the core blueprint for composition, arrangement, and improvisation." xml:space="preserve">
-    <value>Ключи не изолированы. «Круг пятой» — это компас музыки, раскрывающий порядок всех тональностей (C → G → D...) и их гармонические отношения. Это основа для композиции, аранжировки и импровизации.</value>
+    <value>Тональности не изолированы. «Квинтовый круг» — это компас музыки, раскрывающий порядок всех тональностей (C → G → D...) и их гармонические отношения. Это основа для композиции, аранжировки и импровизации.</value>
   </data>
   <data name="Music isn&apos;t magic; it&apos;s a brilliant combination of math, physics, and patterns. Our tool reveals these patterns:" xml:space="preserve">
     <value>Музыка — это не волшебство; это блестящее сочетание математики, физики и паттернов. Наш инструмент раскрывает эти паттерны:</value>
@@ -61,13 +61,13 @@
     <value>Самостоятельная установка</value>
   </data>
   <data name="The Magic of the Circle of Fifths" xml:space="preserve">
-    <value>Волшебство круга пятых</value>
+    <value>Магия квинтового круга</value>
   </data>
   <data name="The melody could not be loaded. Please try again." xml:space="preserve">
     <value>Мелодию не удалось загрузить. Пожалуйста, попробуйте снова.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
-    <value>Теория может быть сухой, но наблюдение за её проявлением в действии — это весело. Основная ценность этого инструмента — «синхронизация в реальном времени». При выборе новой тональности хроматический круг, круг пятых, клавиши пианино и нотная запись обновляются мгновенно. Вы сразу поймёте, почему у до-мажора только одна диезная нота!</value>
+    <value>Теория может быть сухой, но наблюдение за её проявлением в действии — это весело. Основная ценность этого инструмента — «синхронизация в реальном времени». При выборе новой тональности хроматический круг, круг пятых, клавиши пианино и нотная запись обновляются мгновенно. Вы сразу поймёте, почему в соль мажоре всего один диез!</value>
   </data>
   <data name="Tonal melodies are medium variations of familiar tunes, with their rhythm and repeated phrases preserved." xml:space="preserve">
     <value>Тональные мелодии — это умеренно изменённые знакомые мотивы, в которых сохранены ритм и повторяющиеся фразы.</value>
@@ -79,7 +79,7 @@
     <value>Просмотреть исходный код</value>
   </data>
   <data name="Welcome to the interactive music theory tool. We help you connect the abstract concepts of music theory—the Chromatic Scale, the Circle of Fifths, and the piano keyboard—allowing you to truly &apos;see&apos; how music works." xml:space="preserve">
-    <value>Добро пожаловать в интерактивный инструмент теории музыки. Мы помогаем вам установить связь с абстрактными понятиями музыкальной теории — хроматической гаммой, кругом пятых и клавиатурой пианино — позволяя вам по-настоящему &apos;увидеть&apos;, как устроена музыка.</value>
+    <value>Добро пожаловать в интерактивный инструмент теории музыки. Мы помогаем вам установить связь с абстрактными понятиями музыкальной теории — хроматической гаммой, квинтовым кругом и клавиатурой пианино — позволяя вам по-настоящему &apos;увидеть&apos;, как устроена музыка.</value>
   </data>
   <data name="Whether you are a beginner student, a curious enthusiast, or an experienced producer, this tool will provide an intuitive sandbox for exploring keys, harmony, and scale structures." xml:space="preserve">
     <value>Независимо от того, являетесь ли вы начинающим студентом, любопытным ценителем или опытным продюсером, этот инструмент предоставит интуитивно понятную среду для исследования ладов, гармонии и структур гамм.</value>

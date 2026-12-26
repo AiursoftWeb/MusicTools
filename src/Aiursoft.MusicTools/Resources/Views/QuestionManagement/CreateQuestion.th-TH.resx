@@ -130,7 +130,7 @@
     <value>คำแนะนำในการฟังร่วมกัน</value>
   </data>
   <data name="Source Score" xml:space="preserve">
-    <value>楽譜元データ</value>
+    <value>โน้ตเพลงต้นฉบับ</value>
   </data>
   <data name="Staff 1" xml:space="preserve">
     <value>บรรทัดห้าเส้นที่ 1</value>
@@ -139,7 +139,7 @@
     <value>บรรทัดห้าเส้นที่ 2</value>
   </data>
   <data name="Start Measure Index (0-indexed)" xml:space="preserve">
-    <value>ดัชนีเสียงเริ่มต้น (นับจาก 0)</value>
+    <value>ดัชนีห้องเพลงเริ่มต้น (นับจาก 0)</value>
   </data>
   <data name="Students see one measure, not six full passages. All choices differ at the same location. Prefer a clear audible contrast over a tiny visual trick." xml:space="preserve">
     <value>นักเรียนจะเห็นเพียงหนึ่งห้องเพลง ไม่ใช่โน้ตเพลงฉบับเต็มทั้งหกช่วง ตัวเลือกทั้งหมดจะแตกต่างกันที่ตำแหน่งเดียวกัน ควรเลือกความแตกต่างของเสียงที่ได้ยินชัดเจน แทนการใช้ลูกเล่นทางภาพเล็กน้อย</value>
@@ -154,7 +154,7 @@
     <value>บอกนักเรียนให้ชัดเจนว่าควรตั้งใจฟังอะไร</value>
   </data>
   <data name="The only measure students will compare" xml:space="preserve">
-    <value>มาตราที่นักเรียนจะนำมาเปรียบเทียบเพียงมาตราเดียว</value>
+    <value>ห้องเพลงเดียวที่นักเรียนจะนำมาเปรียบเทียบ</value>
   </data>
   <data name="This range is the audio context, not the amount of notation students must search. Positions include pickups; both endpoints are included." xml:space="preserve">
     <value>ช่วงนี้คือบริบทของเสียง ไม่ใช่ปริมาณโน้ตที่นักเรียนต้องค้นหา ตำแหน่งต่าง ๆ รวมจังหวะยกด้วย และนับรวมตำแหน่งต้นทางกับปลายทาง</value>

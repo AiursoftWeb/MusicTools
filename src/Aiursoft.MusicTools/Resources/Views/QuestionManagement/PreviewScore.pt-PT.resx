@@ -52,7 +52,7 @@
     <value>Reproduzir</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>A processar</value>
+    <value>Em processamento</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>Pronto</value>

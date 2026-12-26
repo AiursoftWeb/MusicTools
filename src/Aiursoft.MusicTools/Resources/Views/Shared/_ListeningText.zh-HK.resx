@@ -46,7 +46,7 @@
     <value>準備好了。按播放鍵收聽。</value>
   </data>
   <data name="Replay and compare the scores, or start a new attempt." xml:space="preserve">
-    <value>重新播放並比較分數，或開始新一輪嘗試。</value>
+    <value>重新播放並比較樂譜，或開始新一輪嘗試。</value>
   </data>
   <data name="Replay target measure" xml:space="preserve">
     <value>重播目標小節</value>
@@ -64,7 +64,7 @@
     <value>目標小節正在播放 — 請在此聆聽。</value>
   </data>
   <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
-    <value>目標小節：{0}–{1} 秒。你可以重播呢個小節。</value>
+    <value>目標小節：{0}–{1} 秒。你可以只重播此小節。</value>
   </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>無法載入錄音。請重新開始嘗試，或稍後再試。</value>

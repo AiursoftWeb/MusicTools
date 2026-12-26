@@ -37,7 +37,7 @@
     <value>Su navegador no admite la grabación de audio ni el análisis de frecuencia.</value>
   </data>
   <data name="cents" xml:space="preserve">
-    <value>centésimas</value>
+    <value>cents</value>
   </data>
 
 </root>

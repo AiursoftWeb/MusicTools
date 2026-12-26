@@ -22,7 +22,7 @@
     <value>Annäherndes Verhältnis</value>
   </data>
   <data name="Augmented Eighteenth" xml:space="preserve">
-    <value>Übermäßige Oktave + Quarte</value>
+    <value>Übermäßige Oktadezime</value>
   </data>
   <data name="Augmented Eleventh" xml:space="preserve">
     <value>Übermäßige Undezime</value>
@@ -52,7 +52,7 @@
     <value>Intervall-Rechner</value>
   </data>
   <data name="Major Fourteenth" xml:space="preserve">
-    <value>Große Quatorzime</value>
+    <value>Große Quartdezime</value>
   </data>
   <data name="Major Ninth" xml:space="preserve">
     <value>Große None</value>
@@ -82,13 +82,13 @@
     <value>Große Tredezime</value>
   </data>
   <data name="Major Twentieth" xml:space="preserve">
-    <value>Große Zwanzig</value>
+    <value>Große Zwanzigste</value>
   </data>
   <data name="Major Twenty-First" xml:space="preserve">
-    <value>Große Undeinzige</value>
+    <value>Große Einundzwanzigste</value>
   </data>
   <data name="Minor Fourteenth" xml:space="preserve">
-    <value>kleine Quatorz</value>
+    <value>Kleine Quartdezime</value>
   </data>
   <data name="Minor Ninth" xml:space="preserve">
     <value>kleine None</value>
@@ -118,22 +118,22 @@
     <value>kleine Tredezime</value>
   </data>
   <data name="Minor Twentieth" xml:space="preserve">
-    <value>kleine Zwanzig</value>
+    <value>Kleine Zwanzigste</value>
   </data>
   <data name="Minor Twenty-First" xml:space="preserve">
-    <value>kleine Undezime</value>
+    <value>Kleine Einundzwanzigste</value>
   </data>
   <data name="Perfect Consonance" xml:space="preserve">
     <value>Perfekte Konsonanz</value>
   </data>
   <data name="Perfect Eighteenth" xml:space="preserve">
-    <value>Reine Oktave + reine Quinte</value>
+    <value>Reine Oktadezime</value>
   </data>
   <data name="Perfect Eleventh" xml:space="preserve">
     <value>Reine Undezime</value>
   </data>
   <data name="Perfect Fifteenth" xml:space="preserve">
-    <value>Reine Quintezehnte</value>
+    <value>Reine Quintdezime</value>
   </data>
   <data name="Perfect Fifth" xml:space="preserve">
     <value>Reine Quinte</value>

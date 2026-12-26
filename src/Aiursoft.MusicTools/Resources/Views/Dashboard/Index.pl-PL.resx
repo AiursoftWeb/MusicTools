@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Obsługa „wystrzel i zapomnij” dla długotrwałych zadań (np. e-maile lub AI), z GUI do zarządzania kolejką, przetwarzania równoległego i anulowania.</value>
+    <value>Obsługa „wystrzel i zapomnij” dla długotrwałych zadań (np. e-maile lub AI), z interfejsem graficznym do zarządzania kolejką, przetwarzania równoległego i anulowania.</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>„Zobacz” Język Muzyki</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Wbudowany system kontroli dostępu opartej na rolach (RBAC) do szczegółowego zarządzania uprawnieniami.</value>
+    <value>Wbudowany system kontroli dostępu opartej na rolach (RBAC) do zarządzania uprawnieniami na szczegółowym poziomie.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>Pełne rozwiązanie do uwierzytelniania użytkowników i zarządzania profilami.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>Pełna odpowiedź układu, który wygląda świetnie zarówno na komputerach stacjonarnych, jak i urządzeniach mobilnych.</value>
+    <value>W pełni responsywny układ, który doskonale wygląda zarówno na komputerach, jak i urządzeniach mobilnych.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Nowoczesna, bogata w funkcje i bardzo rozszerzalna podstawa dla Twojej następnej aplikacji internetowej.</value>
+    <value>Nowoczesna, bogata w funkcjonalności i wysoce rozszerzalna podstawa dla Twojej kolejnej aplikacji internetowej.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>Profesjonalny strojarka, który pomoże Ci nastawić instrumenty.</value>
@@ -43,19 +43,19 @@
     <value>Prosty i niezawodny metronom pomagający utrzymać tempo.</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI-Przygotowane Tłumaczenia</value>
+    <value>Tłumaczenia wspomagane przez sztuczną inteligencję</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Wszystkie zależności są automatycznie rejestrowane i zawsze dostępne przez wstrzykiwanie konstruktora.</value>
+    <value>Wszystkie zależności są automatycznie rejestrowane i zawsze dostępne poprzez wstrzykiwanie konstruktora.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
-    <value>Automatyczny tryb ciemny</value>
+    <value>Automatyczny Tryb Ciemny</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Automatyczna Iniekcja Zależności</value>
+    <value>Automatyczne Wstrzykiwanie Zależności</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Automatyczne obsługiwanie stref czasowych</value>
+    <value>Automatyczne Obsługiwanie Stref Czasowych</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>Automatyczne, oparte na AI tłumaczenie na 28 języków.</value>
@@ -64,7 +64,7 @@
     <value>Przetwarzanie zadań w tle</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
-    <value>Zintegrowane zarządzanie użytkownikami</value>
+    <value>Wbudowane zarządzanie użytkownikami</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
     <value>Oblicz skale i akordy majorowe na podstawie nuty podstawowej.</value>
@@ -82,10 +82,10 @@
     <value>Trening akordów</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Dostarczane z obsługą Docker dla uproszczonych i spójnych wdrożeń.</value>
+    <value>Zawiera obsługę Dockera dla uproszczonych i spójnych wdrożeń.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>Kompletna dokumentacja</value>
+    <value>Kompleksowa Dokumentacja</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>Łączenie Wszystkiego</value>
@@ -97,19 +97,19 @@
     <value>Dekonstrukcja 12-tonowego systemu</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Twórz wyłącznie w strefie czasowej UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w strefie czasowej użytkownika.</value>
+    <value>Twórz wyłącznie w strefie czasowej UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w lokalnej strefie czasowej użytkownika.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Zaopatrzony w Docker dla łatwego wdrożenia</value>
+    <value>Skonteneryzowany z Dockerem dla łatwego wdrożenia</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
-    <value>Dynamic Navigation Bar</value>
+    <value>Dynamiczny pasek nawigacji</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Łatwo przełączaj się między dostawcami baz danych, w tym SQLite, MySQL, SQL Server oraz pamięcią wewnętrznej do testowania.</value>
+    <value>Łatwo przełączaj się między dostawcami baz danych, w tym SQLite, MySQL, SQL Server oraz bazą danych w pamięci dla testów.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Bezproblemowo twórz testy integracyjne wykorzystując pamięć podręczną baz danych, tymczasowe systemy plików, wbudowane mockowanie oraz symulację rzeczywistych żądań HTTP.</value>
+    <value>Bezproblemowo twórz testy integracyjne wykorzystując bazy danych w pamięci, tymczasowe systemy plików, wbudowane mockowanie oraz symulację rzeczywistych żądań HTTP.</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>Eksploruj Dur</value>
@@ -127,16 +127,16 @@
     <value>Kieruj powtarzalnymi zadaniami, takimi jak oczyszczanie i synchronizacja, za pomocą kompleksowego interfejsu graficznego do monitorowania historii wykonywania i dzienników.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
-    <value>Witaj świecie!</value>
+    <value>Witaj Świecie!</value>
   </data>
   <data name="Identify the correct musical notation for the melody you hear." xml:space="preserve">
     <value>Zidentyfikuj poprawny zapis nutowy dla słyszanego melodii.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Zawiera obszerną dokumentację i praktyczne przykłady, abyś mógł szybko rozpocząć pracę.</value>
+    <value>Zawiera obszerną dokumentację i praktyczne przykłady, które pozwolą Ci szybko rozpocząć pracę.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
-    <value>Zintegrowane zarządzanie plikami</value>
+    <value>Zintegrowany System Zarządzania Plikami</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Kalkulator interwałów</value>
@@ -190,7 +190,7 @@
     <value>Otwórz</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
-    <value>Integracja z OpenID Connect</value>
+    <value>Integracja OpenID Connect</value>
   </data>
   <data name="Play Random Melody" xml:space="preserve">
     <value>Odtwórz losową melodię</value>
@@ -199,10 +199,10 @@
     <value>Autoryzacja RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Przeczytaj dokument</value>
+    <value>Przeczytaj dokumentację</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Responsywny дизайн</value>
+    <value>Responsywny Design</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Solidne testy integracyjne</value>
@@ -211,16 +211,16 @@
     <value>Zarządzanie zaplanowanymi zadaniami</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Bezproblematyczna integracja z dowolnym dostawcą OpenID Connect z automatycznym synchronizowaniem ról.</value>
+    <value>Bezproblemowo integruj się z dowolnym dostawcą OpenID Connect, z automatyczną synchronizacją ról.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Dyktowanie krótkiej melodii</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Inteligentne Zastąpienia Konfiguracji</value>
+    <value>Inteligentne Zastępowanie Konfiguracji</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Inteligentny tryb ciemny dopasowujący się do ustawień systemu użytkownika.</value>
+    <value>Inteligentny tryb ciemny, który dostosowuje się do ustawień systemu użytkownika.</value>
   </data>
   <data name="Start Test" xml:space="preserve">
     <value>Rozpocznij test</value>
@@ -232,7 +232,7 @@
     <value>Rozpocznij nowy projekt</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Obsługuje zarówno zmienne środowiskowe, jak i ustawienia oparte na bazie danych, przy czym zmienne środowiskowe otrzymują automatycznie wyższy priorytet, co zapewnia bezproblemowe zastępowanie ustawień.</value>
+    <value>Obsługuje zarówno zmienne środowiskowe, jak i ustawienia oparte na bazie danych, przy automatycznym priorytetowaniu zmiennych środowiskowych w celu bezproblemowego przesłaniania.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Spróbuj swojego słuchu, identyfikując odstępy muzyczne.</value>
@@ -241,13 +241,13 @@
     <value>Magia Kręgu Kwint</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>Pasek nawigacyjny automatycznie dostosowuje się do ról i uprawnień użytkownika.</value>
+    <value>Pasek nawigacji automatycznie dostosowuje się na podstawie ról i uprawnień użytkownika.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
     <value>Teoria może być sucha, ale obserwowanie jej w działaniu to świetna zabawa. Kluczową wartością tego narzędzia jest &apos;synchronizacja w czasie rzeczywistym&apos;. Gdy wybierzesz nowy klucz, Krąg Chromatyczny, Krąg Kwint, klawisze fortepianu i zapis nutowy aktualizują się natychmiast. Od razu zrozumiesz, dlaczego G-dur ma tylko jeden krzyżyk!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>To jest projekt szablonowy, w którym zaczynamy podróżnika...</value>
+    <value>To jest projekt szablonu, od którego rozpoczynamy naszą podróż...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Podgląd interfejsu narzędzia</value>
@@ -283,7 +283,7 @@
     <value>Dlaczego muzyka jest zaprojektowana w ten sposób?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Dlaczego używać szablonu Aiursoft?</value>
+    <value>Dlaczego warto używać szablonu Aiursoft?</value>
   </data>
 
 </root>

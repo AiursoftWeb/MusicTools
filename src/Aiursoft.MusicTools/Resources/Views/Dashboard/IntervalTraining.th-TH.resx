@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Augmented Fifth" xml:space="preserve">
-    <value>ควินท์เพิ่มขึ้น</value>
+    <value>ออเกเมนเทดฟิฟธ์</value>
   </data>
   <data name="Augmented Fourth" xml:space="preserve">
-    <value>สี่เพิ่ม</value>
+    <value>ออเกเมนเทดโฟร์ท</value>
   </data>
   <data name="Correct" xml:space="preserve">
     <value>ถูกต้อง</value>
@@ -34,7 +34,7 @@
     <value>ถูกต้อง!</value>
   </data>
   <data name="Diminished Fifth" xml:space="preserve">
-    <value>พิชิตห้า</value>
+    <value>ดิมินิชด์ฟิฟธ์</value>
   </data>
   <data name="Dissonance" xml:space="preserve">
     <value>ความไม่กลมกลืน</value>
@@ -55,7 +55,7 @@
     <value>ฟังโน้ตทั้งสองและระบุช่วงเสียงระหว่างพวกมัน</value>
   </data>
   <data name="Major Second" xml:space="preserve">
-    <value>โทนใหญ่</value>
+    <value>เมเจอร์เซคอนด์</value>
   </data>
   <data name="Major Seventh" xml:space="preserve">
     <value>เซเวนต์เมเจอร์</value>
@@ -67,7 +67,7 @@
     <value>คู่สามใหญ่</value>
   </data>
   <data name="Minor Second" xml:space="preserve">
-    <value>โทน้อย</value>
+    <value>ไมเนอร์เซคอนด์</value>
   </data>
   <data name="Minor Seventh" xml:space="preserve">
     <value>เซเว่นธ์ไมเนอร์</value>
@@ -76,7 +76,7 @@
     <value>หกน้อย</value>
   </data>
   <data name="Minor Third" xml:space="preserve">
-    <value>สามรอง</value>
+    <value>ไมเนอร์เธิร์ด</value>
   </data>
   <data name="Next Question" xml:space="preserve">
     <value>คำถามถัดไป</value>
@@ -94,7 +94,7 @@
     <value>เพอร์เฟกต์ออกเตฟ</value>
   </data>
   <data name="Perfect Unison" xml:space="preserve">
-    <value>เอกภาพสมบูรณ์แบบ</value>
+    <value>เพอร์เฟกต์ยูนิสัน</value>
   </data>
   <data name="Play Interval" xml:space="preserve">
     <value>เล่นช่วงเสียง</value>

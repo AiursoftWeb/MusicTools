@@ -40,7 +40,7 @@
     <value>Пожалуйста, проверьте URL-адрес и попробуйте снова. Если вы считаете, что это ошибка сервера, пожалуйста, свяжитесь со службой поддержки.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Пожалуйста, проверьте ваш запрос и попробуйте снова. Если вы считаете, что это ошибка сервера, пожалуйста, свяжитесь со службой поддержки.</value>
+    <value>Пожалуйста, проверьте ваш запрос и попробуйте снова. Если вы считаете, что это ошибка сервера, свяжитесь со службой поддержки.</value>
   </data>
   <data name="Please contact the administrator for help." xml:space="preserve">
     <value>Пожалуйста, обратитесь к администратору за помощью.</value>
@@ -55,7 +55,7 @@
     <value>Извините, у вас нет необходимых разрешений для доступа к этой странице.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
-    <value>Страница, которую вы ищете, может быть удалена, ее имя могло быть изменено, или она временно недоступна.</value>
+    <value>Страница, которую вы ищете, могла быть удалена, переименована или временно недоступна.</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Попробовать снова</value>

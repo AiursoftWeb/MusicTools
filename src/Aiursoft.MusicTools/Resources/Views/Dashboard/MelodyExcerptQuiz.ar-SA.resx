@@ -25,7 +25,7 @@
     <value>العودة إلى البنك</value>
   </data>
   <data name="Choose a question from the bank or upload your own score." xml:space="preserve">
-    <value>اختر سؤالاً من البنك أو ارفع نتيجتك الخاصة.</value>
+    <value>اختر سؤالًا من البنك أو ارفع نوتتك الموسيقية الخاصة.</value>
   </data>
   <data name="Choose your challenge" xml:space="preserve">
     <value>اختر تحديك</value>
@@ -40,7 +40,7 @@
     <value>سهل (متسلسل)</value>
   </data>
   <data name="Failed to load the custom score: " xml:space="preserve">
-    <value>فشل في تحميل النتيجة المخصصة:</value>
+    <value>تعذّر تحميل النوتة المخصصة: </value>
   </data>
   <data name="Hard (Leaps)" xml:space="preserve">
     <value>صعبة (القفزات)</value>
@@ -58,10 +58,10 @@
     <value>استمع جيدًا وحدد التدوين المتطابق أدناه.</value>
   </data>
   <data name="Loading score..." xml:space="preserve">
-    <value>جاري تحميل النتيجة...</value>
+    <value>جارٍ تحميل النوتة الموسيقية...</value>
   </data>
   <data name="Measures" xml:space="preserve">
-    <value>الإيقاعات</value>
+    <value>الموازير</value>
   </data>
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>اختبار مقتطفات الألحان</value>
@@ -91,7 +91,7 @@
     <value>تشغيل اللحن</value>
   </data>
   <data name="Please upload a music score before starting." xml:space="preserve">
-    <value>يرجى رفع partition موسيقي قبل البدء.</value>
+    <value>يرجى رفع نوتة موسيقية قبل البدء.</value>
   </data>
   <data name="Please upload a score with at least 4 measures." xml:space="preserve">
     <value>يرجى رفع نتاج موسيقي يتكون من 4 مقاطع على الأقل.</value>
@@ -133,7 +133,7 @@
     <value>تحميل النوتة الموسيقية (MXL أو XML)</value>
   </data>
   <data name="Upload Score" xml:space="preserve">
-    <value>تحميل النتيجة</value>
+    <value>رفع نوتة موسيقية</value>
   </data>
   <data name="Which score matches the recording?" xml:space="preserve">
     <value>أيُّ تدوينٍ موسيقيٍّ يطابق التسجيل؟</value>

@@ -37,13 +37,13 @@
     <value>五度圈</value>
   </data>
   <data name="Degree Selector" xml:space="preserve">
-    <value>音階選擇器</value>
+    <value>級數選擇器</value>
   </data>
   <data name="Detected Chord Info" xml:space="preserve">
     <value>偵測到的和弦資訊</value>
   </data>
   <data name="Diatonic 7th Chords" xml:space="preserve">
-    <value>七音階七和弦</value>
+    <value>順階七和弦</value>
   </data>
   <data name="Diatonic Chords" xml:space="preserve">
     <value>自然和弦</value>
@@ -85,7 +85,7 @@
     <value>小三和弦</value>
   </data>
   <data name="Mode Selector" xml:space="preserve">
-    <value>調式選擇器</value>
+    <value>模式選擇器</value>
   </data>
   <data name="Notes" xml:space="preserve">
     <value>音符</value>

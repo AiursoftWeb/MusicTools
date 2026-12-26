@@ -43,7 +43,7 @@
     <value>사용자 지정 악보를 로드하지 못했습니다:</value>
   </data>
   <data name="Hard (Leaps)" xml:space="preserve">
-    <value>어려움 (단추)</value>
+    <value>어려움 (도약)</value>
   </data>
   <data name="Hear a short musical context, focus on one marked measure, and choose its matching notation. Three or four plausible versions, one clear listening task. No account needed." xml:space="preserve">
     <value>짧은 음악적 맥락을 듣고, 표시된 한 마디에 집중해 이에 해당하는 악보를 선택하세요. 그럴듯한 보기 3~4개 중 하나를 고르는 명확한 듣기 과제입니다. 계정이 필요하지 않습니다.</value>
@@ -58,7 +58,7 @@
     <value>주의 깊게 듣고 아래에서 올바른 악보를 선택하세요.</value>
   </data>
   <data name="Loading score..." xml:space="preserve">
-    <value>음원 불러오는 중...</value>
+    <value>악보 불러오는 중...</value>
   </data>
   <data name="Measures" xml:space="preserve">
     <value>마디</value>
@@ -85,7 +85,7 @@
     <value>대상 마디만 표시됩니다. 모든 버전은 같은 위치에서 다르며, 원본 버전이 항상 정답인 것은 아닙니다.</value>
   </data>
   <data name="Pitch" xml:space="preserve">
-    <value>음정</value>
+    <value>음높이</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>멜로디 재생</value>
@@ -127,7 +127,7 @@
     <value>아직 공개된 청음 문제가 없습니다. 음악가가 첫 문제 세트를 검토한 후 다시 방문해 주세요.</value>
   </data>
   <data name="Time Signature" xml:space="preserve">
-    <value>마디표</value>
+    <value>박자표</value>
   </data>
   <data name="Upload Music Score (MXL or XML)" xml:space="preserve">
     <value>악보 업로드 (MXL 또는 XML)</value>

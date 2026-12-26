@@ -31,7 +31,7 @@
     <value>Annullato</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Crea compiti di test in code diverse (pausa da 15-30 secondi, tasso di errore del 10%). I compiti in code diverse vengono eseguiti in parallelo.</value>
+    <value>Crea job di test in code diverse (ritardo 15-30s, tasso di errore del 10%). I job in code diverse vengono eseguiti in parallelo.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Fallito</value>
@@ -49,7 +49,7 @@
     <value>Monitora e gestisci le code dei processi in background e il loro stato di esecuzione.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitor and gestisci le code dei job in background. Esegui manualmente qualsiasi job registrato o lascia che lo scheduler lo esegua automaticamente.</value>
+    <value>Monitora e gestisci le code dei job in background. Avvia manualmente qualsiasi job registrato o lascia che lo scheduler lo esegua automaticamente.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Mai eseguito</value>
@@ -61,7 +61,7 @@
     <value>Nuovo Lavoro B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>Nessun job di background è registrato. Aggiungi job utilizzando services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs.</value>
+    <value>Nessun lavoro in background è registrato. Aggiungi lavori utilizzando services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>Nessun lavoro</value>
@@ -85,7 +85,7 @@
     <value>In coda alle</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Cronologia esecuzioni recenti</value>
+    <value>Cronologia Esecuzioni Recenti</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Lavori registrati</value>
@@ -94,7 +94,7 @@
     <value>Stato</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Success</value>
+    <value>Successo</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
     <value>Esegui ora</value>

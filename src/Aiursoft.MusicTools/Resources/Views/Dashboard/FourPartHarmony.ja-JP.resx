@@ -28,7 +28,7 @@
     <value>全4声部</value>
   </data>
   <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
-    <value>オーディオを再生できませんでした。「Play Harmony」を押して再試行してください。</value>
+    <value>オーディオを再生できませんでした。「ハーモニーを鳴らす」を押して再試行してください。</value>
   </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>音声は最大3回再生されます。</value>
@@ -79,7 +79,7 @@
     <value>情報</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>調</value>
+    <value>キー</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>{0} の違いを聞いてください。</value>

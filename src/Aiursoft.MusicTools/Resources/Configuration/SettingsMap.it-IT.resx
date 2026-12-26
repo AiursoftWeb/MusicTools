@@ -22,13 +22,13 @@
     <value>Consenti all&apos;utente di modificare il soprannome</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Consenti agli utenti di modificare il proprio soprannome nella pagina di gestione del profilo.</value>
+    <value>Consenti agli utenti di modificare il proprio nickname nella pagina di gestione del profilo.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL home del marchio</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
-    <value>Nome Marchio</value>
+    <value>Nome del marchio</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
     <value>Numero ICP</value>
@@ -37,7 +37,7 @@
     <value>Logo del Progetto</value>
   </data>
   <data name="Project Name" xml:space="preserve">
-    <value>Nome del progetto</value>
+    <value>Nome progetto</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>Il numero di licenza ICP per gli utenti della Cina continentale. Lasciare vuoto per nascondere.</value>

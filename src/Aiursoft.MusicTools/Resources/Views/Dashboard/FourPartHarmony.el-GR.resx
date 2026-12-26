@@ -79,7 +79,7 @@
     <value>Πληροφορίες</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Τόνος</value>
+    <value>Κλειδί</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Ακούστε τη διαφορά στο: {0}</value>

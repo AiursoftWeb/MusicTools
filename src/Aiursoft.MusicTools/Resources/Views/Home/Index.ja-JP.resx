@@ -40,7 +40,7 @@
     <value>キーは孤立していません。&apos;Circle of Fifths&apos;は音楽のコンパスであり、すべての調号（C → G → D...）の順序とその調和的関係を明らかにします。これは作曲、編曲、即興演奏の根幹となる設計図です。</value>
   </data>
   <data name="Music isn&apos;t magic; it&apos;s a brilliant combination of math, physics, and patterns. Our tool reveals these patterns:" xml:space="preserve">
-    <value>音楽は魔法ではない。それは数学、物理学、そしてパターンの素晴らしい組み合わせなのだ。私たちのツールがこれらのパターンを明らかにする。</value>
+    <value>音楽は魔法ではありません。数学、物理学、そしてパターンの素晴らしい組み合わせなのです。私たちのツールがこれらのパターンを明らかにします：</value>
   </data>
   <data name="MusicTools is a piece of free software. We believe that music education tools should be accessible to everyone. You can find our source code on GitHub, audit it, and even host your own instance!" xml:space="preserve">
     <value>MusicTools は無料のソフトウェアです。音楽教育ツールはすべての人にアクセス可能であるべきだと考えています。ソースコードは GitHub で確認でき、監査することも、ご自身でインスタンスをホストすることも可能です！</value>
@@ -61,13 +61,13 @@
     <value>セルフホスト</value>
   </data>
   <data name="The Magic of the Circle of Fifths" xml:space="preserve">
-    <value>五度圈の魔法</value>
+    <value>五度圏の魔法</value>
   </data>
   <data name="The melody could not be loaded. Please try again." xml:space="preserve">
     <value>メロディを読み込めませんでした。もう一度お試しください。</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
-    <value>理論はつまらないこともあるかもしれませんが、実際に動いているのを見るのは楽しいものです。このツールの核となる価値は「リアルタイム同期」です。新しいキーを選択すると、クロマチックサークル、五度圏、ピアノの鍵盤、譜面が即座に更新されます。Gメジャーがシックス・シャープを1つだけ持つ理由が、すぐにわかります！</value>
+    <value>理論はつまらないこともあるかもしれませんが、実際に動いているのを見るのは楽しいものです。このツールの核となる価値は「リアルタイム同期」です。新しいキーを選択すると、クロマチックサークル、五度圏、ピアノの鍵盤、譜面が即座に更新されます。Gメジャーにシャープが1つしかない理由が、すぐにわかります！</value>
   </data>
   <data name="Tonal melodies are medium variations of familiar tunes, with their rhythm and repeated phrases preserved." xml:space="preserve">
     <value>調性のあるメロディーは、親しみのある曲の中程度のアレンジで、リズムや繰り返されるフレーズはそのまま保たれています。</value>
@@ -79,7 +79,7 @@
     <value>ソースを表示</value>
   </data>
   <data name="Welcome to the interactive music theory tool. We help you connect the abstract concepts of music theory—the Chromatic Scale, the Circle of Fifths, and the piano keyboard—allowing you to truly &apos;see&apos; how music works." xml:space="preserve">
-    <value>インタラクティブな音楽理論ツールへようこそ。私たちは、音楽理論の抽象的な概念——音階、五度の輪、ピアノ鍵盤——を結びつけることで、音楽がどのように機能しているかを本当に「見る」ことができるようになります。</value>
+    <value>インタラクティブな音楽理論ツールへようこそ。音楽理論の抽象的な概念——半音階、五度圏、ピアノ鍵盤——を結びつけることで、音楽の仕組みを本当に「見る」ことができます。</value>
   </data>
   <data name="Whether you are a beginner student, a curious enthusiast, or an experienced producer, this tool will provide an intuitive sandbox for exploring keys, harmony, and scale structures." xml:space="preserve">
     <value>初心者の方、好奇心旺盛な熱心なファン、あるいは経験豊富なプロデューサーの方でも、このツールはキー、ハーモニー、スケール構造を探索する直感的なサンドボックスを提供します。</value>

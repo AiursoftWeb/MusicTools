@@ -28,7 +28,7 @@
     <value>Pobierz oryginał</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Niepowodzenie</value>
+    <value>Nieudany</value>
   </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Podgląd pełnej partytury</value>

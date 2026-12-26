@@ -19,16 +19,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Augmented Triad" xml:space="preserve">
-    <value>Αυξημένη Τρίδα</value>
+    <value>Αυξημένη Τριάδα</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
-    <value>Υπολογιστής Συμφωνιών</value>
+    <value>Υπολογιστής Συγχορδιών</value>
   </data>
   <data name="Chord Selection" xml:space="preserve">
-    <value>Επιλογή Συμφωνίας</value>
+    <value>Επιλογή Συγχορδίας</value>
   </data>
   <data name="Chord Type" xml:space="preserve">
-    <value>Τύπος Συμφωνίας</value>
+    <value>Τύπος Συγχορδίας</value>
   </data>
   <data name="Chord root" xml:space="preserve">
     <value>Θεμέλιος της συγχορδίας</value>
@@ -40,28 +40,28 @@
     <value>Επιλογέας Βαθμίδας</value>
   </data>
   <data name="Detected Chord Info" xml:space="preserve">
-    <value>Πληροφορίες Συμφωνίας που Εντοπίστηκαν</value>
+    <value>Πληροφορίες εντοπισμένης συγχορδίας</value>
   </data>
   <data name="Diatonic 7th Chords" xml:space="preserve">
-    <value>Διατονικά 7ατα συγχορδή</value>
+    <value>Διατονικές Συγχορδίες 7ης</value>
   </data>
   <data name="Diatonic Chords" xml:space="preserve">
-    <value>Διατονικά Αρμόνια</value>
+    <value>Διατονικές Συγχορδίες</value>
   </data>
   <data name="Diatonic Presets" xml:space="preserve">
     <value>Διατονικά Προεπιλεγμένα</value>
   </data>
   <data name="Diatonic Triads" xml:space="preserve">
-    <value>Διατονικά Τρίχordα</value>
+    <value>Διατονικές Τριάδες</value>
   </data>
   <data name="Diminished 7th" xml:space="preserve">
     <value>Ελαττωμένη 7η</value>
   </data>
   <data name="Diminished Triad" xml:space="preserve">
-    <value>Ελαττωμένη Τρίδα</value>
+    <value>Ελαττωμένη Τριάδα</value>
   </data>
   <data name="Dominant 7th" xml:space="preserve">
-    <value>Εξαρτημένο 7ο</value>
+    <value>7ης Δεσπόζουσας</value>
   </data>
   <data name="Half-Diminished 7th" xml:space="preserve">
     <value>Ημι-ελαττωμένη 7η</value>
@@ -70,25 +70,25 @@
     <value>Διαδραστικό Πιάνο</value>
   </data>
   <data name="Invalid Chord" xml:space="preserve">
-    <value>Άκυρη Συμφωνία</value>
+    <value>Μη έγκυρη συγχορδία</value>
   </data>
   <data name="Major 7th" xml:space="preserve">
     <value>Μεγάλη 7η</value>
   </data>
   <data name="Major Triad" xml:space="preserve">
-    <value>Μεγάλη Τρίτη</value>
+    <value>Μείζων Τριάδα</value>
   </data>
   <data name="Minor 7th" xml:space="preserve">
     <value>Μικρή 7η</value>
   </data>
   <data name="Minor Triad" xml:space="preserve">
-    <value>Ελάσσων Τρίχορδο</value>
+    <value>Ελάσσων Τριάδα</value>
   </data>
   <data name="Mode Selector" xml:space="preserve">
     <value>Επιλογέα Λειτουργίας</value>
   </data>
   <data name="Notes" xml:space="preserve">
-    <value>Σημειώσεις</value>
+    <value>Νότες</value>
   </data>
   <data name="Reset Selection" xml:space="preserve">
     <value>Επαναφορά επιλογής</value>

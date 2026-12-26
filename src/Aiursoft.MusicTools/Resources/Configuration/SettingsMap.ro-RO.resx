@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Permite utilizatorului să-și ajusteze numele de utilizator</value>
+    <value>Permite utilizatorului să-și ajusteze nickname-ul</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Permite utilizatorilor să-și ajusteze nickname-ul în pagina de gestionare a profilului.</value>
@@ -52,7 +52,7 @@
     <value>Logoul proiectului afișat în bara de navigare și în subsol. Suportă jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Numele proiectului afișat în interfața utilizatorului.</value>
+    <value>Numele proiectului afișat în interfața frontend</value>
   </data>
 
 </root>

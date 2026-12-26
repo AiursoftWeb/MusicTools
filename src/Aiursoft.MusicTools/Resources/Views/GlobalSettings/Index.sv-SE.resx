@@ -37,16 +37,16 @@
     <value>Aktiverat</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
-    <value>Ange hemmelighet</value>
+    <value>Ange hemlighet</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Globala inställningar</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Hantera globala programinställningar. Konfigurationsåsättningar är skrivskyddade.</value>
+    <value>Hantera globala programinställningar. Konfigurationsåsidosättningar är skrivskyddade.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
-    <value>Ej konfigurerad</value>
+    <value>Inte konfigurerad</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>Återställ</value>

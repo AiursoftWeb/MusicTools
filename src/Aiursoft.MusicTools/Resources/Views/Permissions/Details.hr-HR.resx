@@ -31,7 +31,7 @@
     <value>E-pošta</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Nijedna uloga nema ovu dopuštenje.</value>
+    <value>Nijedna uloga nema ovo dopuštenje.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>Nijedan korisnik nema ovu dozvolu.</value>
@@ -58,10 +58,10 @@
     <value>Sljedećim ulogama je dodijeljena ova dozvola.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Sljedeći korisnici imaju ovu dopuštenje putem svojih članstava u ulogama.</value>
+    <value>Sljedeći korisnici imaju ovu dozvolu putem svojih članstava u ulogama.</value>
   </data>
   <data name="User Name" xml:space="preserve">
-    <value>Korisničko ime</value>
+    <value>Ime korisnika</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
     <value>Korisnici s ovom dozvolom</value>

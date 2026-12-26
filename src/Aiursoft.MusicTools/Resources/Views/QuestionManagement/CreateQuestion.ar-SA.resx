@@ -43,7 +43,7 @@
     <value>اختر سياق الاستماع، ثم ركّز على مازورة واحدة وفارق سمعي واحد.</value>
   </data>
   <data name="Click a measure range below to select 4 consecutive measures." xml:space="preserve">
-    <value>انقر على نطاق إيقاع أدناه لتحديد 4 إيقاعات متتالية.</value>
+    <value>انقر على نطاق موازير أدناه لتحديد 4 موازير متتالية.</value>
   </data>
   <data name="Click the first and last measure directly on the score, or use the numbered buttons. The smaller label is the number printed in the score." xml:space="preserve">
     <value>انقر على المازورة الأولى والأخيرة مباشرةً في المدونة الموسيقية، أو استخدم الأزرار المرقّمة. الرقم الأصغر هو الرقم المطبوع في المدونة الموسيقية.</value>
@@ -91,7 +91,7 @@
     <value>محور الاستماع</value>
   </data>
   <data name="Measure Count" xml:space="preserve">
-    <value>عدد الإيقاعات</value>
+    <value>عدد الموازير</value>
   </data>
   <data name="Measure selection" xml:space="preserve">
     <value>اختيار المازورة</value>

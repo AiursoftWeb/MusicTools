@@ -28,7 +28,7 @@
     <value>Alle vier Stimmen</value>
   </data>
   <data name="Audio could not play. Press Play Harmony to retry." xml:space="preserve">
-    <value>Audio konnte nicht abgespielt werden. Drücken Sie Play Harmony, um es erneut zu versuchen.</value>
+    <value>Audio konnte nicht abgespielt werden. Drücken Sie „Harmonie abspielen“, um es erneut zu versuchen.</value>
   </data>
   <data name="Audio plays max 3 times." xml:space="preserve">
     <value>Audio wird maximal 3 mal abgespielt.</value>
@@ -67,7 +67,7 @@
     <value>Übung</value>
   </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
-    <value>Stimmenführungs-Diktat im Vier-Satz-Stil</value>
+    <value>Vierstimmiges Harmoniediktat</value>
   </data>
   <data name="Highest part" xml:space="preserve">
     <value>Höchste Stimme</value>
@@ -79,7 +79,7 @@
     <value>Information</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Tonart</value>
+    <value>Modus</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Hören Sie den Unterschied an: {0}</value>
@@ -88,10 +88,10 @@
     <value>Hören Sie</value>
   </data>
   <data name="Listen to 3 bars of 4-part harmony and identify the correct progression." xml:space="preserve">
-    <value>Hören Sie 3 Takte vierstimmiger Harmonie zu und bestimmen Sie den richtigen Fortschreiten.</value>
+    <value>Hören Sie sich 3 Takte vierstimmiger Harmonie an und bestimmen Sie die richtige Akkordfolge.</value>
   </data>
   <data name="Listen to the highest and lowest piano notes on each beat, then choose the score that matches how they move." xml:space="preserve">
-    <value>Hören Sie sich die höchsten und tiefsten Klaviertöne in jedem Takt an und wählen Sie dann die Notation, die zu deren Bewegung passt.</value>
+    <value>Hören Sie sich die höchsten und tiefsten Klaviertöne auf jedem Schlag an und wählen Sie dann die Notation, die zu deren Bewegung passt.</value>
   </data>
   <data name="Loading..." xml:space="preserve">
     <value>Laden...</value>
@@ -121,7 +121,7 @@
     <value>Nächste Frage</value>
   </data>
   <data name="No more plays remaining!" xml:space="preserve">
-    <value>Keine weiteren Züge verfügbar!</value>
+    <value>Keine weiteren Wiedergaben verfügbar!</value>
   </data>
   <data name="Option" xml:space="preserve">
     <value>Option</value>

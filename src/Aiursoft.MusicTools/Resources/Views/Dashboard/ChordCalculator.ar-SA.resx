@@ -40,7 +40,7 @@
     <value>محدد الدرجة</value>
   </data>
   <data name="Detected Chord Info" xml:space="preserve">
-    <value>معلومات التكتيل المكتشفة</value>
+    <value>معلومات التآلف المكتشف</value>
   </data>
   <data name="Diatonic 7th Chords" xml:space="preserve">
     <value>أوتار السبعيات الدياتونية</value>
@@ -49,13 +49,13 @@
     <value>الأكوراد الدياتونية</value>
   </data>
   <data name="Diatonic Presets" xml:space="preserve">
-    <value>أوضاع الدايوتونية</value>
+    <value>الإعدادات الدياتونية المسبقة</value>
   </data>
   <data name="Diatonic Triads" xml:space="preserve">
-    <value>الأقلام الثلاثية الدائرية</value>
+    <value>التآلفات الثلاثية الدياتونية</value>
   </data>
   <data name="Diminished 7th" xml:space="preserve">
-    <value>سابع مضمحل</value>
+    <value>تآلف سابع ناقص</value>
   </data>
   <data name="Diminished Triad" xml:space="preserve">
     <value>ثلاثي منقوص</value>
@@ -73,13 +73,13 @@
     <value>وتر غير صالح</value>
   </data>
   <data name="Major 7th" xml:space="preserve">
-    <value>مربع كبير 7</value>
+    <value>تآلف سابع كبير</value>
   </data>
   <data name="Major Triad" xml:space="preserve">
     <value>ثلاثية كبرى</value>
   </data>
   <data name="Minor 7th" xml:space="preserve">
-    <value>مربع صغير 7</value>
+    <value>تآلف سابع صغير</value>
   </data>
   <data name="Minor Triad" xml:space="preserve">
     <value>ثلاثية صغرى</value>
@@ -88,7 +88,7 @@
     <value>محدد النمط</value>
   </data>
   <data name="Notes" xml:space="preserve">
-    <value>الملاحظات</value>
+    <value>النغمات</value>
   </data>
   <data name="Reset Selection" xml:space="preserve">
     <value>إعادة تعيين التحديد</value>

@@ -22,7 +22,7 @@
     <value>Zurück</value>
   </data>
   <data name="Back to Bank" xml:space="preserve">
-    <value>Zurück zur Notenbank</value>
+    <value>Zurück zur Fragenbank</value>
   </data>
   <data name="Choose a question from the bank or upload your own score." xml:space="preserve">
     <value>Wählen Sie eine Frage aus dem Fragepool oder laden Sie Ihr eigenes Notenblatt hoch.</value>
@@ -40,7 +40,7 @@
     <value>Leicht (Schrittweise)</value>
   </data>
   <data name="Failed to load the custom score: " xml:space="preserve">
-    <value>Fehler beim Laden des benutzerdefinierten Scores:</value>
+    <value>Fehler beim Laden der benutzerdefinierten Partitur: </value>
   </data>
   <data name="Hard (Leaps)" xml:space="preserve">
     <value>Schwer (Größere Intervalle)</value>
@@ -91,7 +91,7 @@
     <value>Melodie abspielen</value>
   </data>
   <data name="Please upload a music score before starting." xml:space="preserve">
-    <value>Bitte laden Sie einen Notenbild hoch, bevor Sie beginnen.</value>
+    <value>Bitte laden Sie eine Partitur hoch, bevor Sie beginnen.</value>
   </data>
   <data name="Please upload a score with at least 4 measures." xml:space="preserve">
     <value>Bitte laden Sie einen Notentext mit mindestens 4 Takten hoch.</value>

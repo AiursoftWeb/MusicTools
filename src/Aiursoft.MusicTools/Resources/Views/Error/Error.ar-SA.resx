@@ -34,10 +34,10 @@
     <value>خطأ.</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>إذا كنت تعتقد أن لديك الصلاحيات للوصول، يُرجى التواصل مع مسؤول النظام الخاص بك. أو حاول تسجيل الخروج ثم تسجيل الدخول مرة أخرى.</value>
+    <value>إذا كنت تعتقد أن لديك الصلاحية للوصول، يُرجى الاتصال بمدير النظام الخاص بك. أو حاول تسجيل الخروج ثم تسجيل الدخول مرة أخرى.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>يرجى التحقق من عنوان URL والمحاولة مرة أخرى. إذا كنت تعتقد أن هذا خطأ في الخادم، يرجى الاتصال بدعم العملاء.</value>
+    <value>يرجى التحقق من عنوان URL والمحاولة مرة أخرى. إذا كنت تعتقد أن هذه مشكلة في الخادم، فيرجى الاتصال بدعم العملاء.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>يرجى التحقق من طلبك وحاول مرة أخرى. إذا كنت تعتقد أن هذا خطأ في الخادم، يرجى الاتصال بالدعم.</value>
@@ -55,10 +55,10 @@
     <value>عذرًا، ليس لديك الصلاحيات الضرورية للوصول إلى هذه الصفحة.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
-    <value>الصفحة التي تبحث عنها قد تم إزالتها، أو تم تغيير اسمها، أو غير متوفرة مؤقتًا.</value>
+    <value>الصفحة التي تبحث عنها قد تم إزالتها، أو تغير اسمها، أو غير متاحة مؤقتًا.</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>حاول مرة أخرى</value>
+    <value>جرّب مرة أخرى</value>
   </data>
   <data name="We&apos;re sorry, something went wrong while processing your request." xml:space="preserve">
     <value>نعتذر، حدث خطأ ما أثناء معالجة طلبك.</value>

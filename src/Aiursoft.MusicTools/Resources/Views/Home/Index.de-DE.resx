@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
-    <value>&apos;See&apos; die Sprache der Musik</value>
+    <value>„Sehen“ Sie die Sprache der Musik</value>
   </data>
   <data name="100% Free &amp; Open Source" xml:space="preserve">
     <value>100 % frei &amp; Open Source</value>
@@ -31,13 +31,13 @@
     <value>Die 12-Ton-Systemanalyse</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
-    <value>Große Bereiche erkunden</value>
+    <value>Dur erkunden</value>
   </data>
   <data name="Explore Minor" xml:space="preserve">
     <value>Erkunden Sie Moll</value>
   </data>
   <data name="Keys are not isolated. The &apos;Circle of Fifths&apos; is music&apos;s compass, revealing the order of all key signatures (C -&gt; G -&gt; D...) and their harmonic relationships. It&apos;s the core blueprint for composition, arrangement, and improvisation." xml:space="preserve">
-    <value>Töne sind nicht isoliert. Der &apos;Kreis der Quinten&apos; ist der Kompass der Musik und zeigt die Reihenfolge aller Tonarten (C -&gt; G -&gt; D...) und ihre harmonischen Beziehungen auf. Er ist die zentrale Grundlage für Komposition, Arrangement und Improvisation.</value>
+    <value>Tonarten sind nicht isoliert. Der „Quintenzirkel“ ist der Kompass der Musik und zeigt die Reihenfolge aller Vorzeichen (C -&gt; G -&gt; D...) und ihre harmonischen Beziehungen auf. Er ist die zentrale Grundlage für Komposition, Arrangement und Improvisation.</value>
   </data>
   <data name="Music isn&apos;t magic; it&apos;s a brilliant combination of math, physics, and patterns. Our tool reveals these patterns:" xml:space="preserve">
     <value>Musik ist kein Zauber; es ist eine brillante Kombination aus Mathematik, Physik und Mustern. Unser Tool zeigt diese Muster auf:</value>
@@ -61,13 +61,13 @@
     <value>Selbst hosten</value>
   </data>
   <data name="The Magic of the Circle of Fifths" xml:space="preserve">
-    <value>Die Magie des Fünftelkreises</value>
+    <value>Die Magie des Quintenzirkels</value>
   </data>
   <data name="The melody could not be loaded. Please try again." xml:space="preserve">
     <value>Die Melodie konnte nicht geladen werden. Bitte versuchen Sie es erneut.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
-    <value>Theorie kann trocken sein, aber es ist viel Spaß, sie in Aktion zu sehen. Der Kernwert dieses Tools ist die &apos;Echtzeit-Synchronisation&apos;. Wenn Sie eine neue Tonart auswählen, aktualisieren sich der Chromatische Kreis, der Quintenzirkel, die Klaviertasten und die Notenschrift sofort. Sie werden sofort verstehen, warum Dur in G nur ein Kreuz hat!</value>
+    <value>Theorie kann trocken sein, aber sie in Aktion zu sehen, macht Spaß. Der Kernwert dieses Tools ist die „Echtzeit-Synchronisation“. Wenn Sie eine neue Tonart auswählen, aktualisieren sich der Chromatische Kreis, der Quintenzirkel, die Klaviertasten und die Notenschrift sofort. Sie werden sofort verstehen, warum G-Dur nur ein Kreuz hat!</value>
   </data>
   <data name="Tonal melodies are medium variations of familiar tunes, with their rhythm and repeated phrases preserved." xml:space="preserve">
     <value>Tonale Melodien sind mittelschwere Variationen bekannter Melodien, bei denen Rhythmus und wiederkehrende Phrasen erhalten bleiben.</value>
@@ -85,7 +85,7 @@
     <value>Ob Sie ein Anfänger, ein neugieriger Enthusiast oder ein erfahrener Producer sind, dieses Tool bietet Ihnen eine intuitive Umgebung zum Erkunden von Tonarten, Harmonien und Skalenstrukturen.</value>
   </data>
   <data name="Why is an octave divided into 12 keys? Modern music is built on &apos;12-Tone Equal Temperament,&apos; a brilliant mathematical compromise that allows all keys to sound &apos;acceptable.&apos; Our Chromatic Circle makes this abstract pitch system visually intuitive." xml:space="preserve">
-    <value>Warum ist ein Oktave in 12 Töne unterteilt? Moderne Musik basiert auf dem „12-Ton-Gleichtemperament“, einem brillanten mathematischen Kompromiss, der es ermöglicht, dass alle Tonarten „akzeptabel“ klingen. Unser Chromatischer Kreis macht dieses abstrakte Tonsystem visuell verständlich.</value>
+    <value>Warum ist eine Oktave in 12 Töne unterteilt? Moderne Musik basiert auf der „gleichstufigen 12-Ton-Stimmung“, einem brillanten mathematischen Kompromiss, der es ermöglicht, dass alle Tonarten „akzeptabel“ klingen. Unser Chromatischer Kreis macht dieses abstrakte Tonsystem visuell verständlich.</value>
   </data>
   <data name="Why is music designed this way?" xml:space="preserve">
     <value>Warum ist Musik auf diese Weise gestaltet?</value>

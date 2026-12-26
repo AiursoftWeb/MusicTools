@@ -46,7 +46,7 @@
     <value>La importación genera una partitura legible en la web sin modificar el archivo original. La conversión se realiza en segundo plano.</value>
   </data>
   <data name="Legacy" xml:space="preserve">
-    <value>Leyenda</value>
+    <value>Heredada</value>
   </data>
   <data name="Play" xml:space="preserve">
     <value>Reproducir</value>

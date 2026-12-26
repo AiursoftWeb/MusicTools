@@ -46,7 +46,7 @@
     <value>พร้อมแล้ว กดเล่นเพื่อฟัง</value>
   </data>
   <data name="Replay and compare the scores, or start a new attempt." xml:space="preserve">
-    <value>เล่นซ้ำและเปรียบเทียบคะแนน หรือเริ่มทำใหม่</value>
+    <value>เล่นซ้ำและเปรียบเทียบโน้ตเพลง หรือเริ่มทำใหม่</value>
   </data>
   <data name="Replay target measure" xml:space="preserve">
     <value>เล่นซ้ำห้องเพลงเป้าหมาย</value>
@@ -64,7 +64,7 @@
     <value>กำลังเล่นท่อนเป้าหมายอยู่ — ฟังตรงนี้ได้เลย</value>
   </data>
   <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
-    <value>จังหวะเป้าหมาย: {0}–{1} วินาที คุณสามารถเล่นจังหวะนี้ซ้ำได้เฉพาะจังหวะนี้เท่านั้น</value>
+    <value>ห้องเพลงเป้าหมาย: {0}–{1} วินาที คุณสามารถเล่นซ้ำเฉพาะห้องเพลงนี้ได้</value>
   </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>ไม่สามารถโหลดไฟล์บันทึกเสียงได้ โปรดลองเริ่มใหม่อีกครั้ง หรือกลับมาลองใหม่ภายหลัง</value>

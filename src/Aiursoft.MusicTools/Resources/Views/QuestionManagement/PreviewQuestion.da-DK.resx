@@ -49,7 +49,7 @@
     <value>Uddragsforhåndsvisning</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Fejlet</value>
+    <value>Mislykket</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Jeg har lyttet til hver version i sammenhæng. Hver version er musikalsk plausibel, tydeligt adskillelig i lyd og egnet til at blive valgt som svar.</value>
@@ -82,7 +82,7 @@
     <value>Afspil</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Behandling</value>
+    <value>Behandles</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Publiceret</value>

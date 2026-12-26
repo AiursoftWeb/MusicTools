@@ -52,7 +52,7 @@
     <value>O logótipo do projeto exibido na barra de navegação e no rodapé. Suporta jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>O nome do projeto apresentado na interface principal.</value>
+    <value>O nome do projeto apresentado na interface de utilizador.</value>
   </data>
 
 </root>

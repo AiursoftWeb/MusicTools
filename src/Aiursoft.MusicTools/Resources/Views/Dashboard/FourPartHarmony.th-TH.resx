@@ -109,7 +109,7 @@
     <value>ท่อนที่ {0}</value>
   </data>
   <data name="Measure {0}, beat {1}" xml:space="preserve">
-    <value>ทัก {0}, จังหวะ {1}</value>
+    <value>ห้องเพลงที่ {0}, จังหวะที่ {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>คีย์ไมเนอร์</value>

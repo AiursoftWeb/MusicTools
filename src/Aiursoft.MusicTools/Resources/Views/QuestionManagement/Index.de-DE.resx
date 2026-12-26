@@ -25,7 +25,7 @@
     <value>Alle Noten</value>
   </data>
   <data name="Are you sure you want to delete this score? All associated questions will be deleted." xml:space="preserve">
-    <value>Sind Sie sicher, dass Sie diese Notiz löschen möchten? Alle zugehörigen Fragen werden ebenfalls gelöscht.</value>
+    <value>Sind Sie sicher, dass Sie diese Partitur löschen möchten? Alle zugehörigen Fragen werden ebenfalls gelöscht.</value>
   </data>
   <data name="Create Question" xml:space="preserve">
     <value>Frage erstellen</value>
@@ -49,13 +49,13 @@
     <value>Name</value>
   </data>
   <data name="No scores found. Please upload one." xml:space="preserve">
-    <value>Keine Punktestände gefunden. Bitte laden Sie einen hoch.</value>
+    <value>Keine Partituren gefunden. Bitte laden Sie eine hoch.</value>
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Vorschau</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Wird verarbeitet</value>
+    <value>Verarbeitung</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>Bereit</value>

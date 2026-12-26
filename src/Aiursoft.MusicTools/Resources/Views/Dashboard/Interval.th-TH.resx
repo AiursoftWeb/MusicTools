@@ -34,7 +34,7 @@
     <value>คลิกปุ่มที่เลือกไว้อีกครั้งเพื่อยกเลิกการเลือก</value>
   </data>
   <data name="Click any two keys on the piano below." xml:space="preserve">
-    <value>คลิกปุ่มใดก็สองปุ่มบนเปียโนด้านล่าง</value>
+    <value>คลิกคีย์ใดก็ได้สองคีย์บนเปียโนด้านล่าง</value>
   </data>
   <data name="Dissonance" xml:space="preserve">
     <value>ความไม่กลมกลืน</value>
@@ -127,7 +127,7 @@
     <value>เสียงประสานสมบูรณ์</value>
   </data>
   <data name="Perfect Eighteenth" xml:space="preserve">
-    <value>เพอร์เฟกต์ออคเทฟที่สิบแปด</value>
+    <value>เพอร์เฟกต์เอททีนธ์</value>
   </data>
   <data name="Perfect Eleventh" xml:space="preserve">
     <value>เพอร์เฟกต์อิลิฟธ์</value>

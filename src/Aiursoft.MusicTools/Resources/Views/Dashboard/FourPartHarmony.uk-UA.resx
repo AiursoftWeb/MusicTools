@@ -79,7 +79,7 @@
     <value>Інформація</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Тональність</value>
+    <value>Ключ</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Прослухайте різницю на: {0}</value>

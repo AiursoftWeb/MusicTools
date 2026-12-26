@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allowed Extensions" xml:space="preserve">
-    <value>Dozvoljene ekstenzije</value>
+    <value>Dopuštene ekstenzije</value>
   </data>
   <data name="Choice Options" xml:space="preserve">
     <value>Opcije izbora</value>
@@ -34,7 +34,7 @@
     <value>Je konfigurirano</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
-    <value>Prepisano iz postavki</value>
+    <value>Prepisano iz konfiguracije</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Ključ</value>
@@ -49,10 +49,10 @@
     <value>Podmapa</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} je obavezno.</value>
+    <value>{0} je obavezan.</value>
   </data>
   <data name="Type" xml:space="preserve">
-    <value>Vrsta</value>
+    <value>Tip</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Vrijednost</value>

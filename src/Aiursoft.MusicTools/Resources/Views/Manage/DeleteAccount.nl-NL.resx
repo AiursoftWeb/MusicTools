@@ -31,10 +31,10 @@
     <value>Account verwijderen</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Accountgegevens verwijderen</value>
+    <value>Gegevens account verwijderen</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Deze actie wist al uw gegevens permanent van onze servers. Dit omvat uw profiel, opmerkingen, likes en favorieten. Deze actie kan niet ongedaan worden gemaakt.</value>
+    <value>Deze actie verwijdert al uw gegevens permanent van onze servers. Dit omvat uw profiel, opmerkingen, likes en favorieten. Deze actie kan niet ongedaan worden gemaakt.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Ja, verwijder mijn account</value>

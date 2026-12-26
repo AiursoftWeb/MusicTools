@@ -37,7 +37,7 @@
     <value>Zadania w tle</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Błąd żądania</value>
+    <value>Błędne żądanie</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Zmień awatar</value>
@@ -67,7 +67,7 @@
     <value>Utwórz użytkownika</value>
   </data>
   <data name="Dashboard" xml:space="preserve">
-    <value>Pulpit</value>
+    <value>Panel</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Usuń konto</value>

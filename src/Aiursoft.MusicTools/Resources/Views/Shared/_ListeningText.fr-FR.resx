@@ -37,7 +37,7 @@
     <value>Chargement des versions courtes…</value>
   </data>
   <data name="Only compare measure position {0}, pitched note {1}. For rhythm, compare that note and the next." xml:space="preserve">
-    <value>Ne comparez que la position {0} du mesure, la note pitchée {1}. Pour le rythme, comparez cette note et la suivante.</value>
+    <value>Ne comparez que la position {0} de la mesure, la note à hauteur déterminée {1}. Pour le rythme, comparez cette note et la suivante.</value>
   </data>
   <data name="Preparing audio…" xml:space="preserve">
     <value>Préparation de l’audio…</value>

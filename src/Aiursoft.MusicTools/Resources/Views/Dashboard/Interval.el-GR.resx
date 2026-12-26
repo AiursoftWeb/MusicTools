@@ -67,7 +67,7 @@
     <value>Μεγάλη Εβδόμη</value>
   </data>
   <data name="Major Sixteenth" xml:space="preserve">
-    <value>Μεγάλη Δεκαρεξία</value>
+    <value>Μεγάλη Δέκατη Έκτη</value>
   </data>
   <data name="Major Sixth" xml:space="preserve">
     <value>Μεγάλη Έκτη</value>
@@ -127,13 +127,13 @@
     <value>Τέλεια Συμφωνία</value>
   </data>
   <data name="Perfect Eighteenth" xml:space="preserve">
-    <value>Τέλεια Δεκαοχταεξία</value>
+    <value>Καθαρή Δέκατη Όγδοη</value>
   </data>
   <data name="Perfect Eleventh" xml:space="preserve">
     <value>Τέλεια Ένδεκατη</value>
   </data>
   <data name="Perfect Fifteenth" xml:space="preserve">
-    <value>Τέλεια Δεκάμπεντα</value>
+    <value>Καθαρή Δέκατη Πέμπτη</value>
   </data>
   <data name="Perfect Fifth" xml:space="preserve">
     <value>Τέλεια Πέμπτη</value>
@@ -142,7 +142,7 @@
     <value>Τέταρτη Τέλεια</value>
   </data>
   <data name="Perfect Nineteenth" xml:space="preserve">
-    <value>Τέλειος Δεκαεννάτος</value>
+    <value>Καθαρή Δέκατη Ένατη</value>
   </data>
   <data name="Perfect Octave" xml:space="preserve">
     <value>Τέλεια Οκτάβα</value>

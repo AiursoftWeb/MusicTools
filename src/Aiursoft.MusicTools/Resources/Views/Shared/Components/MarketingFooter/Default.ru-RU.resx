@@ -25,7 +25,7 @@
     <value>Aiursoft Music Tools — мы помогаем вам соединить абстрактные понятия музыкальной теории — хроматическую гамму, круг пятых и клавиатуру пианино — позволяя вам по-настоящему «увидеть», как устроена музыка.</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Aiursoft Template - Современная, насыщенная функциями и высоконадёжная основа для вашего следующего веб-приложения.</value>
+    <value>Aiursoft Template — современная, многофункциональная и легко расширяемая основа для вашего следующего веб-приложения.</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>Сообщество</value>
@@ -40,10 +40,10 @@
     <value>Начать</value>
   </data>
   <data name="Github" xml:space="preserve">
-    <value>Github</value>
+    <value>GitHub</value>
   </data>
   <data name="Legal" xml:space="preserve">
-    <value>Право</value>
+    <value>Правовая информация</value>
   </data>
   <data name="Licence" xml:space="preserve">
     <value>Лицензия</value>
@@ -52,13 +52,13 @@
     <value>Проект</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
-    <value>Сообщить об ошибке</value>
+    <value>Сообщить о проблеме</value>
   </data>
   <data name="Resources" xml:space="preserve">
     <value>Ресурсы</value>
   </data>
   <data name="Social" xml:space="preserve">
-    <value>Социальные</value>
+    <value>Социальные сети</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>Исходный код</value>

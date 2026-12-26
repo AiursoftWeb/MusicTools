@@ -40,7 +40,7 @@
     <value>레벨당 4박자 추가</value>
   </data>
   <data name="Add 8 beats per level" xml:space="preserve">
-    <value>레벨당 8박스 추가</value>
+    <value>레벨당 8박자 추가</value>
   </data>
   <data name="Add one note per level" xml:space="preserve">
     <value>레벨당 음표 하나 추가</value>
@@ -124,7 +124,7 @@
     <value>범위 듣기</value>
   </data>
   <data name="Listen to the melody, memorize it, and replay it on the piano." xml:space="preserve">
-    <value>멜로리를 듣고, 기억한 다음 피아노로 다시 연주하세요.</value>
+    <value>멜로디를 듣고, 기억한 다음 피아노로 다시 연주하세요.</value>
   </data>
   <data name="Melody Memory" xml:space="preserve">
     <value>멜로디 메모리</value>

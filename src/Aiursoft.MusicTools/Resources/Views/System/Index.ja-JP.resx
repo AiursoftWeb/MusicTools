@@ -52,7 +52,7 @@
     <value>データベースマイグレーション</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>データベーステーブル件数</value>
+    <value>データベーステーブルの件数</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>ディレクトリ</value>
@@ -94,7 +94,7 @@
     <value>メソッド</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>マイグレーション</value>
+    <value>移行</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>パス</value>
@@ -136,7 +136,7 @@
     <value>再起動中...</value>
   </data>
   <data name="Rows" xml:space="preserve">
-    <value>行</value>
+    <value>行数</value>
   </data>
   <data name="Scheme" xml:space="preserve">
     <value>スキーム</value>

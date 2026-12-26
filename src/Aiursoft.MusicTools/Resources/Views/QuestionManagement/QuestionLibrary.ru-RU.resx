@@ -73,7 +73,7 @@
     <value>Источник нот</value>
   </data>
   <data name="Start Measure" xml:space="preserve">
-    <value>Начальная такт</value>
+    <value>Начальный такт</value>
   </data>
   <data name="Target measure" xml:space="preserve">
     <value>Целевой такт</value>

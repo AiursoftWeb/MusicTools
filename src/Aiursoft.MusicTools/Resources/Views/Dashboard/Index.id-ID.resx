@@ -25,16 +25,16 @@
     <value>&apos;Melihat&apos; Bahasa Musik</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Sistem kontrol akses berbasis peran (RBAC) bawaan untuk manajemen izin yang halus.</value>
+    <value>Sistem Role-Based Access Control (RBAC) bawaan untuk manajemen izin yang terperinci.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>Solusi lengkap untuk otentikasi pengguna dan manajemen profil.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>Tata letak yang sepenuhnya responsif dan terlihat bagus di perangkat desktop maupun mobile.</value>
+    <value>Tata letak yang sepenuhnya responsif sehingga tampak bagus di perangkat desktop maupun ponsel.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Dasar yang modern, kaya fitur, dan sangat dapat diperluas untuk aplikasi web Anda berikutnya.</value>
+    <value>Sebuah fondasi yang modern, kaya fitur, dan sangat dapat diperluas untuk aplikasi web Anda berikutnya.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>Alat penyetel profesional untuk membantu Anda menyetel instrumen Anda.</value>
@@ -46,13 +46,13 @@
     <value>Terjemahan Berbasis AI</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Semua dependensi secara otomatis terdaftar dan selalu tersedia melalui injeksi konstruktor.</value>
+    <value>Semua dependensi terdaftar secara otomatis dan selalu tersedia melalui constructor injection.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Mode Gelap Otomatis</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Injeksi Ketergantungan Otomatis</value>
+    <value>Injeksi Dependensi Otomatis</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Penanganan Zona Waktu Otomatis</value>
@@ -82,10 +82,10 @@
     <value>Pelatihan Akor</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Datang dengan dukungan Docker untuk penyebaran yang disederhanakan dan konsisten.</value>
+    <value>Dilengkapi dukungan Docker untuk deployment yang sederhana dan konsisten.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>Dokumentasi yang Komprehensif</value>
+    <value>Dokumentasi Komprehensif</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>Menghubungkan Segalanya</value>
@@ -100,16 +100,16 @@
     <value>Kembangkan secara eksklusif dalam UTC sementara sistem secara otomatis mengonversi dan menampilkan tanggal dalam zona waktu lokal pengguna.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized untuk Deploi yang Mudah</value>
+    <value>Terkontainerisasi Docker untuk Deployment yang Mudah</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
-    <value>Navigasi Dinamis</value>
+    <value>Bilah Navigasi Dinamis</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Dengan mudah beralih antara penyedia basis data, termasuk SQLite, MySQL, SQL Server, dan basis data dalam memori untuk pengujian.</value>
+    <value>Dengan mudah beralih antar penyedia basis data, termasuk SQLite, MySQL, SQL Server, dan basis data dalam memori untuk pengujian.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Tulis tes integrasi dengan mudah menggunakan basis data dalam memori, sistem file sementara, mocking bawaan, dan simulasi permintaan HTTP dunia nyata.</value>
+    <value>Tulis uji integrasi dengan mudah menggunakan basis data dalam memori, sistem file sementara, mocking bawaan, dan simulasi permintaan HTTP dunia nyata.</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>Jelajahi Mayor</value>
@@ -124,7 +124,7 @@
     <value>Harmoni Empat Bagian</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Kelola pekerjaan berulang seperti pembersihan dan sinkronisasi dengan antarmuka GUI komprehensif untuk memantau riwayat eksekusi dan log.</value>
+    <value>Kelola pekerjaan berulang seperti pembersihan dan sinkronisasi dengan antarmuka grafis komprehensif untuk memantau riwayat eksekusi dan log.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Halo Dunia!</value>
@@ -133,10 +133,10 @@
     <value>Identifikasi notasi musik yang benar untuk melodi yang Anda dengar.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Termasuk dokumentasi yang lengkap dan contoh praktis untuk memulai dengan cepat.</value>
+    <value>Mencakup dokumentasi yang luas dan contoh-contoh praktis untuk memudahkan Anda memulai dengan cepat.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
-    <value>Manajemen Berkas Terintegrasi</value>
+    <value>Manajemen File Terintegrasi</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Kalkulator Interval</value>
@@ -199,7 +199,7 @@
     <value>Otorisasi RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Baca dokumentasi</value>
+    <value>Baca dokumen</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Desain Responsif</value>
@@ -211,13 +211,13 @@
     <value>Manajemen Tugas yang Dijadwalkan</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Terintegrasi secara mulus dengan penyedia OpenID Connect mana pun, dengan sinkronisasi peran otomatis.</value>
+    <value>Terintegrasi dengan mulus bersama penyedia OpenID Connect apa pun, dengan sinkronisasi peran otomatis.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Diktat Melodi Pendek</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Oversight Konfigurasi Cerdas</value>
+    <value>Penggantian Konfigurasi Cerdas</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mode gelap cerdas yang menyesuaikan diri dengan pengaturan sistem pengguna.</value>
@@ -232,7 +232,7 @@
     <value>Mulai proyek baru</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Mendukung variabel lingkungan dan pengaturan berbasis basis data, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk penggantian yang mulus.</value>
+    <value>Mendukung variabel lingkungan dan pengaturan berbasis basis data, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk override yang mulus.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Uji telinga Anda dengan mengidentifikasi interval musik.</value>
@@ -247,7 +247,7 @@
     <value>Teori bisa terasa membosankan, tetapi menyaksikannya dalam aksi itu menyenangkan. Nilai inti dari alat ini adalah &apos;sinkronisasi waktu-nyata.&apos; Saat Anda memilih kunci baru, Lingkaran Kromatik, Lingkaran Quint, tuts piano, dan notasi balok akan langsung diperbarui. Anda akan langsung memahami mengapa G Mayor hanya memiliki satu kres!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Ini adalah proyek templat, di mana kita memulai perjalanan voyager...</value>
+    <value>Ini adalah proyek templat, di mana kita memulai perjalanan...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Pratinjau Antarmuka Alat</value>
@@ -265,7 +265,7 @@
     <value>Tuner</value>
   </data>
   <data name="Welcome" xml:space="preserve">
-    <value>Selamat Datang</value>
+    <value>Selamat datang</value>
   </data>
   <data name="Welcome to MusicTools" xml:space="preserve">
     <value>Selamat datang di MusicTools</value>
@@ -283,7 +283,7 @@
     <value>Mengapa musik dirancang seperti ini?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Mengapa menggunakan Template Aiursoft?</value>
+    <value>Mengapa menggunakan Aiursoft Template?</value>
   </data>
 
 </root>

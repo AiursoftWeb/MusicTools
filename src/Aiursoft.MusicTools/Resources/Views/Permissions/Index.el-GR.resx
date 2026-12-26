@@ -22,34 +22,34 @@
     <value>Όλα τα Δικαιώματα</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
-    <value>Ανατίθεται σε Ρόλους</value>
+    <value>Ανατέθηκε σε Ρόλους</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Περιγραφή</value>
   </data>
   <data name="No users" xml:space="preserve">
-    <value>Χωρίς χρήστες</value>
+    <value>Κανένας χρήστης</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
     <value>Δεν έχει ανατεθεί</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Όνομα Επιτροπής</value>
+    <value>Όνομα Δικαιώματος</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Άδειες</value>
+    <value>Δικαιώματα</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Τα δικαιώματα ορίζονται από την εφαρμογή και δεν μπορούν να τροποποιηθούν ή διαγραφούν. Κάντε κλικ σε ένα δικαίωμα για να δείτε ποια ρόλα και χρήστες το έχουν.</value>
+    <value>Οι άδειες ορίζονται από την εφαρμογή και δεν μπορούν να επεξεργαστούν ή να διαγραφούν. Κάντε κλικ σε μια άδεια για να δείτε ποιοι ρόλοι και χρήστες την έχουν.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Χρήστες με Άδεια</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>ρόλο(στ)ες</value>
+    <value>ρόλος(οι)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>χρήστη(η)(ες)</value>
+    <value>χρήστη(ες)</value>
   </data>
 
 </root>

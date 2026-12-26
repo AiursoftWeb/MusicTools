@@ -25,34 +25,34 @@
     <value>Die ‚Sprache‘ der Musik ‚sehen‘</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Ein integriertes System für rollenbasierten Zugriffskontrolle (RBAC) für feinabgestimmte Berechtigungsverwaltung.</value>
+    <value>Ein integriertes rollenbasiertes Zugriffskontrollsystem (RBAC) für feingranulare Berechtigungsverwaltung.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Eine vollständige Lösung für Benutzer-Authentifizierung und Profilverwaltung.</value>
+    <value>Eine vollständige Lösung für die Benutzer-Authentifizierung und Profilverwaltung.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>Eine vollständig responsive Layout, das sowohl auf Desktop- als auch auf Mobilgeräten hervorragend aussieht.</value>
+    <value>Ein vollständig responsives Layout, das sowohl auf Desktop- als auch auf Mobilgeräten großartig aussieht.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Eine moderne, leistungsstarke und hocherweiterbare Grundlage für Ihre nächste Webanwendung.</value>
+    <value>Eine moderne, funktionsreiche und hochgradig erweiterbare Grundlage für Ihre nächste Webanwendung.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>Ein professioneller Tuner, um Ihnen bei der Stimmung Ihrer Instrumente zu helfen.</value>
   </data>
   <data name="A simple and reliable metronome to help you keep time." xml:space="preserve">
-    <value>Ein einfacher und zuverlässiger Metronom, um Ihnen bei der Zeithaltung zu helfen.</value>
+    <value>Ein einfaches und zuverlässiges Metronom, das Ihnen hilft, den Takt zu halten.</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>KI-gestützte Übersetzungen</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Alle Abhängigkeiten werden automatisch registriert und über Konstruktoreinbettung immer verfügbar gemacht.</value>
+    <value>Alle Abhängigkeiten werden automatisch registriert und sind stets über Constructor Injection verfügbar.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Automatischer Dunkelmodus</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Automatische Abhängigkeitsinjektion</value>
+    <value>Automatische Dependency Injection</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Automatische Zeitzone-Verwaltung</value>
@@ -67,10 +67,10 @@
     <value>Integrierte Benutzerverwaltung</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
-    <value>Berechne große Tonleitern und Akkorde basierend auf einer Grundtonnote.</value>
+    <value>Berechnen Sie Dur-Tonleitern und Akkorde basierend auf einem Grundton.</value>
   </data>
   <data name="Calculate minor scales and chords (natural, harmonic, and melodic)." xml:space="preserve">
-    <value>Kalkulieren Sie Moll-Tonleitern und Akkorde (natürlich, harmonisch und melisch).</value>
+    <value>Berechnen Sie Moll-Tonleitern und Akkorde (natürlich, harmonisch und melodisch).</value>
   </data>
   <data name="Calculate musical intervals between two notes." xml:space="preserve">
     <value>Berechne musikalische Intervalle zwischen zwei Noten.</value>
@@ -97,10 +97,10 @@
     <value>Das 12-Ton-System dekonstruieren</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Entwickeln Sie ausschließlich in UTC, während das System Datumsangaben automatisch in die lokale Zeitzone des Benutzers konvertiert und anzeigt.</value>
+    <value>Entwickeln Sie ausschließlich in UTC, während das System Daten automatisch in die lokale Zeitzone des Benutzers konvertiert und anzeigt.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerisiert für eine einfache Bereitstellung</value>
+    <value>Docker-basiert für eine einfache Bereitstellung</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynamische Navigationsleiste</value>
@@ -109,7 +109,7 @@
     <value>Wechseln Sie einfach zwischen Datenbankanbietern, einschließlich SQLite, MySQL, SQL Server und einer in-Memory-Datenbank für Tests.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Schreiben Sie Integrationstests mühelos mit in-Memory-Datenbanken, temporären Dateisystemen, eingebautem Mocking und Simulation echter HTTP-Anfragen.</value>
+    <value>Schreiben Sie Integrationstests mühelos mit Hilfe von In-Memory-Datenbanken, temporären Dateisystemen, integriertem Mocking und Simulation echter HTTP-Anfragen.</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>Dur-Tonarten erkunden</value>
@@ -118,13 +118,13 @@
     <value>Moll erkunden</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Verfügt über ein integriertes Dateiverwaltungssystem mit automatischer Avatar-Komprimierung und Datenschutzschutz.</value>
+    <value>Verfügt über ein integriertes Dateiverwaltungssystem mit automatischer Avatar-Komprimierung und Datenschutz.</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>Vierstimmiger Satz</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Verwalten Sie wiederkehrende Aufgaben wie Bereinigung und Synchronisation mit einer umfassenden GUI zur Überwachung der Ausführungsverlauf und Protokolle.</value>
+    <value>Verwalten Sie wiederkehrende Aufgaben wie Bereinigung und Synchronisation mit einer umfassenden GUI zur Überwachung des Ausführungsverlaufs und der Protokolle.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Hallo Welt!</value>
@@ -133,10 +133,10 @@
     <value>Bestimmen Sie die korrekte Notation für die gehörte Melodie.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Enthält umfangreiche Dokumentation und praktische Beispiele, um Ihnen einen schnellen Einstieg zu ermöglichen.</value>
+    <value>Umfangreiche Dokumentation und praktische Beispiele für einen schnellen Einstieg.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
-    <value>Integrierte Dateiverwaltung</value>
+    <value>Integriertes Dateimanagement</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Intervall-Rechner</value>
@@ -148,7 +148,7 @@
     <value>Intervalltraining</value>
   </data>
   <data name="Keys are not isolated. The &apos;Circle of Fifths&apos; is music&apos;s compass, revealing the order of all key signatures (C -&gt; G -&gt; D...) and their harmonic relationships. It&apos;s the core blueprint for composition, arrangement, and improvisation." xml:space="preserve">
-    <value>Tonarten sind nicht isoliert. Der &apos;Circle of Fifths&apos; ist der Kompass der Musik, der die Reihenfolge aller Tonarten (C -&gt; G -&gt; D...) und ihre harmonischen Beziehungen offenbart. Er ist der zentrale Bauplan für Komposition, Arrangement und Improvisation.</value>
+    <value>Tonarten sind nicht isoliert. Der „Quintenzirkel“ ist der Kompass der Musik, der die Reihenfolge aller Vorzeichen (C -&gt; G -&gt; D...) und ihre harmonischen Beziehungen offenbart. Er ist der zentrale Bauplan für Komposition, Arrangement und Improvisation.</value>
   </data>
   <data name="Listen to a short melody and dictate it on the piano or staff." xml:space="preserve">
     <value>Hören Sie sich eine kurze Melodie an und notieren Sie diese am Klavier oder auf dem Notensystem.</value>
@@ -157,7 +157,7 @@
     <value>Hören Sie sich das Klavier an und ordnen Sie die höchsten und tiefsten Töne einem Notentext zu, oder identifizieren Sie die Akkorde und deren Umkehrungen.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>Großton-Rechner</value>
+    <value>Dur-Rechner</value>
   </data>
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Melodieausschnitt-Quiz</value>
@@ -172,7 +172,7 @@
     <value>Moll-Rechner</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
-    <value>Modelle werden sowohl auf Client- als auch auf Serverseite anhand von Datenannotationen überprüft.</value>
+    <value>Modelle werden sowohl auf Client- als auch auf Serverseite anhand von Datenannotationen validiert.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>Unterstützung mehrerer Datenbankanbieter</value>
@@ -196,13 +196,13 @@
     <value>Zufällige Melodie abspielen</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC-Berechtigung</value>
+    <value>RBAC-Autorisierung</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Dokument lesen</value>
+    <value>Dokumentation lesen</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Reaktives Design</value>
+    <value>Responsives Design</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Robuste Integrationstests</value>
@@ -211,13 +211,13 @@
     <value>Geplante Aufgabenverwaltung</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Nahtlos mit jedem OpenID Connect-Anbieter integrieren, inklusive automatischer Rollensynchronisierung.</value>
+    <value>Nahtlose Integration mit jedem OpenID Connect-Anbieter, mit automatischer Rollensynchronisation.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
-    <value>Kurze Melodie-Diktatur</value>
+    <value>Kurzes Melodiediktat</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Intelligente Konfigurationsoverrides</value>
+    <value>Intelligente Konfigurationsüberschreibungen</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Intelligenter Dunkelmodus, der sich an die Systemeinstellungen des Benutzers anpasst.</value>
@@ -229,7 +229,7 @@
     <value>Training starten</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
-    <value>Neues Projekt starten</value>
+    <value>Ein neues Projekt starten</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Unterstützt sowohl Umgebungsvariablen als auch datenbankbasierte Einstellungen, wobei Umgebungsvariablen automatisch Vorrang erhalten, um nahtlose Überschreibungen zu ermöglichen.</value>
@@ -241,10 +241,10 @@
     <value>Die Magie des Quintenzirkels</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>Die Navigationsleiste passt sich automatisch an die Benutzerrollen und Berechtigungen an.</value>
+    <value>Die Navigationsleiste passt sich automatisch basierend auf Benutzerrollen und Berechtigungen an.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
-    <value>Theorie kann trocken sein, aber sie in Aktion zu sehen, macht Spaß. Der Kernwert dieses Tools ist die &apos;Echtzeit-Synchronisation&apos;. Wenn Sie eine neue Tonart auswählen, aktualisieren sich der Chromatische Kreis, die Quintenzirkel, die Klaviertasten und die Notenschrift sofort. Sie werden sofort verstehen, warum G-Dur nur ein Kreuz hat!</value>
+    <value>Theorie kann trocken sein, aber sie in Aktion zu sehen, macht Spaß. Der Kernwert dieses Tools ist die „Echtzeit-Synchronisation“. Wenn Sie eine neue Tonart auswählen, aktualisieren sich der Chromatische Kreis, der Quintenzirkel, die Klaviertasten und die Notenschrift sofort. Sie werden sofort verstehen, warum G-Dur nur ein Kreuz hat!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Dies ist ein Vorlagenprojekt, in dem wir den Reisenden starten...</value>
@@ -262,7 +262,7 @@
     <value>Trainieren Sie Ihr Gehör, indem Sie auf dem Klavier gespielte musikalische Intervalle identifizieren.</value>
   </data>
   <data name="Tuner" xml:space="preserve">
-    <value>Stimmgabel</value>
+    <value>Stimmgerät</value>
   </data>
   <data name="Welcome" xml:space="preserve">
     <value>Willkommen</value>
@@ -283,7 +283,7 @@
     <value>Warum ist Musik so aufgebaut?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Warum die Aiursoft-Vorlage verwenden?</value>
+    <value>Warum das Aiursoft Template verwenden?</value>
   </data>
 
 </root>

@@ -55,7 +55,7 @@
     <value>Aperçu</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Traitement en cours</value>
+    <value>En cours de traitement</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Publié</value>

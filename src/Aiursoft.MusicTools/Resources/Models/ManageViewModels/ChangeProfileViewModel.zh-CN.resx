@@ -22,7 +22,7 @@
     <value>姓名</value>
   </data>
   <data name="The name is required." xml:space="preserve">
-    <value>名称是必填项。</value>
+    <value>姓名是必填项。</value>
   </data>
 
 </root>

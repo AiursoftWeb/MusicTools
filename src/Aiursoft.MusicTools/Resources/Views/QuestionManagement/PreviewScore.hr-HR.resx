@@ -28,7 +28,7 @@
     <value>Preuzmi original</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Neuspjelo</value>
+    <value>Neuspješno</value>
   </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Pregled cijelog scorea</value>

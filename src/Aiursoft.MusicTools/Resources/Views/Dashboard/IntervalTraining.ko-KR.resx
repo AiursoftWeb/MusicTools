@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Augmented Fifth" xml:space="preserve">
-    <value>증오정 5 도</value>
+    <value>증5도</value>
   </data>
   <data name="Augmented Fourth" xml:space="preserve">
     <value>증4도</value>
@@ -46,10 +46,10 @@
     <value>포기합니다</value>
   </data>
   <data name="Imperfect Consonance" xml:space="preserve">
-    <value>불완전 화음</value>
+    <value>불완전 협화음</value>
   </data>
   <data name="Interval Training" xml:space="preserve">
-    <value>간격 훈련</value>
+    <value>음정 훈련</value>
   </data>
   <data name="Listen to the two notes and identify the interval between them." xml:space="preserve">
     <value>두 음을 듣고 그 사이의 음정을 식별하세요.</value>
@@ -82,7 +82,7 @@
     <value>다음 질문</value>
   </data>
   <data name="Perfect Consonance" xml:space="preserve">
-    <value>완전 화음</value>
+    <value>완전 협화음</value>
   </data>
   <data name="Perfect Fifth" xml:space="preserve">
     <value>완전 5 도</value>

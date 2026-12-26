@@ -37,7 +37,7 @@
     <value>Ta bort noten från biblioteket? Noter som används som referens kan inte tas bort.</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Misslyckad</value>
+    <value>Misslyckades</value>
   </data>
   <data name="Legacy" xml:space="preserve">
     <value>Legacy</value>

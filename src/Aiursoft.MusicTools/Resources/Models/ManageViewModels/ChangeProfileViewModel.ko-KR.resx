@@ -22,7 +22,7 @@
     <value>이름</value>
   </data>
   <data name="The name is required." xml:space="preserve">
-    <value>이름은 필수 입력 항목입니다.</value>
+    <value>이름은 필수 항목입니다.</value>
   </data>
 
 </root>

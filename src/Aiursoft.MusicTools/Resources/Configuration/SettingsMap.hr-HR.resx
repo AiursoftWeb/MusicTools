@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Dozvoli korisniku prilagodbu nadimka</value>
+    <value>Dozvoli korisniku promjenu nadimka</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Dozvolite korisnicima da prilagode svoje nadimke na stranici za upravljanje profilom.</value>
+    <value>Dozvoli korisnicima da prilagode svoje nadimke na stranici za upravljanje profilom.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>Početna URL adresa brenda</value>
@@ -34,13 +34,13 @@
     <value>ICP broj</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Logo projekta</value>
+    <value>Logotip projekta</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Naziv projekta</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>ICP broj licence za korisnike u kontinentalnoj Kini. Ostavite prazno za skrivanje.</value>
+    <value>ICP broj licence za korisnike u kontinentalnoj Kini. Ostavite prazno za sakrivanje.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>URL tvrtke ili projekta. Npr. https://www.aiursoft.com</value>
@@ -49,10 +49,10 @@
     <value>Naziv brenda tvrtke ili projekta. Npr. Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Logotip projekta prikazan u navigacijskoj traci i podnožju. Podržani formati: jpg, png, svg.</value>
+    <value>Logotip projekta prikazan u navigacijskoj traci i podnožju. Podržava jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Naziv projekta prikazan na prednjoj strani.</value>
+    <value>Naziv projekta prikazan u korisničkom sučelju.</value>
   </data>
 
 </root>

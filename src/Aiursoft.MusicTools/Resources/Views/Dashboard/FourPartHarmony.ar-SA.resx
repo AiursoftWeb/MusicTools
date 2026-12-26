@@ -22,7 +22,7 @@
     <value>دقيقة واحدة كحد أقصى لكل سؤال.</value>
   </data>
   <data name="3 bars, 4/4 time signature." xml:space="preserve">
-    <value>٣ تakte، إيقاع ٤/٤.</value>
+    <value>3 موازير، ميزان 4/4.</value>
   </data>
   <data name="All four parts" xml:space="preserve">
     <value>جميع الأجزاء الأربعة</value>
@@ -40,7 +40,7 @@
     <value>النبضة {0}</value>
   </data>
   <data name="Check my chords" xml:space="preserve">
-    <value>تحقق من أوردتي</value>
+    <value>تحقق من تآلفاتي</value>
   </data>
   <data name="Choose the chord and inversion at each beat." xml:space="preserve">
     <value>اختر الكورد والانقلاب في كل نبضة.</value>
@@ -61,7 +61,7 @@
     <value>تعذر تحميل التمرين. يرجى المحاولة مرة أخرى.</value>
   </data>
   <data name="Enter the chords and inversions" xml:space="preserve">
-    <value>أدخل التراكيب والتحويلات</value>
+    <value>أدخل التآلفات وانقلاباتها</value>
   </data>
   <data name="Exercise" xml:space="preserve">
     <value>التمرين</value>
@@ -109,7 +109,7 @@
     <value>الميزان {0}</value>
   </data>
   <data name="Measure {0}, beat {1}" xml:space="preserve">
-    <value>المصراع {0}، الضربة {1}</value>
+    <value>المازورة {0}، النبضة {1}</value>
   </data>
   <data name="Minor Key" xml:space="preserve">
     <value>مفتاح صغير</value>
@@ -130,7 +130,7 @@
     <value>تشغيل التناغم</value>
   </data>
   <data name="Sound the tonic chord before the phrase" xml:space="preserve">
-    <value>اعزف acorde tonic قبل العبارة</value>
+    <value>اعزف تآلف القرار (التونيك) قبل العبارة</value>
   </data>
   <data name="Start Exam" xml:space="preserve">
     <value>بدء الاختبار</value>
@@ -154,7 +154,7 @@
     <value>اختيارك</value>
   </data>
   <data name="{0} of 9 chords correct." xml:space="preserve">
-    <value>{0} من أصل 9 أرباع صحيحة.</value>
+    <value>{0} من أصل 9 تآلفات صحيحة.</value>
   </data>
 
 </root>

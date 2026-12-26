@@ -76,7 +76,7 @@
     <value>Abrir la práctica</value>
   </data>
   <data name="Pitch" xml:space="preserve">
-    <value>Afinación</value>
+    <value>Altura</value>
   </data>
   <data name="Play" xml:space="preserve">
     <value>Reproducir</value>
@@ -118,10 +118,10 @@
     <value>Corto–largo (1:3)</value>
   </data>
   <data name="Source Score" xml:space="preserve">
-    <value>Pentagrama fuente</value>
+    <value>Partitura de origen</value>
   </data>
   <data name="Start Measure" xml:space="preserve">
-    <value>Comienzo del compás</value>
+    <value>Compás inicial</value>
   </data>
   <data name="Suggest another version at this location" xml:space="preserve">
     <value>Sugiere otra versión en esta ubicación</value>

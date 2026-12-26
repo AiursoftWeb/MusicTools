@@ -40,7 +40,7 @@
     <value>تُحفَظ الملفات الأصلية بسرية. وتتم عملية الاستيراد في الخلفية؛ ويمكنك معاينة النوتة الموسيقية بعد توحيد تنسيقها قبل إنشاء الأسئلة.</value>
   </data>
   <data name="Score Name" xml:space="preserve">
-    <value>اسم التسجيل</value>
+    <value>اسم النوتة الموسيقية</value>
   </data>
   <data name="Show me how to export" xml:space="preserve">
     <value>أرني كيفية التصدير</value>

@@ -52,7 +52,7 @@
     <value>{0}は必須です。</value>
   </data>
   <data name="Type" xml:space="preserve">
-    <value>型</value>
+    <value>種類</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>値</value>

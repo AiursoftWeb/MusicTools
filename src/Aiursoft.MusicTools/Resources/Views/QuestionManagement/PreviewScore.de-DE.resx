@@ -52,7 +52,7 @@
     <value>Abspielen</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Wird verarbeitet</value>
+    <value>Verarbeitung</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>Bereit</value>

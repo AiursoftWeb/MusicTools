@@ -46,7 +46,7 @@
     <value>準備好了。按下播放鍵即可聆聽。</value>
   </data>
   <data name="Replay and compare the scores, or start a new attempt." xml:space="preserve">
-    <value>重新播放並比較分數，或開始新的嘗試。</value>
+    <value>重新播放並比較樂譜，或開始新的嘗試。</value>
   </data>
   <data name="Replay target measure" xml:space="preserve">
     <value>重播目標小節</value>

@@ -79,7 +79,7 @@
     <value>主音</value>
   </data>
   <data name="Use the &apos;Rotate&apos; buttons under either circle to select a new key." xml:space="preserve">
-    <value>使用任意一个圆圈下方的“Rotate”（旋转）按钮来选择新的调式。</value>
+    <value>使用任意一个圆环下方的“旋转”按钮来选择新的调性。</value>
   </data>
   <data name="Welcome!" xml:space="preserve">
     <value>欢迎！</value>

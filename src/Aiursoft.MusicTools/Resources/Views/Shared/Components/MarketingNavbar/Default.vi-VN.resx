@@ -22,7 +22,7 @@
     <value>Aiursoft Music Tools</value>
   </data>
   <data name="Aiursoft Template" xml:space="preserve">
-    <value>Aiursoft Template</value>
+    <value>Mẫu Aiursoft</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>Cộng đồng</value>
@@ -34,10 +34,10 @@
     <value>GitHub</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>Mã nguồn</value>
+    <value>Mã Nguồn</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
-    <value>Thử bảng điều khiển</value>
+    <value>Dùng thử bảng điều khiển</value>
   </data>
 
 </root>

@@ -88,7 +88,7 @@
     <value>เผยแพร่แล้ว</value>
   </data>
   <data name="Published and ready to practice" xml:space="preserve">
-    <value>เผยแพร่แล้วและพร้อมฝึก练</value>
+    <value>เผยแพร่แล้วและพร้อมฝึกฝน</value>
   </data>
   <data name="Question Info" xml:space="preserve">
     <value>ข้อมูลคำถาม</value>
@@ -118,10 +118,10 @@
     <value>สั้น–ยาว (1:3)</value>
   </data>
   <data name="Source Score" xml:space="preserve">
-    <value>คะแนนต้นฉบับ</value>
+    <value>โน้ตเพลงต้นฉบับ</value>
   </data>
   <data name="Start Measure" xml:space="preserve">
-    <value>เริ่มที่ไม้</value>
+    <value>ห้องเพลงเริ่มต้น</value>
   </data>
   <data name="Suggest another version at this location" xml:space="preserve">
     <value>เสนอรูปแบบอื่น ณ ตำแหน่งนี้</value>

@@ -28,7 +28,7 @@
     <value>Download original</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Fejlet</value>
+    <value>Mislykket</value>
   </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>Forhåndsvisning af hele partituret</value>
@@ -52,7 +52,7 @@
     <value>Afspil</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Behandling</value>
+    <value>Behandles</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>Klar</value>

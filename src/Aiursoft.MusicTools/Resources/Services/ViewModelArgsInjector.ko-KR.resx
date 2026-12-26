@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>접근 거부됨</value>
+    <value>액세스 거부됨</value>
   </data>
   <data name="Account Settings" xml:space="preserve">
     <value>계정 설정</value>
@@ -109,7 +109,7 @@
     <value>성악 4부 화성법</value>
   </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
-    <value>4성부 화성 독보</value>
+    <value>4성부 화성 청음</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
     <value>전역 설정</value>
@@ -139,7 +139,7 @@
     <value>음정 훈련</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>잠금</value>
+    <value>계정 잠금</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>로그인</value>
@@ -154,7 +154,7 @@
     <value>관리</value>
   </data>
   <data name="Melody Excerpt Quiz" xml:space="preserve">
-    <value>메로디 발췌 퀴즈</value>
+    <value>멜로디 발췌 퀴즈</value>
   </data>
   <data name="Melody Memory Test" xml:space="preserve">
     <value>멜로디 기억력 테스트</value>
@@ -202,7 +202,7 @@
     <value>회원가입</value>
   </data>
   <data name="Resources" xml:space="preserve">
-    <value>자원</value>
+    <value>리소스</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>역할 상세 정보</value>
@@ -211,7 +211,7 @@
     <value>역할</value>
   </data>
   <data name="Score Library" xml:space="preserve">
-    <value>보존된 곡 목록</value>
+    <value>악보 라이브러리</value>
   </data>
   <data name="Score Preview" xml:space="preserve">
     <value>총보 미리보기</value>
@@ -226,7 +226,7 @@
     <value>설정</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
-    <value>짧은 선율 독보</value>
+    <value>짧은 선율 청음</value>
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>로그아웃</value>

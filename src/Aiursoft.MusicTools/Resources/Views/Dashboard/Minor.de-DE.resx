@@ -34,10 +34,10 @@
     <value>Jianpu-Tonart</value>
   </data>
   <data name="Key Signature" xml:space="preserve">
-    <value>Tonart</value>
+    <value>Vorzeichen</value>
   </data>
   <data name="Loop Playback" xml:space="preserve">
-    <value>Wiedergabe schleife</value>
+    <value>Wiedergabeschleife</value>
   </data>
   <data name="Play" xml:space="preserve">
     <value>Abspielen</value>

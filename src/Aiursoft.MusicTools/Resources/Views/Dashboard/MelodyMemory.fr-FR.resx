@@ -121,7 +121,7 @@
     <value>Écoutez le La4 (440 Hz)</value>
   </data>
   <data name="Listen to range" xml:space="preserve">
-    <value>Écoutez la gamme</value>
+    <value>Écoutez l'étendue</value>
   </data>
   <data name="Listen to the melody, memorize it, and replay it on the piano." xml:space="preserve">
     <value>Écoutez la mélodie, mémorisez-la et rejouez-la au piano.</value>
@@ -163,7 +163,7 @@
     <value>Progression</value>
   </data>
   <data name="Random Key" xml:space="preserve">
-    <value>Touche aléatoire</value>
+    <value>Tonalité aléatoire</value>
   </data>
   <data name="Rank" xml:space="preserve">
     <value>Rang</value>

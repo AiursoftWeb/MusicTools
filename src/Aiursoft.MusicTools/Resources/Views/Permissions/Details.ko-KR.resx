@@ -31,13 +31,13 @@
     <value>이메일</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>권한이 이 권한을 가진 역할이 없습니다.</value>
+    <value>이 권한을 가진 역할이 없습니다.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>이 권한을 가진 사용자가 없습니다.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>권한 세부 정보</value>
+    <value>권한 상세</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
     <value>권한 정보</value>
@@ -49,19 +49,19 @@
     <value>권한 이름</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>역할 이름</value>
+    <value>역할명</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>이 권한이 부여된 역할</value>
+    <value>이 권한을 가진 역할</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>다음 역할들에 이 권한이 부여되었습니다.</value>
+    <value>다음 역할에 이 권한이 부여되었습니다.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>다음 사용자들은 역할 구성원 자격을 통해 이 권한을 가지고 있습니다.</value>
+    <value>다음 사용자들은 역할 소속을 통해 이 권한을 가지고 있습니다.</value>
   </data>
   <data name="User Name" xml:space="preserve">
-    <value>사용자 이름</value>
+    <value>사용자명</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
     <value>이 권한을 가진 사용자</value>

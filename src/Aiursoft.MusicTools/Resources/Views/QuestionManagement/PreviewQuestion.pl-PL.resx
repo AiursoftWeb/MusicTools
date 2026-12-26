@@ -49,7 +49,7 @@
     <value>Podgląd fragmentu</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Niepowodzenie</value>
+    <value>Nieudany</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Przesłuchałem każdą wersję w kontekście. Każda jest muzycznie wiarygodna, wyraźnie odróżnia się od pozostałych i może zostać wybrana jako odpowiedź.</value>

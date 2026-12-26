@@ -37,7 +37,7 @@
     <value>Se ritieni di avere il diritto di accesso, contatta il tuo amministratore di sistema. Oppure prova a uscire e accedere nuovamente.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Verifica l&apos;URL e riprova. Se ritieni che si tratti di un errore del server, contatta il supporto.</value>
+    <value>Si prega di verificare l'URL e riprovare. Se si ritiene che si tratti di un errore del server, si prega di contattare il supporto.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Si prega di verificare la richiesta e riprovare. Se si ritiene che si tratti di un errore del server, si prega di contattare il supporto.</value>
@@ -58,7 +58,7 @@
     <value>La pagina che stai cercando potrebbe essere stata rimossa, il suo nome potrebbe essere stato modificato o essere temporaneamente non disponibile.</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>Riprova</value>
+    <value>Prova di nuovo</value>
   </data>
   <data name="We&apos;re sorry, something went wrong while processing your request." xml:space="preserve">
     <value>Ci scusiamo, si è verificato un errore durante l&apos;elaborazione della tua richiesta.</value>

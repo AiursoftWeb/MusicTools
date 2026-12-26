@@ -28,7 +28,7 @@
     <value>Tríada aumentada</value>
   </data>
   <data name="Block Chord" xml:space="preserve">
-    <value>Acorde Bloqueado</value>
+    <value>Acorde en bloque</value>
   </data>
   <data name="C Major (White Keys)" xml:space="preserve">
     <value>Do (Teclas Blancas)</value>
@@ -58,7 +58,7 @@
     <value>Quinta nota</value>
   </data>
   <data name="First Inversion" xml:space="preserve">
-    <value>First Inversion</value>
+    <value>Primera inversión</value>
   </data>
   <data name="Half-Diminished 7th" xml:space="preserve">
     <value>Séptima semi-disminuida</value>
@@ -91,7 +91,7 @@
     <value>Inversión aleatoria</value>
   </data>
   <data name="Random Root" xml:space="preserve">
-    <value>Random Root</value>
+    <value>Fundamental aleatoria</value>
   </data>
   <data name="Random Scale" xml:space="preserve">
     <value>Escala aleatoria</value>
@@ -100,19 +100,19 @@
     <value>Inicio aleatorio</value>
   </data>
   <data name="Root Position" xml:space="preserve">
-    <value>Root Position</value>
+    <value>Estado fundamental</value>
   </data>
   <data name="Root as C" xml:space="preserve">
-    <value>Root as C</value>
+    <value>Fundamental en Do</value>
   </data>
   <data name="Root note" xml:space="preserve">
     <value>Nota fundamental</value>
   </data>
   <data name="Root position (Root is lowest)" xml:space="preserve">
-    <value>Posición de raíz (la raíz es la más grave)</value>
+    <value>Estado fundamental (la fundamental es la más grave)</value>
   </data>
   <data name="Second Inversion" xml:space="preserve">
-    <value>Second Inversion</value>
+    <value>Segunda inversión</value>
   </data>
   <data name="Seventh note" xml:space="preserve">
     <value>Séptima nota</value>

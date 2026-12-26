@@ -43,7 +43,7 @@
     <value>Sallii käyttäjätilien pysyvän poistamisen.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>Sallii näyttää ja muokata sovelluksen yleisiä asetuksia.</value>
+    <value>Sallii sovelluksen yleisten asetusten tarkastelemisen ja muokkaamisen.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Mahdollistaa järjestelmätason tietojen ja asetusten tarkastelemisen.</value>
@@ -52,7 +52,7 @@
     <value>Sallii taustatehtävien hallintapaneelin tarkastelun ja tehtävien hallinnan.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Salli kaikkien oikeuksien ja niiden roolien sekä käyttäjien käyttöoikeuksien näkymisen.</value>
+    <value>Mahdollistaa kaikkien käyttöoikeuksien ja niiden määritysten tarkastelemisen rooleille ja käyttäjille.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Mahdollistaa kaikkien käyttäjien luettelon katsomisen.</value>
@@ -91,7 +91,7 @@
     <value>Hallitse kysymyksiä</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Lue oikeudet</value>
+    <value>Lue käyttöoikeudet</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Lue roolit</value>

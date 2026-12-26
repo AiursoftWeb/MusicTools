@@ -25,7 +25,7 @@
     <value>Odustani</value>
   </data>
   <data name="Change your avatar" xml:space="preserve">
-    <value>Promijenite svoju avatar</value>
+    <value>Promijenite svoj avatar</value>
   </data>
   <data name="Current Avatar" xml:space="preserve">
     <value>Trenutni avatar</value>
@@ -34,7 +34,7 @@
     <value>Za najbolje rezultate, koristite kvadratnu sliku u .jpg ili .png formatu.</value>
   </data>
   <data name="New avatar file" xml:space="preserve">
-    <value>Nova datoteka avatara</value>
+    <value>Nova avatar datoteka</value>
   </data>
   <data name="Save New Avatar" xml:space="preserve">
     <value>Spremi novi avatar</value>

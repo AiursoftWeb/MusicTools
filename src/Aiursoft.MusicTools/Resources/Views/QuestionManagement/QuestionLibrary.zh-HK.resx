@@ -46,7 +46,7 @@
     <value>混合</value>
   </data>
   <data name="No questions found. Go to Score Library to create one." xml:space="preserve">
-    <value>未找到問題。前往「Score Library」建立一個。</value>
+    <value>未找到問題。前往「樂譜庫」建立一個。</value>
   </data>
   <data name="Pitch" xml:space="preserve">
     <value>音高</value>
@@ -73,7 +73,7 @@
     <value>樂譜來源</value>
   </data>
   <data name="Start Measure" xml:space="preserve">
-    <value>開始小节</value>
+    <value>起始小節</value>
   </data>
   <data name="Target measure" xml:space="preserve">
     <value>目標小節</value>

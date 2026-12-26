@@ -52,7 +52,7 @@
     <value>تشغيل</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>جارٍ المعالجة</value>
+    <value>جاري المعالجة</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>جاهز</value>

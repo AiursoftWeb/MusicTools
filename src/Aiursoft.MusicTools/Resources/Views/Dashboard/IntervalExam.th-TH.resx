@@ -43,7 +43,7 @@
     <value>การทดสอบช่วงเสียง</value>
   </data>
   <data name="Major Second" xml:space="preserve">
-    <value>เสียง 2 เมเจอร์</value>
+    <value>เมเจอร์เซคอนด์</value>
   </data>
   <data name="Major Seventh" xml:space="preserve">
     <value>เมเจอร์เซเวนธ์</value>
@@ -55,7 +55,7 @@
     <value>เมเจอร์เธิร์ด</value>
   </data>
   <data name="Minor Second" xml:space="preserve">
-    <value>เสียงย่อย 2</value>
+    <value>ไมเนอร์เซคอนด์</value>
   </data>
   <data name="Minor Seventh" xml:space="preserve">
     <value>ไมเนอร์เซเวนธ์</value>

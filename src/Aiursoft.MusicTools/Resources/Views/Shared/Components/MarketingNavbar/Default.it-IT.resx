@@ -22,10 +22,10 @@
     <value>Aiursoft Music Tools</value>
   </data>
   <data name="Aiursoft Template" xml:space="preserve">
-    <value>Aiursoft Template</value>
+    <value>Modello Aiursoft</value>
   </data>
   <data name="Community" xml:space="preserve">
-    <value>Comunità</value>
+    <value>Community</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>Documentazione</value>
@@ -34,10 +34,10 @@
     <value>GitHub</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>Codice sorgente</value>
+    <value>Codice Sorgente</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
-    <value>Prova il pannello di controllo</value>
+    <value>Prova la dashboard</value>
   </data>
 
 </root>

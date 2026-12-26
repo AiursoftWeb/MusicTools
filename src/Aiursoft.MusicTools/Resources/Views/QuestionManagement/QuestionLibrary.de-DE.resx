@@ -55,7 +55,7 @@
     <value>Vorschau</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>In Bearbeitung</value>
+    <value>Verarbeitung</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Veröffentlicht</value>
@@ -76,7 +76,7 @@
     <value>Starttakt</value>
   </data>
   <data name="Target measure" xml:space="preserve">
-    <value>Zielmaß</value>
+    <value>Zieltakt</value>
   </data>
   <data name="Title" xml:space="preserve">
     <value>Titel</value>

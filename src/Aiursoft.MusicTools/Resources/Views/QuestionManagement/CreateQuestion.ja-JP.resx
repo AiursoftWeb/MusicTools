@@ -100,7 +100,7 @@
     <value>確認済みバージョン数</value>
   </data>
   <data name="Pitch: one note, same rhythm" xml:space="preserve">
-    <value>音程：1音のみ、リズムは同じ</value>
+    <value>音高：1音のみ、リズムは同じ</value>
   </data>
   <data name="Prepare audio" xml:space="preserve">
     <value>音声を準備</value>

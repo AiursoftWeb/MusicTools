@@ -37,7 +37,7 @@
     <value>Utkast</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Misslyckad</value>
+    <value>Misslyckades</value>
   </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Äldre – erbjuds inte till eleverna</value>
@@ -55,7 +55,7 @@
     <value>Förhandsgranskning</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Bearbetning</value>
+    <value>Bearbetar</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Publicerad</value>

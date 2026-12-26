@@ -37,7 +37,7 @@
     <value>Volver a la configuración</value>
   </data>
   <data name="Beat {0}" xml:space="preserve">
-    <value>Compás {0}</value>
+    <value>Tiempo {0}</value>
   </data>
   <data name="Check my chords" xml:space="preserve">
     <value>Comprobar mis acordes</value>

@@ -70,7 +70,7 @@
     <value>GC-Modus</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Anzahl der Handles</value>
+    <value>Handle-Anzahl</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Header</value>
@@ -121,7 +121,7 @@
     <value>Remote Port</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
-    <value>Angeforderte HTTP-Header</value>
+    <value>HTTP-Header der Anfrage</value>
   </data>
   <data name="Request Properties" xml:space="preserve">
     <value>Anfrageeigenschaften</value>

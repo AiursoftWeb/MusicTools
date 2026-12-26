@@ -40,7 +40,7 @@
     <value>ง่าย (เรียงลำดับ)</value>
   </data>
   <data name="Failed to load the custom score: " xml:space="preserve">
-    <value>ไม่สามารถโหลดคอร์ดที่กำหนดเองได้:</value>
+    <value>ไม่สามารถโหลดโน้ตเพลงที่กำหนดเองได้: </value>
   </data>
   <data name="Hard (Leaps)" xml:space="preserve">
     <value>ยาก (การกระโดดข้ามตัว)</value>
@@ -55,13 +55,13 @@
     <value>ระดับ</value>
   </data>
   <data name="Listen carefully and select the matching notation below." xml:space="preserve">
-    <value>ฟัง attentively แล้วเลือกโน้ตดนตรีที่ตรงกันด้านล่าง</value>
+    <value>ตั้งใจฟังแล้วเลือกโน้ตดนตรีที่ตรงกันด้านล่าง</value>
   </data>
   <data name="Loading score..." xml:space="preserve">
     <value>กำลังโหลดโน้ตเพลง...</value>
   </data>
   <data name="Measures" xml:space="preserve">
-    <value>小节</value>
+    <value>ห้องเพลง</value>
   </data>
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>แบบทดสอบบทเพลงส่วนหนึ่ง</value>
@@ -94,7 +94,7 @@
     <value>กรุณาอัปโหลดบทเพลงก่อนเริ่ม</value>
   </data>
   <data name="Please upload a score with at least 4 measures." xml:space="preserve">
-    <value>กรุณาอัปโหลดโน้ตเพลงที่มีอย่างน้อย 4 มัด</value>
+    <value>กรุณาอัปโหลดโน้ตเพลงที่มีอย่างน้อย 4 ห้องเพลง</value>
   </data>
   <data name="Question Bank" xml:space="preserve">
     <value>คลังข้อสอบ</value>

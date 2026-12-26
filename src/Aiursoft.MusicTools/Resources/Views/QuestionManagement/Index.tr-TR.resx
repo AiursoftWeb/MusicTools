@@ -46,7 +46,7 @@
     <value>Sınav soruları oluşturmak için müzik partitürleri yönetiliyor.</value>
   </data>
   <data name="Name" xml:space="preserve">
-    <value>Ad</value>
+    <value>İsim</value>
   </data>
   <data name="No scores found. Please upload one." xml:space="preserve">
     <value>Skor bulunamadı. Lütfen bir skor yükleyin.</value>

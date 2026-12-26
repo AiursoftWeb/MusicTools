@@ -79,7 +79,7 @@
     <value>Informacje</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Tonacja</value>
+    <value>Klucz</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Posłuchaj różnicy w: {0}</value>
@@ -97,7 +97,7 @@
     <value>Ładowanie...</value>
   </data>
   <data name="Lower inner part" xml:space="preserve">
-    <value>Nижnia część wewnętrzna</value>
+    <value>Dolny głos wewnętrzny</value>
   </data>
   <data name="Lowest part" xml:space="preserve">
     <value>Najniższy głos</value>

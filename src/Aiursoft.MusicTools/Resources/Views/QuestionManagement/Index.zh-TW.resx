@@ -49,7 +49,7 @@
     <value>名稱</value>
   </data>
   <data name="No scores found. Please upload one." xml:space="preserve">
-    <value>未找到評分記錄。請上傳一個。</value>
+    <value>找不到樂譜。請上傳一份。</value>
   </data>
   <data name="Preview" xml:space="preserve">
     <value>預覽</value>

@@ -43,7 +43,7 @@
     <value>选择聆听背景，然后聚焦于一个小节和一个可听出的差异。</value>
   </data>
   <data name="Click a measure range below to select 4 consecutive measures." xml:space="preserve">
-    <value>点击下方节拍范围以选择连续4个小节。</value>
+    <value>点击下方小节范围以选择连续 4 个小节。</value>
   </data>
   <data name="Click the first and last measure directly on the score, or use the numbered buttons. The smaller label is the number printed in the score." xml:space="preserve">
     <value>直接在乐谱上点击第一个和最后一个小节，或使用带编号的按钮。较小的标签显示的是乐谱上印刷的小节编号。</value>

@@ -46,7 +46,7 @@
     <value>Готово. Нажмите кнопку воспроизведения, чтобы прослушать.</value>
   </data>
   <data name="Replay and compare the scores, or start a new attempt." xml:space="preserve">
-    <value>Прослушайте ещё раз и сравните результаты или начните новую попытку.</value>
+    <value>Прослушайте ещё раз и сравните партитуры или начните новую попытку.</value>
   </data>
   <data name="Replay target measure" xml:space="preserve">
     <value>Повторить целевой такт</value>
@@ -64,7 +64,7 @@
     <value>Сейчас воспроизводится нужный такт — слушайте.</value>
   </data>
   <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
-    <value>Целевая тактовая единица: {0}–{1} сек. Вы можете воспроизвести только эту тактовую единицу.</value>
+    <value>Целевой такт: {0}–{1} сек. Вы можете воспроизвести только этот такт.</value>
   </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Не удалось загрузить запись. Начните новую попытку или повторите попытку позже.</value>

@@ -28,7 +28,7 @@
     <value>Menunggu</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Memproses</value>
+    <value>Diproses</value>
   </data>
   <data name="Success" xml:space="preserve">
     <value>Berhasil</value>

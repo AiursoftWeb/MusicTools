@@ -37,7 +37,7 @@
     <value>ロールの管理</value>
   </data>
   <data name="No permissions" xml:space="preserve">
-    <value>権限がありません</value>
+    <value>権限なし</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>権限</value>

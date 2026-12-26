@@ -88,7 +88,7 @@
     <value>最终得分</value>
   </data>
   <data name="Full Chromatic scale (Hard)" xml:space="preserve">
-    <value>全音阶（困难）</value>
+    <value>完整半音阶（困难）</value>
   </data>
   <data name="Game Over" xml:space="preserve">
     <value>游戏结束</value>
@@ -202,7 +202,7 @@
     <value>旋律无法加载。请重试。</value>
   </data>
   <data name="Tonal melodies are medium variations of familiar tunes, with their rhythm and repeated phrases preserved." xml:space="preserve">
-    <value>音调旋律是熟悉曲调的中等变化，保留了其节奏和重复的乐句。</value>
+    <value>调性旋律是熟悉曲调的中等程度变奏，保留了其节奏和重复的乐句。</value>
   </data>
   <data name="Total Score" xml:space="preserve">
     <value>总分</value>

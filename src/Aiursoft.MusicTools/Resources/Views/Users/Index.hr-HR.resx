@@ -25,7 +25,7 @@
     <value>Popis svih korisničkih računa registriranih u sustavu.</value>
   </data>
   <data name="Actions" xml:space="preserve">
-    <value>Akcije</value>
+    <value>Radnje</value>
   </data>
   <data name="All Users" xml:space="preserve">
     <value>Svi korisnici</value>
@@ -34,7 +34,7 @@
     <value>Avatar</value>
   </data>
   <data name="Create a new user" xml:space="preserve">
-    <value>Stvori novog korisnika</value>
+    <value>Kreiraj novog korisnika</value>
   </data>
   <data name="Delete" xml:space="preserve">
     <value>Obriši</value>

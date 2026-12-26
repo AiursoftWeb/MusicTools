@@ -46,7 +46,7 @@
     <value>Avaa nuottisi</value>
   </data>
   <data name="Renaming .mscz to .xml does not convert a score. Use MuseScore&apos;s Export command, not Save As or a PDF export." xml:space="preserve">
-    <value>.msсz-tiedoston nimeäminen uudelleen .xml-tiedostoksi ei muunna nuottia. Käytä MuseScoren Vie-komentoa, älä Tallenna nimellä -toimintoa tai PDF-vientiä.</value>
+    <value>Tiedoston .mscz uudelleennimeäminen .xml-tiedostoksi ei muunna nuottia. Käytä MuseScoren Vie-komentoa, älä Tallenna nimellä -toimintoa tai PDF-vientiä.</value>
   </data>
   <data name="Return to MusicXML upload" xml:space="preserve">
     <value>Palaa MusicXML-tiedoston lataukseen</value>

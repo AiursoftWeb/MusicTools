@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Benutzer dürfen Nickname anpassen</value>
+    <value>Benutzer-Nickname bearbeiten erlauben</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Benutzern erlauben, ihren Spitznamen auf der Seite zur Profilverwaltung anzupassen.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand-Home-URL</value>
+    <value>Marken-Startseiten-URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Markenname</value>
@@ -34,10 +34,10 @@
     <value>ICP-Nummer</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Projekt-Logo</value>
+    <value>Projektlogo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
-    <value>Projekttitel</value>
+    <value>Projektname</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>Die ICP-Lizenznummer für Nutzer in der Volksrepublik China. Leer lassen, um sie auszublenden.</value>
@@ -49,7 +49,7 @@
     <value>Der Markenname des Unternehmens oder Projekts. Zum Beispiel: Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Das Logo des Projekts, das in der Navigationsleiste und im Footer angezeigt wird. Unterstützt jpg, png, svg.</value>
+    <value>Das Logo des Projekts wird in der Navigationsleiste und im Footer angezeigt. Unterstützt jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Der Name des Projekts, der im Frontend angezeigt wird.</value>

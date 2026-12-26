@@ -28,7 +28,7 @@
     <value>원본 다운로드</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>실패됨</value>
+    <value>실패</value>
   </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>전체 악보 미리 보기</value>

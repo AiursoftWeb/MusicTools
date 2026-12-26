@@ -22,7 +22,7 @@
     <value>半音音階</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
-    <value>五度循環</value>
+    <value>五度圈</value>
   </data>
   <data name="How to Use It" xml:space="preserve">
     <value>使用方法</value>
@@ -67,13 +67,13 @@
     <value>五度圈根據完全五度來組織調性。轉動此圈可展示各調性之間的關係。每次點擊（一個「五度」）會為調號增加或減少一個升號/降號。</value>
   </data>
   <data name="The Interactive Piano will automatically highlight all the notes (and their scale degrees) for the selected key." xml:space="preserve">
-    <value>互動鋼琴會自動為所選嘅調性高亮顯示所有音符（同佢哋嘅音階級數）。</value>
+    <value>互動鋼琴會自動為所選調性高亮顯示所有音符及其音階級數。</value>
   </data>
   <data name="The Key Signature display shows the correct sharps or flats for the key on both the treble and bass clefs." xml:space="preserve">
-    <value>調號顯示會喺高音譜號同低音譜號上顯示正確嘅升號同降號。</value>
+    <value>調號顯示會於高音譜號及低音譜號上顯示該調正確的升號與降號。</value>
   </data>
   <data name="This tool helps you visualize music theory. It connects the Chromatic Scale, the Circle of Fifths, the piano keyboard, and standard music notation all in one place." xml:space="preserve">
-    <value>此工具能助你可視化音樂理論。它將半音階、五度圈、鋼琴鍵盤同標準樂譜全部連繫埋一齊。</value>
+    <value>本工具助您將樂理視覺化，在同一介面連結半音階、五度圈、鋼琴鍵盤及標準五線譜。</value>
   </data>
   <data name="Tonic" xml:space="preserve">
     <value>主音</value>

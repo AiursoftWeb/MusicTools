@@ -28,7 +28,7 @@
     <value>يسمح بتعيين أو إزالة الأدوار لأي مستخدم.</value>
   </data>
   <data name="Allows managing the score library and quiz questions." xml:space="preserve">
-    <value>يتيح إدارة مكتبة الدرجات وأسئلة الاختبار.</value>
+    <value>يتيح إدارة مكتبة النوتات الموسيقية وأسئلة الاختبارات.</value>
   </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>يسمح بتعديل أسماء الأدوار والصلاحيات المخصصة لها.</value>
@@ -43,16 +43,16 @@
     <value>يسمح بالحذف الدائم لحسابات المستخدمين.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>يسمح بالعرض وتعديل إعدادات التطبيق العالمية.</value>
+    <value>يُمكّن من عرض الإعدادات العامة للتطبيق وتعديلها.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>يسمح بعرض معلومات وإعدادات على مستوى النظام.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>يسمح بعرض لوحة مراقبة المهام الخلفية وإدارة المهام.</value>
+    <value>يُتيح عرض لوحة تحكم المهام الخلفية وإدارة المهام.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>يسمح بعرض قائمة جميع الصلاحيات وتعييناتها للدورات والمستخدمين.</value>
+    <value>يسمح بعرض قائمة جميع الأذونات وتعييناتها للأدوار والمستخدمين.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>يسمح بعرض قائمة جميع المستخدمين.</value>
@@ -85,13 +85,13 @@
     <value>يمنح الإذن بإعادة تشغيل نسخة التطبيق. قد يتسبب ذلك في انقطاعات في التوفر ولكن سيتم إعادة تحميل جميع الإعدادات والذاكرة المؤقتة.</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>إدارة الإعدادات العالمية</value>
+    <value>إدارة الإعدادات العامة</value>
   </data>
   <data name="Manage Questions" xml:space="preserve">
     <value>إدارة الأسئلة</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>قراءة الأذونات</value>
+    <value>قراءة الصلاحيات</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>قراءة الأدوار</value>

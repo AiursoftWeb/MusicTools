@@ -34,7 +34,7 @@
     <value>Anonym</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Baggrundstasks</value>
+    <value>Baggrundsjob</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Forkert anmodning</value>
@@ -136,7 +136,7 @@
     <value>Intervaltræning</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Låst</value>
+    <value>Låst ud</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Log ind</value>
@@ -202,7 +202,7 @@
     <value>Ressourcer</value>
   </data>
   <data name="Role Details" xml:space="preserve">
-    <value>Roledetaljer</value>
+    <value>Rolledetaljer</value>
   </data>
   <data name="Roles" xml:space="preserve">
     <value>Roller</value>

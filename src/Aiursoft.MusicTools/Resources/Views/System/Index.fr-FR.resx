@@ -25,7 +25,7 @@
     <value>Aperçu de l&apos;environnement serveur, du processus et du contexte de requête actuel de l&apos;application.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
-    <value>Appliquées / Définies</value>
+    <value>Appliqué / Défini</value>
   </data>
   <data name="Are you sure you want to restart the application? This action is irreversible and will terminate all active connections." xml:space="preserve">
     <value>Êtes-vous sûr de vouloir redémarrer l&apos;application ? Cette action est irréversible et interrompra toutes les connexions actives.</value>
@@ -43,7 +43,7 @@
     <value>Confirmer le redémarrage de l&apos;application</value>
   </data>
   <data name="Created" xml:space="preserve">
-    <value>Créé</value>
+    <value>Créée</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>Zone dangereuse</value>
@@ -160,7 +160,7 @@
     <value>Table</value>
   </data>
   <data name="This will gracefully shut down the application. A process manager is expected to restart it." xml:space="preserve">
-    <value>Cela arrêtera l&apos;application de manière gracieuse. Un gestionnaire de processus est censé la redémarrer.</value>
+    <value>Cela arrêtera l'application proprement. Un gestionnaire de processus est censé la redémarrer.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
     <value>Nombre de threads</value>

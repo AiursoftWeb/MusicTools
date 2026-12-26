@@ -136,7 +136,7 @@
     <value>Intervallen training</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Account vergrendeld</value>
+    <value>Blokkade</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Inloggen</value>
@@ -199,7 +199,7 @@
     <value>Registreren</value>
   </data>
   <data name="Resources" xml:space="preserve">
-    <value>Resources</value>
+    <value>Bronnen</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Rolgegevens</value>

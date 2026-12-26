@@ -25,7 +25,7 @@
     <value>الإجابة {0}</value>
   </data>
   <data name="Bars" xml:space="preserve">
-    <value>الإيقاعات</value>
+    <value>الموازير</value>
   </data>
   <data name="Correct!" xml:space="preserve">
     <value>صحيح!</value>
@@ -40,7 +40,7 @@
     <value>شغّل اللحن</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
-    <value>دكتات لحن قصير</value>
+    <value>إملاء لحن قصير</value>
   </data>
   <data name="Skip" xml:space="preserve">
     <value>تخطي</value>
@@ -52,7 +52,7 @@
     <value>مقتطفات الشريط الموسيقي</value>
   </data>
   <data name="Standard A4" xml:space="preserve">
-    <value>سي إن 4 القياسي</value>
+    <value>لا القياسية (A4)</value>
   </data>
   <data name="Start Training" xml:space="preserve">
     <value>ابدأ التدريب</value>

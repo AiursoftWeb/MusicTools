@@ -67,7 +67,7 @@
     <value>Skapa användare</value>
   </data>
   <data name="Dashboard" xml:space="preserve">
-    <value>Instrumentbräda</value>
+    <value>Instrumentpanel</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Ta bort konto</value>
@@ -121,7 +121,7 @@
     <value>Information</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Intern serverfel</value>
+    <value>Internt serverfel</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Intervallräknare</value>
@@ -136,7 +136,7 @@
     <value>Intervallträning</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Låst ut</value>
+    <value>Utelåsning</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Logga in</value>
@@ -169,7 +169,7 @@
     <value>Musikverktyg</value>
   </data>
   <data name="Not Found" xml:space="preserve">
-    <value>Sidan hittades inte</value>
+    <value>Hittades inte</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>Behörighetsdetaljer</value>

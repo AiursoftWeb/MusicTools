@@ -28,7 +28,7 @@
     <value>मूल फ़ाइल डाउनलोड करें</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>असफल</value>
+    <value>विफल</value>
   </data>
   <data name="Full Score Preview" xml:space="preserve">
     <value>पूर्ण स्कोर का पूर्वावलोकन</value>
@@ -52,7 +52,7 @@
     <value>चलाएं</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>प्रोसेसिंग</value>
+    <value>प्रसंस्करण</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>तैयार</value>

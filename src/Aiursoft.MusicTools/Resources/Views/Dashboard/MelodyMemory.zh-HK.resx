@@ -88,7 +88,7 @@
     <value>最終分數</value>
   </data>
   <data name="Full Chromatic scale (Hard)" xml:space="preserve">
-    <value>全音階（困難）</value>
+    <value>完整半音音階（困難）</value>
   </data>
   <data name="Game Over" xml:space="preserve">
     <value>遊戲結束</value>
@@ -124,7 +124,7 @@
     <value>聆聽音域</value>
   </data>
   <data name="Listen to the melody, memorize it, and replay it on the piano." xml:space="preserve">
-    <value>聆聽旋律，記住佢，然後喺鋼琴上重新彈奏。</value>
+    <value>聆聽旋律，記住後於鋼琴上重新彈奏。</value>
   </data>
   <data name="Melody Memory" xml:space="preserve">
     <value>旋律記憶</value>
@@ -169,7 +169,7 @@
     <value>級別</value>
   </data>
   <data name="Remember the melody and repeat it on the piano." xml:space="preserve">
-    <value>記住旋律，然後喺鋼琴上重複彈奏。</value>
+    <value>記住旋律，並於鋼琴上重複彈奏。</value>
   </data>
   <data name="Rookie" xml:space="preserve">
     <value>新手</value>
@@ -202,7 +202,7 @@
     <value>無法載入旋律，請再試一次。</value>
   </data>
   <data name="Tonal melodies are medium variations of familiar tunes, with their rhythm and repeated phrases preserved." xml:space="preserve">
-    <value>調性旋律係熟習曲調嘅中等變化，保留咗節奏同重複樂句。</value>
+    <value>調性旋律是熟悉曲調的中等變化，保留了原有的節奏與重複樂句。</value>
   </data>
   <data name="Total Score" xml:space="preserve">
     <value>總分</value>

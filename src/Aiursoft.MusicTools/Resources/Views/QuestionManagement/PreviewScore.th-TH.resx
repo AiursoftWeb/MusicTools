@@ -37,7 +37,7 @@
     <value>ตัวอย่างฉบับดนตรีพร้อมฟังซ้ำ</value>
   </data>
   <data name="If the server restarted while processing, use retry. Legacy scores must be imported before creating new listening questions." xml:space="preserve">
-    <value>หากเซิร์ฟเวอร์รีสตาร์ทระหว่างประมวลผล ให้ลองนำเข้าอีกครั้ง ต้องนำเข้าคะแนนแบบเดิมก่อนสร้างคำถามการฟังใหม่</value>
+    <value>หากเซิร์ฟเวอร์รีสตาร์ทระหว่างประมวลผล ให้ลองนำเข้าอีกครั้ง ต้องนำเข้าโน้ตเพลงแบบเดิมก่อนสร้างคำถามการฟังใหม่</value>
   </data>
   <data name="Import / retry" xml:space="preserve">
     <value>นำเข้า / ลองอีกครั้ง</value>

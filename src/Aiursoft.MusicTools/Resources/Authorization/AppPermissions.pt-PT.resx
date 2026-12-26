@@ -49,7 +49,7 @@
     <value>Permite visualizar informações e definições a nível do sistema.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>Permite visualizar o painel de controle dos trabalhos em segundo plano e gerir tarefas.</value>
+    <value>Permite visualizar o painel de controlo de tarefas em segundo plano e gerir tarefas.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
     <value>Permite visualizar a lista de todas as permissões e as suas atribuições a funções e utilizadores.</value>

@@ -76,13 +76,13 @@
     <value>Ouvrir l’exercice</value>
   </data>
   <data name="Pitch" xml:space="preserve">
-    <value>Justesse</value>
+    <value>Hauteur</value>
   </data>
   <data name="Play" xml:space="preserve">
     <value>Lecture</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Traitement</value>
+    <value>En cours de traitement</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Publié</value>

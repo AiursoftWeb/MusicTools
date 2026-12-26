@@ -37,7 +37,7 @@
     <value>Taustatehtävät</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Virheellinen pyyntö</value>
+    <value>Väärä pyyntö</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Vaihda avataria</value>

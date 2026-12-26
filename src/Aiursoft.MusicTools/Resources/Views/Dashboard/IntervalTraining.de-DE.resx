@@ -22,7 +22,7 @@
     <value>Übermäßige Quinte</value>
   </data>
   <data name="Augmented Fourth" xml:space="preserve">
-    <value>Vergrößerter Quart</value>
+    <value>Übermäßige Quarte</value>
   </data>
   <data name="Correct" xml:space="preserve">
     <value>Richtig</value>
@@ -52,7 +52,7 @@
     <value>Intervalltraining</value>
   </data>
   <data name="Listen to the two notes and identify the interval between them." xml:space="preserve">
-    <value>Hören Sie sich die beiden Töne an und bestimmen Sie den Intervall zwischen ihnen.</value>
+    <value>Hören Sie sich die beiden Töne an und bestimmen Sie das Intervall zwischen ihnen.</value>
   </data>
   <data name="Major Second" xml:space="preserve">
     <value>Große Sekunde</value>
@@ -91,7 +91,7 @@
     <value>Reine Quarte</value>
   </data>
   <data name="Perfect Octave" xml:space="preserve">
-    <value>Große Oktave</value>
+    <value>Reine Oktave</value>
   </data>
   <data name="Perfect Unison" xml:space="preserve">
     <value>Reine Prime</value>
@@ -109,7 +109,7 @@
     <value>Start bei C</value>
   </data>
   <data name="What is the interval of the notes played?" xml:space="preserve">
-    <value>Wie lautet die Intervall der gespielten Töne?</value>
+    <value>Welches Intervall wurde gespielt?</value>
   </data>
   <data name="Wrong" xml:space="preserve">
     <value>Falsch</value>

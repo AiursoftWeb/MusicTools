@@ -34,7 +34,7 @@
     <value>Nonaktif</value>
   </data>
   <data name="Enabled" xml:space="preserve">
-    <value>Diaktifkan</value>
+    <value>Aktif</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
     <value>Masukkan rahasia</value>
@@ -43,7 +43,7 @@
     <value>Pengaturan Global</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Kelola pengaturan aplikasi global. Opsi penggantian konfigurasi bersifat hanya baca.</value>
+    <value>Kelola pengaturan aplikasi global. Pengaturan yang ditimpa konfigurasi bersifat hanya baca.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Belum dikonfigurasi</value>
@@ -52,7 +52,7 @@
     <value>Reset</value>
   </data>
   <data name="Reset to default" xml:space="preserve">
-    <value>Kembalikan ke nilai bawaan</value>
+    <value>Kembalikan ke default</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>Simpan</value>

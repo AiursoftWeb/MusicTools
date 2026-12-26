@@ -148,7 +148,7 @@
     <value>Inicia sesión para acceder a todas las funciones.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>Calculadora de Acordes Mayores</value>
+    <value>Calculadora de Escalas Mayores</value>
   </data>
   <data name="Manage" xml:space="preserve">
     <value>Gestionar</value>
@@ -163,7 +163,7 @@
     <value>Metrónomo</value>
   </data>
   <data name="Minor Calculator" xml:space="preserve">
-    <value>Calculadora de Acordes Menores</value>
+    <value>Calculadora de Escalas Menores</value>
   </data>
   <data name="Music Theory Visualizer" xml:space="preserve">
     <value>Visualizador de Teoría Musical</value>
@@ -247,7 +247,7 @@
     <value>Herramientas</value>
   </data>
   <data name="Tuner" xml:space="preserve">
-    <value>Tuner</value>
+    <value>Afinador</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>No autorizado</value>

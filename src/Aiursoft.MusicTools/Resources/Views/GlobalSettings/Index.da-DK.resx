@@ -25,13 +25,13 @@
     <value>Konfigureret</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Konfigureret - indtast en ny værdi til erstatning</value>
+    <value>Konfigureret - indtast en ny værdi for at erstatte</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Beskrivelse</value>
   </data>
   <data name="Disabled" xml:space="preserve">
-    <value>Fradet</value>
+    <value>Deaktiveret</value>
   </data>
   <data name="Enabled" xml:space="preserve">
     <value>Aktiveret</value>
@@ -43,7 +43,7 @@
     <value>Globale indstillinger</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Styr global applikationsindstillinger. Konfigurationsoverstyringer er skrivebeskyttet.</value>
+    <value>Administrer globale programindstillinger. Konfigurationstilsidesættelser er skrivebeskyttede.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Ikke konfigureret</value>
@@ -64,7 +64,7 @@
     <value>Systemkonfiguration</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Denne indstilling overskrives af konfiguration.</value>
+    <value>Denne indstilling er overskrevet af konfigurationen.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Værdi</value>

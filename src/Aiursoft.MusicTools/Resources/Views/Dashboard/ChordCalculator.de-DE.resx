@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Augmented Triad" xml:space="preserve">
-    <value>Augmentierte Dreiklang</value>
+    <value>Übermäßiger Dreiklang</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
     <value>Akkord-Rechner</value>
@@ -34,16 +34,16 @@
     <value>Akkordgrundton</value>
   </data>
   <data name="Circle of Fifths" xml:space="preserve">
-    <value>Kreuz der Quinten</value>
+    <value>Quintenzirkel</value>
   </data>
   <data name="Degree Selector" xml:space="preserve">
-    <value>Tonartenauswahl</value>
+    <value>Stufenauswahl</value>
   </data>
   <data name="Detected Chord Info" xml:space="preserve">
     <value>Detektierte Akkordinformationen</value>
   </data>
   <data name="Diatonic 7th Chords" xml:space="preserve">
-    <value>Diatonische 7-Akkorde</value>
+    <value>Diatonische Septakkorde</value>
   </data>
   <data name="Diatonic Chords" xml:space="preserve">
     <value>Diatonische Akkorde</value>
@@ -55,10 +55,10 @@
     <value>Diatonische Dreiklänge</value>
   </data>
   <data name="Diminished 7th" xml:space="preserve">
-    <value>Verminderte 7ter</value>
+    <value>Verminderter Septakkord</value>
   </data>
   <data name="Diminished Triad" xml:space="preserve">
-    <value>Vermindertes Dreiklang</value>
+    <value>Verminderter Dreiklang</value>
   </data>
   <data name="Dominant 7th" xml:space="preserve">
     <value>Dominantseptakkord</value>
@@ -73,7 +73,7 @@
     <value>Ungültiger Akkord</value>
   </data>
   <data name="Major 7th" xml:space="preserve">
-    <value>Durante Siebte</value>
+    <value>Großer Septakkord</value>
   </data>
   <data name="Major Triad" xml:space="preserve">
     <value>Dur-Dreiklang</value>

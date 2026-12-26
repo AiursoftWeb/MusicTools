@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>アクセス拒否</value>
+    <value>アクセスが拒否されました</value>
   </data>
   <data name="Account Settings" xml:space="preserve">
     <value>アカウント設定</value>
@@ -40,7 +40,7 @@
     <value>バックグラウンドジョブ</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Bad Request</value>
+    <value>不正なリクエスト</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>アバターを変更</value>
@@ -106,7 +106,7 @@
     <value>機能</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
-    <value>4部合唱</value>
+    <value>4部和声</value>
   </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
     <value>四部和声ディクテーション</value>

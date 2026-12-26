@@ -67,7 +67,7 @@
     <value>Exercice</value>
   </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
-    <value>Dictée de harmonie à quatre voix</value>
+    <value>Dictée d'harmonie à quatre voix</value>
   </data>
   <data name="Highest part" xml:space="preserve">
     <value>Voix la plus aiguë</value>
@@ -100,10 +100,10 @@
     <value>Partie interne inférieure</value>
   </data>
   <data name="Lowest part" xml:space="preserve">
-    <value>Part le plus grave</value>
+    <value>Voix la plus grave</value>
   </data>
   <data name="Major Key" xml:space="preserve">
-    <value>Ton majeure</value>
+    <value>Tonalité majeure</value>
   </data>
   <data name="Measure {0}" xml:space="preserve">
     <value>Mesure {0}</value>
@@ -121,7 +121,7 @@
     <value>Question suivante</value>
   </data>
   <data name="No more plays remaining!" xml:space="preserve">
-    <value>Plus de tours disponibles !</value>
+    <value>Plus d'écoutes disponibles !</value>
   </data>
   <data name="Option" xml:space="preserve">
     <value>Option</value>

@@ -70,7 +70,7 @@
     <value>เปียโนแบบโต้ตอบจะทำการเน้นโน้ตทั้งหมด (และระดับเสียงของโน้ตเหล่านั้น) สำหรับคีย์ที่เลือกโดยอัตโนมัติ</value>
   </data>
   <data name="The Key Signature display shows the correct sharps or flats for the key on both the treble and bass clefs." xml:space="preserve">
-    <value>การแสดงคีย์ซิกเนเจอร์จะแสดงเครื่องหมายชาร์ปหรือแฟลตที่ถูกต้องสำหรับคีย์นั้นๆ บนบรรทัดห้าโน้ตทั้งเส้นตรีเบิลและเส้นเบส</value>
+    <value>การแสดงกุญแจประจำบันไดเสียงจะแสดงเครื่องหมายชาร์ปหรือแฟลตที่ถูกต้องสำหรับคีย์นั้นๆ บนบรรทัดห้าเส้นทั้งกุญแจซอลและกุญแจฟา</value>
   </data>
   <data name="This tool helps you visualize music theory. It connects the Chromatic Scale, the Circle of Fifths, the piano keyboard, and standard music notation all in one place." xml:space="preserve">
     <value>เครื่องมือนี้ช่วยให้คุณเห็นภาพทฤษฎีดนตรี โดยเชื่อมโยง Chromatic Scale, Circle of Fifths, คีย์บอร์ดเปียโน และสัญกรณ์ดนตรีมาตรฐานไว้ในที่เดียว</value>

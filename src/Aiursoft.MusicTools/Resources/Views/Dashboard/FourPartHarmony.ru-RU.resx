@@ -43,7 +43,7 @@
     <value>Проверить мои аккорды</value>
   </data>
   <data name="Choose the chord and inversion at each beat." xml:space="preserve">
-    <value>Выберите аккорд и его оборот на каждой доле.</value>
+    <value>Выберите аккорд и его обращение на каждой доле.</value>
   </data>
   <data name="Compare" xml:space="preserve">
     <value>Сравнить</value>
@@ -103,7 +103,7 @@
     <value>Низший голос</value>
   </data>
   <data name="Major Key" xml:space="preserve">
-    <value>мажорный тон</value>
+    <value>Мажорная тональность</value>
   </data>
   <data name="Measure {0}" xml:space="preserve">
     <value>Такт {0}</value>

@@ -25,7 +25,7 @@
     <value>Retour à la Banque</value>
   </data>
   <data name="Choose a question from the bank or upload your own score." xml:space="preserve">
-    <value>Choisissez une question dans la banque ou téléchargez votre propre partition.</value>
+    <value>Choisissez une question dans la banque ou téléversez votre propre partition.</value>
   </data>
   <data name="Choose your challenge" xml:space="preserve">
     <value>Choisissez votre défi</value>
@@ -37,7 +37,7 @@
     <value>Difficulté</value>
   </data>
   <data name="Easy (Stepwise)" xml:space="preserve">
-    <value>Facile (mouvements conjonctifs)</value>
+    <value>Facile (mouvements conjoints)</value>
   </data>
   <data name="Failed to load the custom score: " xml:space="preserve">
     <value>Échec du chargement de la partition personnalisée :</value>
@@ -73,7 +73,7 @@
     <value>Question suivante</value>
   </data>
   <data name="No pre-defined questions available. Please use the upload option." xml:space="preserve">
-    <value>Aucune question prédéfinie disponible. Veuillez utiliser l&apos;option de téléchargement.</value>
+    <value>Aucune question prédéfinie disponible. Veuillez utiliser l'option de téléversement.</value>
   </data>
   <data name="Notation zoom" xml:space="preserve">
     <value>Zoom de la notation</value>
@@ -85,16 +85,16 @@
     <value>Seule la mesure cible est affichée. Toutes les versions diffèrent au même endroit ; la version source n’est pas toujours la bonne réponse.</value>
   </data>
   <data name="Pitch" xml:space="preserve">
-    <value>Justesse</value>
+    <value>Hauteur</value>
   </data>
   <data name="Play Melody" xml:space="preserve">
     <value>Jouer la mélodie</value>
   </data>
   <data name="Please upload a music score before starting." xml:space="preserve">
-    <value>Veuillez télécharger une partition musicale avant de commencer.</value>
+    <value>Veuillez téléverser une partition musicale avant de commencer.</value>
   </data>
   <data name="Please upload a score with at least 4 measures." xml:space="preserve">
-    <value>Veuillez télécharger une partition comportant au moins 4 mesures.</value>
+    <value>Veuillez téléverser une partition comportant au moins 4 mesures.</value>
   </data>
   <data name="Question Bank" xml:space="preserve">
     <value>Banque de questions</value>
@@ -130,7 +130,7 @@
     <value>Mesure</value>
   </data>
   <data name="Upload Music Score (MXL or XML)" xml:space="preserve">
-    <value>Télécharger la partition musicale (MXL ou XML)</value>
+    <value>Téléverser une partition musicale (MXL ou XML)</value>
   </data>
   <data name="Upload Score" xml:space="preserve">
     <value>Téléverser la partition</value>

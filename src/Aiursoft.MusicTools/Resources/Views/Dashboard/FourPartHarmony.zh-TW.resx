@@ -106,7 +106,7 @@
     <value>大調</value>
   </data>
   <data name="Measure {0}" xml:space="preserve">
-    <value>第 {0} 小节</value>
+    <value>第 {0} 小節</value>
   </data>
   <data name="Measure {0}, beat {1}" xml:space="preserve">
     <value>第 {0} 小節，第 {1} 拍</value>

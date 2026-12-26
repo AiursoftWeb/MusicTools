@@ -40,7 +40,7 @@
     <value>งานพื้นหลัง</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>คำขอผิดพลาด</value>
+    <value>คำขอไม่ถูกต้อง</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>เปลี่ยนรูปโปรไฟล์</value>
@@ -112,7 +112,7 @@
     <value>การเขียนโน้ตดนตรีฮาร์โมนีย์สี่ส่วน</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>ตั้งค่าทั่วไป</value>
+    <value>การตั้งค่าทั่วไป</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>หน้าแรก</value>
@@ -136,10 +136,10 @@
     <value>การทดสอบช่วงเสียง</value>
   </data>
   <data name="Interval training" xml:space="preserve">
-    <value>การฝึกช่วงจังหวะ</value>
+    <value>การฝึกช่วงเสียง</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>การถูปิดใช้งาน</value>
+    <value>บล็อกการเข้าถึง</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>เข้าสู่ระบบ</value>
@@ -175,10 +175,10 @@
     <value>ไม่พบ</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>รายละเอียดสิทธิ์การเข้าถึง</value>
+    <value>รายละเอียดสิทธิ์การใช้งาน</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>สิทธิ์การใช้งาน</value>
+    <value>สิทธิ์การเข้าถึง</value>
   </data>
   <data name="Personal" xml:space="preserve">
     <value>ส่วนตัว</value>
@@ -214,7 +214,7 @@
     <value>ห้องสมุดโน้ตดนตรี</value>
   </data>
   <data name="Score Preview" xml:space="preserve">
-    <value>ตัวอย่างการให้คะแนน</value>
+    <value>ตัวอย่างโน้ตเพลง</value>
   </data>
   <data name="Self Host" xml:space="preserve">
     <value>โฮสต์เอง</value>
@@ -253,7 +253,7 @@
     <value>ไม่ได้รับอนุญาต</value>
   </data>
   <data name="Upload Score" xml:space="preserve">
-    <value>อัปโหลดสไลด์</value>
+    <value>อัปโหลดโน้ตเพลง</value>
   </data>
   <data name="User Details" xml:space="preserve">
     <value>รายละเอียดผู้ใช้</value>

@@ -79,7 +79,7 @@
     <value>Tiedot</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Sävellaji</value>
+    <value>Avain</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Kuuntele eroa kohdassa: {0}</value>

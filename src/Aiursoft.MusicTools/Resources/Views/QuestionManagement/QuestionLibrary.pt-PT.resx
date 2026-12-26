@@ -55,7 +55,7 @@
     <value>Pré-visualização</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>A processar</value>
+    <value>Em processamento</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Publicado</value>

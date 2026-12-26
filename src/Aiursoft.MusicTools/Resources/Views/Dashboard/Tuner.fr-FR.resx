@@ -25,10 +25,10 @@
     <value>Historique des fréquences</value>
   </data>
   <data name="Start Tuner" xml:space="preserve">
-    <value>Démarrer le calibrateur</value>
+    <value>Démarrer l'accordeur</value>
   </data>
   <data name="Stop Tuner" xml:space="preserve">
-    <value>Arrêter le réglage</value>
+    <value>Arrêter l'accordeur</value>
   </data>
   <data name="Waveform" xml:space="preserve">
     <value>Forme d&apos;onde</value>
@@ -37,7 +37,7 @@
     <value>Votre navigateur ne prend pas en charge l&apos;enregistrement audio ou l&apos;analyse de fréquence.</value>
   </data>
   <data name="cents" xml:space="preserve">
-    <value>centièmes</value>
+    <value>cents</value>
   </data>
 
 </root>

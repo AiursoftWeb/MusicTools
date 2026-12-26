@@ -19,25 +19,25 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Completed at" xml:space="preserve">
-    <value>Voltooid om</value>
+    <value>Voltooid op</value>
   </data>
   <data name="Error message" xml:space="preserve">
-    <value>Foutbericht</value>
+    <value>Foutmelding</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>Bewerkings-ID</value>
+    <value>Taak-ID</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Jobnaam</value>
+    <value>Taaknaam</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Wachtrijnaam</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Gekoppeld op</value>
+    <value>In de wachtrij geplaatst op</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Dienstype</value>
+    <value>Servicetype</value>
   </data>
   <data name="Started at" xml:space="preserve">
     <value>Gestart op</value>

@@ -40,10 +40,10 @@
     <value>Unesite tajnu</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Upravljajte globalnim postavkama aplikacije. Prekrivanja konfiguracije su samo za čitanje.</value>
+    <value>Upravljajte globalnim postavkama aplikacije. Izvori nadjačavanja konfiguracije su samo za čitanje.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Nije konfigurirano</value>

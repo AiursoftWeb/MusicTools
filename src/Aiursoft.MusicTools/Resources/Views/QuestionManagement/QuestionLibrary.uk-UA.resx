@@ -37,7 +37,7 @@
     <value>Чорновик</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Помилка</value>
+    <value>Не вдалося</value>
   </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Застаріле — не пропонується студентам</value>

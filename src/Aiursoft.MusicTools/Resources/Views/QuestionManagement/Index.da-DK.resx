@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Actions" xml:space="preserve">
-    <value>Handlinger</value>
+    <value>Handling</value>
   </data>
   <data name="All Scores" xml:space="preserve">
     <value>Alle noter</value>
@@ -37,7 +37,7 @@
     <value>Slet denne node fra biblioteket? Noder, der henvises til, kan ikke slettes.</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Fejlet</value>
+    <value>Mislykket</value>
   </data>
   <data name="Legacy" xml:space="preserve">
     <value>Legacy</value>
@@ -55,7 +55,7 @@
     <value>Forhåndsvisning</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Behandler</value>
+    <value>Behandles</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>Klar</value>

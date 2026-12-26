@@ -43,7 +43,7 @@
     <value>Informations sur l&apos;accord détecté</value>
   </data>
   <data name="Diatonic 7th Chords" xml:space="preserve">
-    <value>Accords diatoniques à 7 notes</value>
+    <value>Accords de 7e diatoniques</value>
   </data>
   <data name="Diatonic Chords" xml:space="preserve">
     <value>Accords diatoniques</value>
@@ -55,7 +55,7 @@
     <value>Accords triadiques diatoniques</value>
   </data>
   <data name="Diminished 7th" xml:space="preserve">
-    <value>Diminué 7th</value>
+    <value>Accord de 7e diminuée</value>
   </data>
   <data name="Diminished Triad" xml:space="preserve">
     <value>Triade diminuée</value>
@@ -64,7 +64,7 @@
     <value>Accord de dominante 7</value>
   </data>
   <data name="Half-Diminished 7th" xml:space="preserve">
-    <value>Half-Diminished 7th</value>
+    <value>Accord de 7e demi-diminuée</value>
   </data>
   <data name="Interactive Piano" xml:space="preserve">
     <value>Piano interactif</value>
@@ -103,7 +103,7 @@
     <value>Ces hauteurs seules ne permettent pas de déterminer la fondamentale de façon univoque.</value>
   </data>
   <data name="Tonic" xml:space="preserve">
-    <value>Tonalité</value>
+    <value>Tonique</value>
   </data>
 
 </root>

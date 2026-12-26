@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Actions" xml:space="preserve">
-    <value>कार्य</value>
+    <value>कार्रवाई</value>
   </data>
   <data name="All Quiz Questions" xml:space="preserve">
     <value>सभी क्विज प्रश्न</value>
@@ -31,13 +31,13 @@
     <value>निर्माण समय</value>
   </data>
   <data name="Delete" xml:space="preserve">
-    <value>हटाएँ</value>
+    <value>हटाएं</value>
   </data>
   <data name="Draft" xml:space="preserve">
     <value>प्रारूप</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>असफल</value>
+    <value>विफल</value>
   </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>पुराना — विद्यार्थियों को उपलब्ध नहीं</value>
@@ -55,7 +55,7 @@
     <value>पूर्वावलोकन</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>प्रोसेसिंग</value>
+    <value>प्रसंस्करण</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>प्रकाशित</value>

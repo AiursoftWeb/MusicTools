@@ -46,7 +46,7 @@
     <value>Я сдаюсь</value>
   </data>
   <data name="Imperfect Consonance" xml:space="preserve">
-    <value>Неполная созвучность</value>
+    <value>Несовершенный консонанс</value>
   </data>
   <data name="Interval Training" xml:space="preserve">
     <value>Тренировка интервалов</value>
@@ -82,19 +82,19 @@
     <value>Следующий вопрос</value>
   </data>
   <data name="Perfect Consonance" xml:space="preserve">
-    <value>Совершенное согласие</value>
+    <value>Совершенный консонанс</value>
   </data>
   <data name="Perfect Fifth" xml:space="preserve">
-    <value>Современная квинта</value>
+    <value>Чистая квинта</value>
   </data>
   <data name="Perfect Fourth" xml:space="preserve">
     <value>Чистая кварта</value>
   </data>
   <data name="Perfect Octave" xml:space="preserve">
-    <value>Совершенно октава</value>
+    <value>Чистая октава</value>
   </data>
   <data name="Perfect Unison" xml:space="preserve">
-    <value>Совершенное Унисон</value>
+    <value>Чистая прима</value>
   </data>
   <data name="Play Interval" xml:space="preserve">
     <value>Сыграть интервал</value>
@@ -103,7 +103,7 @@
     <value>Случайный старт</value>
   </data>
   <data name="Sharp Dissonance" xml:space="preserve">
-    <value>Острая диссонансность</value>
+    <value>Резкий диссонанс</value>
   </data>
   <data name="Start from C" xml:space="preserve">
     <value>Начать с ноты До</value>

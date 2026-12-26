@@ -31,7 +31,7 @@
     <value>Αποσυναρμολόγηση του Συστήματος των 12 Τόνων</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
-    <value>Εξερευνήστε Μεγάλο</value>
+    <value>Εξερευνήστε τη Μείζονα</value>
   </data>
   <data name="Explore Minor" xml:space="preserve">
     <value>Εξερεύνηση Μινόρ</value>
@@ -61,7 +61,7 @@
     <value>Αυτοδιαχείριση</value>
   </data>
   <data name="The Magic of the Circle of Fifths" xml:space="preserve">
-    <value>Η μαγεία του Κύκλου των Πέντετων</value>
+    <value>Η μαγεία του Κύκλου των Πέμπτων</value>
   </data>
   <data name="The melody could not be loaded. Please try again." xml:space="preserve">
     <value>Δεν ήταν δυνατή η φόρτωση της μελωδίας. Δοκιμάστε ξανά.</value>

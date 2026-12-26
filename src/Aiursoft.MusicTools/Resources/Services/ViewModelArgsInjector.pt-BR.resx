@@ -34,7 +34,7 @@
     <value>Anônimo</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Trabalhos em segundo plano</value>
+    <value>Trabalhos em Segundo Plano</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Requisição Inválida</value>
@@ -145,7 +145,7 @@
     <value>Faça login para acessar todos os recursos.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>Calculadora de Acordes Maiores</value>
+    <value>Calculadora de Escalas Maiores</value>
   </data>
   <data name="Manage" xml:space="preserve">
     <value>Gerenciar</value>
@@ -160,7 +160,7 @@
     <value>Metrônomo</value>
   </data>
   <data name="Minor Calculator" xml:space="preserve">
-    <value>Calculadora de Acordes Menores</value>
+    <value>Calculadora de Escalas Menores</value>
   </data>
   <data name="Music Theory Visualizer" xml:space="preserve">
     <value>Visualizador de Teoria Musical</value>
@@ -259,4 +259,7 @@
     <value>Usuários</value>
   </data>
 
+  <data name="Account Settings" xml:space="preserve">
+    <value>Configurações da Conta</value>
+  </data>
 </root>

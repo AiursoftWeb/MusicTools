@@ -79,7 +79,7 @@
     <value>सूचनाएँ</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>सुर</value>
+    <value>कुंजी</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>अंतर सुनें: {0}</value>

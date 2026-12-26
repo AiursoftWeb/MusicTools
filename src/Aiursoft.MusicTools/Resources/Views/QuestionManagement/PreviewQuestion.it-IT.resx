@@ -49,7 +49,7 @@
     <value>Anteprima estratto</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Non riuscita</value>
+    <value>Fallito</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Ho ascoltato ogni versione nel contesto. Ciascuna è musicalmente plausibile, chiaramente distinguibile all’ascolto e adatta a essere selezionata come risposta.</value>
@@ -82,7 +82,7 @@
     <value>Riproduci</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>In elaborazione</value>
+    <value>Elaborazione</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Pubblicato</value>

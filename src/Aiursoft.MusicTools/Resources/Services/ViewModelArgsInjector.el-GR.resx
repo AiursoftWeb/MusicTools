@@ -34,10 +34,10 @@
     <value>Ανώνυμος</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Φόρτωση σε παρασκήνιο</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Λάθος αίτημα</value>
+    <value>Λάθος Αίτημα</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Αλλαγή Avatar</value>
@@ -49,7 +49,7 @@
     <value>Αλλαγή Προφίλ</value>
   </data>
   <data name="Chord Calculator" xml:space="preserve">
-    <value>Υπολογιστής Συμφωνιών</value>
+    <value>Υπολογιστής Συγχορδιών</value>
   </data>
   <data name="Chord training" xml:space="preserve">
     <value>Εξάσκηση συγχορδιών</value>
@@ -67,7 +67,7 @@
     <value>Δημιουργία Χρήστη</value>
   </data>
   <data name="Dashboard" xml:space="preserve">
-    <value>Πίνακας Ελέγχου</value>
+    <value>Πίνακας ελέγχου</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Διαγραφή Λογαριασμού</value>
@@ -106,7 +106,7 @@
     <value>Τετράφωνη Αρμονία</value>
   </data>
   <data name="Four-Part Harmony Dictation" xml:space="preserve">
-    <value>Αντίληψη Εναρμόνισης Τεσσάρων Μελωδίας</value>
+    <value>Υπαγόρευση Τετράφωνης Αρμονίας</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Καθολικές Ρυθμίσεις</value>
@@ -121,7 +121,7 @@
     <value>Πληροφορίες</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Internal Server Error</value>
+    <value>Εσωτερικό Σφάλμα Διακομιστή</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Υπολογιστής Διαστημάτων</value>
@@ -133,10 +133,10 @@
     <value>Δοκιμή διαστήματος</value>
   </data>
   <data name="Interval training" xml:space="preserve">
-    <value>Διαστημική προπόνηση</value>
+    <value>Εξάσκηση διαστημάτων</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Κλείδωμα</value>
+    <value>Μπλοκάρισμα</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Σύνδεση</value>
@@ -145,7 +145,7 @@
     <value>Συνδεθείτε για να αποκτήσετε πρόσβαση σε όλες τις λειτουργίες.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>Μεγάλος Υπολογιστής</value>
+    <value>Υπολογιστής Μείζονος</value>
   </data>
   <data name="Manage" xml:space="preserve">
     <value>Διαχείριση</value>
@@ -160,10 +160,10 @@
     <value>Μετρονόμος</value>
   </data>
   <data name="Minor Calculator" xml:space="preserve">
-    <value>Μικρός Υπολογιστής</value>
+    <value>Υπολογιστής Ελάσσονος</value>
   </data>
   <data name="Music Theory Visualizer" xml:space="preserve">
-    <value>Music Theory Visualizer</value>
+    <value>Οπτικοποιητής Θεωρίας Μουσικής</value>
   </data>
   <data name="Music Tools" xml:space="preserve">
     <value>Εργαλεία Μουσικής</value>
@@ -208,7 +208,7 @@
     <value>Ρόλοι</value>
   </data>
   <data name="Score Library" xml:space="preserve">
-    <value>Βιβλιοθήκη Σκορ</value>
+    <value>Βιβλιοθήκη Παρτιτουρών</value>
   </data>
   <data name="Score Preview" xml:space="preserve">
     <value>Προεπισκόπηση Παρτιτούρας</value>
@@ -223,7 +223,7 @@
     <value>Ρυθμίσεις</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
-    <value>Δικτασία Σύντομης Μελωδίας</value>
+    <value>Υπαγόρευση Σύντομης Μελωδίας</value>
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>Αποσύνδεση</value>
@@ -244,7 +244,7 @@
     <value>Εργαλεία</value>
   </data>
   <data name="Tuner" xml:space="preserve">
-    <value>Tuner</value>
+    <value>Χορδιστήρι</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Μη Εξουσιοδοτημένος</value>

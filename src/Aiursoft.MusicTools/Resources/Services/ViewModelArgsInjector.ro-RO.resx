@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>Acces interzis</value>
+    <value>Acces respins</value>
   </data>
   <data name="Admin" xml:space="preserve">
     <value>Administrator</value>
@@ -34,10 +34,10 @@
     <value>Anonim</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Sarcini în fundal</value>
+    <value>Joburi în fundal</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Cerere invalidă</value>
+    <value>Cerere greșită</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Schimbă Avatarul</value>
@@ -121,7 +121,7 @@
     <value>Informații</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Eroare interne a serverului</value>
+    <value>Eroare internă a serverului</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Calculator de Intervale</value>

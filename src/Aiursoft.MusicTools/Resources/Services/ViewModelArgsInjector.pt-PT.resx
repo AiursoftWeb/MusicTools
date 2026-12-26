@@ -34,7 +34,7 @@
     <value>Anónimo</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Trabalhos em Segundo Plano</value>
+    <value>Tarefas em Segundo Plano</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Pedido Inválido</value>
@@ -166,7 +166,7 @@
     <value>Visualizador de Teoria Musical</value>
   </data>
   <data name="Music Tools" xml:space="preserve">
-    <value>Ferramentas Musicais</value>
+    <value>Ferramentas de Música</value>
   </data>
   <data name="Not Found" xml:space="preserve">
     <value>Não Encontrado</value>

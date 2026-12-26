@@ -40,13 +40,13 @@
     <value>Выбор ступени</value>
   </data>
   <data name="Detected Chord Info" xml:space="preserve">
-    <value>Информация о обнаруженном аккорде</value>
+    <value>Информация об обнаруженном аккорде</value>
   </data>
   <data name="Diatonic 7th Chords" xml:space="preserve">
-    <value>Диафонические септаккорды</value>
+    <value>Диатонические септаккорды</value>
   </data>
   <data name="Diatonic Chords" xml:space="preserve">
-    <value>Диадоновые аккорды</value>
+    <value>Диатонические аккорды</value>
   </data>
   <data name="Diatonic Presets" xml:space="preserve">
     <value>Диатонические пресеты</value>
@@ -58,7 +58,7 @@
     <value>Уменьшенный септаккорд</value>
   </data>
   <data name="Diminished Triad" xml:space="preserve">
-    <value>Уменьшенный трезвучный аккорд</value>
+    <value>Уменьшённое трезвучие</value>
   </data>
   <data name="Dominant 7th" xml:space="preserve">
     <value>Доминантсептаккорд</value>
@@ -73,13 +73,13 @@
     <value>Неверный аккорд</value>
   </data>
   <data name="Major 7th" xml:space="preserve">
-    <value>Мажорное септаккорд</value>
+    <value>Большой мажорный септаккорд</value>
   </data>
   <data name="Major Triad" xml:space="preserve">
     <value>Большое трезвучие</value>
   </data>
   <data name="Minor 7th" xml:space="preserve">
-    <value>Минорное септаккорд</value>
+    <value>Малый минорный септаккорд</value>
   </data>
   <data name="Minor Triad" xml:space="preserve">
     <value>Минорное трезвучие</value>

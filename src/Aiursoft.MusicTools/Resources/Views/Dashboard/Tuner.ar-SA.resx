@@ -31,7 +31,7 @@
     <value>إيقاف المُعدِّل</value>
   </data>
   <data name="Waveform" xml:space="preserve">
-    <value>موجة الشكل</value>
+    <value>الشكل الموجي</value>
   </data>
   <data name="Your browser does not support audio recording or frequency analysis." xml:space="preserve">
     <value>متصفحك لا يدعم تسجيل الصوت أو تحليل التردد.</value>

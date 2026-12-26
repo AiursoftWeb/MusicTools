@@ -25,16 +25,16 @@
     <value>&quot;Ver&quot; el Lenguaje de la Música</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Un sistema integrado de control de acceso basado en roles (RBAC) para la gestión detallada de permisos.</value>
+    <value>Un sistema integrado de Control de Acceso Basado en Roles (RBAC) para una gestión de permisos de grano fino.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>Una solución completa para la autenticación de usuarios y la gestión de perfiles.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>Una disposición completamente adaptable que tiene buen aspecto tanto en ordenadores de escritorio como en dispositivos móviles.</value>
+    <value>Un diseño completamente adaptable que se ve genial tanto en dispositivos de escritorio como móviles.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Una base moderna, con muchas funciones y altamente extensible para su próxima aplicación web.</value>
+    <value>Una base moderna, con múltiples funciones y altamente extensible para tu próxima aplicación web.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>Un afinador profesional para ayudarte a afinar tus instrumentos.</value>
@@ -43,19 +43,19 @@
     <value>Un metrónomo sencillo y fiable para ayudarte a mantener el compás.</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Traducciones impulsadas por IA</value>
+    <value>Traducciones con IA</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Todas las dependencias se registran automáticamente y siempre están disponibles mediante inyección de constructor.</value>
+    <value>Todas las dependencias se registran automáticamente y están siempre disponibles mediante inyección de constructor.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
-    <value>Modo oscuro automático</value>
+    <value>Modo Oscuro Automático</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Inyección automática de dependencias</value>
+    <value>Inyección Automática de Dependencias</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Manejo automático de husos horarios</value>
+    <value>Gestión automática de husos horarios</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>Traducción automática, impulsada por IA, a 28 idiomas.</value>
@@ -64,7 +64,7 @@
     <value>Procesamiento de tareas en segundo plano</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
-    <value>Gestión de usuarios integrada</value>
+    <value>Gestión de Usuarios Integrada</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
     <value>Calcula escalas mayores y acordes basándote en una nota raíz.</value>
@@ -85,7 +85,7 @@
     <value>Incluye soporte para Docker para despliegues simplificados y consistentes.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>Documentación completa</value>
+    <value>Documentación Integral</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>Conectando Todo</value>
@@ -103,7 +103,7 @@
     <value>Dockerizado para una implementación sencilla</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
-    <value>Barra de navegación dinámica</value>
+    <value>Barra de Navegación Dinámica</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Cambia fácilmente entre proveedores de bases de datos, incluyendo SQLite, MySQL, SQL Server y una base de datos en memoria para pruebas.</value>
@@ -118,25 +118,25 @@
     <value>Explorar Modo Menor</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Incluye un sistema de gestión de archivos integrado con compresión automática de avatares y protección de privacidad.</value>
+    <value>Cuenta con un sistema integrado de gestión de archivos con compresión automática de avatares y protección de privacidad.</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>Armonía a cuatro voces</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Administra tareas recurrentes como limpieza y sincronización con una interfaz gráfica completa para supervisar el historial de ejecución y los registros.</value>
+    <value>Administra tareas periódicas como limpieza y sincronización con una interfaz gráfica completa para supervisar el historial de ejecución y los registros.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
-    <value>Hola Mundo!</value>
+    <value>¡Hola Mundo!</value>
   </data>
   <data name="Identify the correct musical notation for the melody you hear." xml:space="preserve">
     <value>Identifique la notación musical correcta para la melodía que escuche.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Incluye documentación extensa y ejemplos prácticos para que empieces rápidamente.</value>
+    <value>Incluye documentación extensa y ejemplos prácticos para que puedas empezar rápidamente.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
-    <value>Gestión integrada de archivos</value>
+    <value>Gestión Integrada de Archivos</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Calculadora de intervalos</value>
@@ -151,13 +151,13 @@
     <value>Las tonalidades no están aisladas. El &apos;Círculo de Quintas&apos; es la brújula de la música, que revela el orden de todas las armaduras de clave (Do -&gt; Sol -&gt; Re...) y sus relaciones armónicas. Es el plano fundamental para la composición, los arreglos y la improvisación.</value>
   </data>
   <data name="Listen to a short melody and dictate it on the piano or staff." xml:space="preserve">
-    <value>Escuche una melodía corta y dictela en el piano o en el pentagrama.</value>
+    <value>Escuche una melodía corta y díctela en el piano o en el pentagrama.</value>
   </data>
   <data name="Listen to the piano and match the highest and lowest notes to a score, or identify the chords and their inversions." xml:space="preserve">
     <value>Escucha el piano y asocia las notas más agudas y más graves con una partitura, o identifica los acordes y sus inversiones.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>Calculadora de acordes mayores</value>
+    <value>Calculadora de escalas mayores</value>
   </data>
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Quiz de fragmentos melódicos</value>
@@ -175,7 +175,7 @@
     <value>Los modelos se validan en ambos lados, cliente y servidor, basándose en las anotaciones de datos.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Soporte para múltiples proveedores de bases de datos</value>
+    <value>Compatibilidad con múltiples proveedores de bases de datos</value>
   </data>
   <data name="Music" xml:space="preserve">
     <value>Música</value>
@@ -190,7 +190,7 @@
     <value>Abrir</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
-    <value>Integración con OpenID Connect</value>
+    <value>Integración de OpenID Connect</value>
   </data>
   <data name="Play Random Melody" xml:space="preserve">
     <value>Reproducir melodía aleatoria</value>
@@ -199,10 +199,10 @@
     <value>Autorización RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Leer el documento</value>
+    <value>Leer la documentación</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Diseño adaptable</value>
+    <value>Diseño Responsive</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Pruebas de integración robustas</value>
@@ -211,7 +211,7 @@
     <value>Gestión de tareas programadas</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Integración fluida con cualquier proveedor de OpenID Connect, con sincronización automática de roles.</value>
+    <value>Integración perfecta con cualquier proveedor de OpenID Connect, con sincronización automática de roles.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Dictado de melodías cortas</value>
@@ -229,10 +229,10 @@
     <value>Iniciar entrenamiento</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
-    <value>Iniciar un nuevo proyecto</value>
+    <value>Comenzar un nuevo proyecto</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Admite tanto variables de entorno como configuraciones basadas en base de datos, asignando automáticamente prioridad a las variables de entorno para anulaciones sin problemas.</value>
+    <value>Soporta tanto variables de entorno como ajustes basados en base de datos, con prioridad automática a las variables de entorno para sobrescribir de forma fluida.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Prueba tu oído identificando intervalos musicales.</value>
@@ -247,7 +247,7 @@
     <value>La teoría puede ser árida, pero verla en acción es divertido. El valor principal de esta herramienta es la &apos;sincronización en tiempo real&apos;. Cuando seleccionas una nueva tonalidad, el Círculo Cromático, el Círculo de Quintas, las teclas del piano y la notación musical se actualizan al instante. ¡Entenderás inmediatamente por qué Sol Mayor tiene solo un sostenido!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Este es un proyecto plantilla, donde comenzamos la aventura...</value>
+    <value>Este es un proyecto plantilla, donde comenzamos el viaje...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Vista previa de la interfaz de la herramienta</value>
@@ -283,7 +283,7 @@
     <value>¿Por qué está diseñada así la música?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>¿Por qué usar la plantilla de Aiursoft?</value>
+    <value>¿Por qué usar la Plantilla de Aiursoft?</value>
   </data>
 
 </root>

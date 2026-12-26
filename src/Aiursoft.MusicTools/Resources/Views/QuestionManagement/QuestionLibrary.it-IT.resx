@@ -37,7 +37,7 @@
     <value>Bozza</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Non riuscito</value>
+    <value>Fallito</value>
   </data>
   <data name="Legacy — not offered to students" xml:space="preserve">
     <value>Versione precedente — non disponibile agli studenti</value>
@@ -55,7 +55,7 @@
     <value>Anteprima</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>In lavorazione</value>
+    <value>Elaborazione</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Pubblicato</value>

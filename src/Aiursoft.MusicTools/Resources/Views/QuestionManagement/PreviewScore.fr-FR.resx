@@ -46,13 +46,13 @@
     <value>L’importation crée une partition lisible sur le Web sans modifier votre fichier d’origine. La conversion s’effectue en arrière-plan.</value>
   </data>
   <data name="Legacy" xml:space="preserve">
-    <value>Légacy</value>
+    <value>Ancien format</value>
   </data>
   <data name="Play" xml:space="preserve">
     <value>Lire</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Traitement en cours</value>
+    <value>En cours de traitement</value>
   </data>
   <data name="Ready" xml:space="preserve">
     <value>Prêt</value>

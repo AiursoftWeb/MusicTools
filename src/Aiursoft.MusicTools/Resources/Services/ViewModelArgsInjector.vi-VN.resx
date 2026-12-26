@@ -37,7 +37,7 @@
     <value>Ẩn danh</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Các tác vụ nền</value>
+    <value>Các nhiệm vụ nền</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Yêu cầu sai</value>
@@ -112,7 +112,7 @@
     <value>Định âm hòa âm bốn bè</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Cài đặt toàn cục</value>
+    <value>Cài đặt chung</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Trang Chủ</value>
@@ -127,7 +127,7 @@
     <value>Lỗi máy chủ nội bộ</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
-    <value>Máy Tính Khoảng Cách</value>
+    <value>Máy tính quãng âm</value>
   </data>
   <data name="Interval Exam" xml:space="preserve">
     <value>Bài kiểm tra quãng âm</value>
@@ -226,7 +226,7 @@
     <value>Cài đặt</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
-    <value>Điạ nhạc ngắn</value>
+    <value>Ký âm giai điệu ngắn</value>
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>Đăng xuất</value>

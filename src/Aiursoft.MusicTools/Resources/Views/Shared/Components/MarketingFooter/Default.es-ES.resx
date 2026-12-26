@@ -25,7 +25,7 @@
     <value>Aiursoft Music Tools - Te ayudamos a conectar los conceptos abstractos de la teoría musical: la escala cromática, el círculo de quintas y el teclado del piano, permitiéndote realmente &apos;ver&apos; cómo funciona la música.</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Plantilla Aiursoft - Una base moderna, con muchas funciones y altamente extensible para su próxima aplicación web.</value>
+    <value>Aiursoft Template - Una base moderna, con múltiples funciones y altamente extensible para tu próxima aplicación web.</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>Comunidad</value>
@@ -37,10 +37,10 @@
     <value>Documentación</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>Empezar</value>
+    <value>Comenzar</value>
   </data>
   <data name="Github" xml:space="preserve">
-    <value>Github</value>
+    <value>GitHub</value>
   </data>
   <data name="Legal" xml:space="preserve">
     <value>Legal</value>
@@ -58,10 +58,10 @@
     <value>Recursos</value>
   </data>
   <data name="Social" xml:space="preserve">
-    <value>Social</value>
+    <value>Redes sociales</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>Código fuente</value>
+    <value>Código Fuente</value>
   </data>
 
 </root>

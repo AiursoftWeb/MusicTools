@@ -22,7 +22,7 @@
     <value>Rapport approximatif</value>
   </data>
   <data name="Augmented Eighteenth" xml:space="preserve">
-    <value>Dix-huitième augmenté</value>
+    <value>Dix-huitième augmentée</value>
   </data>
   <data name="Augmented Eleventh" xml:space="preserve">
     <value>Onzième augmentée</value>
@@ -64,7 +64,7 @@
     <value>Dix-septième majeure</value>
   </data>
   <data name="Major Seventh" xml:space="preserve">
-    <value>Majeure Septième</value>
+    <value>Septième majeure</value>
   </data>
   <data name="Major Sixteenth" xml:space="preserve">
     <value>Seizième majeure</value>
@@ -73,13 +73,13 @@
     <value>Sixte majeure</value>
   </data>
   <data name="Major Tenth" xml:space="preserve">
-    <value>Dixte majeure</value>
+    <value>Dixième majeure</value>
   </data>
   <data name="Major Third" xml:space="preserve">
     <value>Tierce majeure</value>
   </data>
   <data name="Major Thirteenth" xml:space="preserve">
-    <value>Tredizième majeure</value>
+    <value>Treizième majeure</value>
   </data>
   <data name="Major Twentieth" xml:space="preserve">
     <value>Vingtième majeure</value>
@@ -118,10 +118,10 @@
     <value>Treizième mineure</value>
   </data>
   <data name="Minor Twentieth" xml:space="preserve">
-    <value>Vingtième mineur</value>
+    <value>Vingtième mineure</value>
   </data>
   <data name="Minor Twenty-First" xml:space="preserve">
-    <value>Vingt-et-unième mineur</value>
+    <value>Vingt-et-unième mineure</value>
   </data>
   <data name="Perfect Consonance" xml:space="preserve">
     <value>Consonance parfaite</value>
@@ -142,7 +142,7 @@
     <value>Quarte juste</value>
   </data>
   <data name="Perfect Nineteenth" xml:space="preserve">
-    <value>Dix-neuvième parfait</value>
+    <value>Dix-neuvième juste</value>
   </data>
   <data name="Perfect Octave" xml:space="preserve">
     <value>Octave juste</value>
@@ -151,7 +151,7 @@
     <value>Douzième juste</value>
   </data>
   <data name="Perfect Twenty-Second" xml:space="preserve">
-    <value>Vingt-Deuxième Parfaite</value>
+    <value>Vingt-deuxième juste</value>
   </data>
   <data name="Perfect Unison" xml:space="preserve">
     <value>Unisson juste</value>

@@ -73,7 +73,7 @@
     <value>Prepoznajte najviši i najniži ton</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Ton</value>
+    <value>Ključ</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Poslušajte razliku na: {0}</value>

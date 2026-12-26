@@ -46,7 +46,7 @@
     <value>أضف نغمة واحدة لكل مستوى</value>
   </data>
   <data name="Atonal" xml:space="preserve">
-    <value>لاحِني</value>
+    <value>لا مقامي (أتونالي)</value>
   </data>
   <data name="Bronze" xml:space="preserve">
     <value>برونز</value>
@@ -73,7 +73,7 @@
     <value>الماس</value>
   </data>
   <data name="Diff" xml:space="preserve">
-    <value>الفرق</value>
+    <value>الصعوبة</value>
   </data>
   <data name="Difficulty" xml:space="preserve">
     <value>الصعوبة</value>
@@ -142,7 +142,7 @@
     <value>لا يوجد نقاط</value>
   </data>
   <data name="Notes" xml:space="preserve">
-    <value>الملاحظات</value>
+    <value>النغمات</value>
   </data>
   <data name="Novice" xml:space="preserve">
     <value>مبتدئ</value>

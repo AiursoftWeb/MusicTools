@@ -19,25 +19,25 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Υποστήριξη &quot;Fire-and-forget&quot; για μακροχρόνιες εργασίες (όπως ηλεκτρονικά ταχυδρομεία ή ΤΝ), με διεπαφή χρήστη για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
+    <value>Υποστήριξη "Fire-and-forget" για μακροχρόνιες εργασίες (όπως email ή ΤΝ), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>«Δες» τη Γλώσσα της Μουσικής</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Ένα ενσωματωμένο σύστημα διαχείρισης προσβάσεων με βάση τους ρόλους (RBAC) για λεπτομερή διαχείριση δικαιωμάτων.</value>
+    <value>Ένα ενσωματωμένο σύστημα Έλεγχου Πρόσβασης Βάσει Ρόλων (RBAC) για λεπτομερή διαχείριση δικαιωμάτων.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Μια εντελώς ενσωματωμένη λύση για την εξουσιοδότηση χρηστών και τη διαχείριση προφίλ.</value>
+    <value>Μια πλήρης λύση για την πιστοποίηση χρηστών και τη διαχείριση προφίλ.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>Μια πλήρως ευανάγνωστη διάταξη που φαίνεται εξαιρετικά καλή σε τόσο επιφάνεια εργασίας όσο και σε κινητά συσκευή.</value>
+    <value>Μια πλήρως προσαρμόσιμη διάταξη που φαίνεται εξαιρετική τόσο σε επιτραπέζιους υπολογιστές όσο και σε κινητές συσκευές.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Μια σύγχρονη, πλούσια σε λειτουργίες και υψηλά εκτείσιμη βάση για την επόμενη σας εφαρμογή για το διαδίκτυο.</value>
+    <value>Μια σύγχρονη, πλούσια σε λειτουργίες και εξαιρετικά επεκτάσιμη βάση για την επόμενη εφαρμογή σας στον ιστό.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
-    <value>Ένας επαγγελματικός τονοδείκτης για να σας βοηθήσει να τονίσετε τα μουσικά σας όργανα.</value>
+    <value>Ένα επαγγελματικό χορδιστήρι για να σας βοηθήσει να χορδίσετε τα μουσικά σας όργανα.</value>
   </data>
   <data name="A simple and reliable metronome to help you keep time." xml:space="preserve">
     <value>Ένας απλός και αξιόπιστος μετρονόμος για να σας βοηθήσει να κρατήσετε το ρυθμό.</value>
@@ -46,19 +46,19 @@
     <value>Μεταφράσεις με Τεχνητή Νοημοσύνη</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Όλες οι εξαρτήσεις εγγράφονται αυτόματα και είναι πάντα διαθέσιμες μέσω εισαγωγής διαμέσου κατασκευαστή.</value>
+    <value>Όλες οι εξαρτήσεις καταχωρούνται αυτόματα και είναι πάντα διαθέσιμες μέσω της εισαγωγής στον κατασκευαστή.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
-    <value>Αυτόματο Σκοτεινό Θέμα</value>
+    <value>Αυτόματη Λειτουργία Σκούρου Θέματος</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Αυτόματη Εισαγωγή Εξαρτήσεων</value>
+    <value>Αυτόματη Ενσωμάτωση Εξαρτήσεων</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Αυτόματη Χειρισμός Ζώνης Ώρας</value>
+    <value>Αυτόματος Χειρισμός Ζώνης Ώρας</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Αυτόματη, προωθούμενη από τεχνητή νοημοσύνη μετάφραση σε 28 γλώσσες.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Επεξεργασία εργασιών στο παρασκήνιο</value>
@@ -67,10 +67,10 @@
     <value>Ενσωματωμένη Διαχείριση Χρηστών</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
-    <value>Υπολογίστε μεγάλες κλίμακες και χορδές βασιζόμενοι σε μία βασική νότα.</value>
+    <value>Υπολογίστε μείζονες κλίμακες και συγχορδίες με βάση μια θεμέλιο νότα.</value>
   </data>
   <data name="Calculate minor scales and chords (natural, harmonic, and melodic)." xml:space="preserve">
-    <value>Υπολογίστε μικρές κλίμακες και χορδές (φυσικές, αρμονικές και μελωδικές).</value>
+    <value>Υπολογίστε ελάσσονες κλίμακες και συγχορδίες (φυσική, αρμονική και μελωδική).</value>
   </data>
   <data name="Calculate musical intervals between two notes." xml:space="preserve">
     <value>Υπολογίστε μουσικά διαστήματα μεταξύ δύο νότων.</value>
@@ -82,16 +82,16 @@
     <value>Εκπαίδευση Ακορδών</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Διαθέτει υποστήριξη για Docker για απλοποιημένη και συνεπή μεταφορά.</value>
+    <value>Διαθέτει υποστήριξη Docker για απλοποιημένες και συνεπείς αναπτύξεις.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>Λεπτομερής Εγχειρίδιο</value>
+    <value>Πληρέστερη Τεκμηρίωση</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>Σύνδεση Όλων</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>Έλεγχος Συνέπειας</value>
+    <value>Έλεγχος Συνοχής</value>
   </data>
   <data name="Deconstructing the 12-Tone System" xml:space="preserve">
     <value>Αποδόμηση του Συστήματος των 12 Φθόγγων</value>
@@ -100,16 +100,16 @@
     <value>Αναπτύξτε αποκλειστικά στο UTC, ενώ το σύστημα μετατρέπει και εμφανίζει αυτόματα τις ημερομηνίες στην τοπική ώρα του χρήστη.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Διαμορφωμένο με Docker για εύκολη μεταφόρτωση</value>
+    <value>Έτοιμο για εύκολη ανάπτυξη με Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Δυναμική Γραμμή Πλοήγησης</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Εύκολη αλλαγή μεταξύ παροχέων βάσης δεδομένων, συμπεριλαμβανομένου του SQLite, MySQL, SQL Server και μιας βάσης δεδομένων στη μνήμη για δοκιμές.</value>
+    <value>Εύκολη αλλαγή μεταξύ προμηθευτών βάσης δεδομένων, συμπεριλαμβανομένων του SQLite, MySQL, SQL Server και μιας βάσης δεδομένων στη μνήμη για δοκιμές.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Απλά και εύκολα γράψτε δοκιμές ενσωμάτωσης χρησιμοποιώντας μνήμης βάσεις δεδομένων, προσωρινά συστήματα αρχείων, ενσωματωμένη μοκάριση και πραγματική προσομοίωση αιτήσεων HTTP.</value>
+    <value>Γράψτε εύκολα δοκιμές ενοποίησης χρησιμοποιώντας βάσεις δεδομένων στη μνήμη, προσωρινά συστήματα αρχείων, ενσωματωμένο mocking και προσομοίωση πραγματικών αιτημάτων HTTP.</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>Εξερευνήστε τη Ματζόρε</value>
@@ -118,13 +118,13 @@
     <value>Εξερευνήστε την Ελάσσονα</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Διαθέτει σύστημα διαχείρισης αρχείων ενσωματωμένο στο σύστημα με αυτόματη συμπίεση αβατάρ και προστασία της ιδιωτικότητας.</value>
+    <value>Διαθέτει ένα ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση αβατάρ και προστασία της ιδιωτικότητας.</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>Τετραφωνία</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Διαχειριστείτε επαναλαμβανόμενες εργασίες όπως καθαρισμός και συγχρονισμός με ένα εκτεταμένο GUI για την παρακολούθηση της ιστορίας εκτέλεσης και των καταγραφών.</value>
+    <value>Διαχείριση επαναλαμβανόμενων εργασιών όπως καθαρισμός και συγχρονισμός με ένα εκτεταμένο GUI για την παρακολούθηση της ιστορίας εκτέλεσης και των καταγραφών.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Γεια σου Κόσμε!</value>
@@ -133,10 +133,10 @@
     <value>Αναγνωρίστε τη σωστή μουσική σημειογραφία για τη μελωδία που ακούτε.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Συμπεριλαμβάνει εκτενή δοκιμασία και πρακτικά παραδείγματα για να ξεκινήσετε γρήγορα.</value>
+    <value>Περιλαμβάνει εκτενή τεκμηρίωση και πρακτικά παραδείγματα για να ξεκινήσετε γρήγορα.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
-    <value>Ολοκληρωμένη Διαχείριση Αρχείων</value>
+    <value>Ενσωματωμένη Διαχείριση Αρχείων</value>
   </data>
   <data name="Interval Calculator" xml:space="preserve">
     <value>Υπολογιστής Διαστημάτων</value>
@@ -157,7 +157,7 @@
     <value>Ακούστε το πιάνο και επιλέξτε την παρτιτούρα που ταιριάζει στις ψηλότερες και χαμηλότερες νότες ή αναγνωρίστε τις συγχορδίες και τις αναστροφές τους.</value>
   </data>
   <data name="Major Calculator" xml:space="preserve">
-    <value>Μεγάλος Υπολογιστής</value>
+    <value>Υπολογιστής Μείζονος</value>
   </data>
   <data name="Melody Excerpt Quiz" xml:space="preserve">
     <value>Κουίζ Μελωδικού Αποσπάσματος</value>
@@ -169,10 +169,10 @@
     <value>Μετρονόμος</value>
   </data>
   <data name="Minor Calculator" xml:space="preserve">
-    <value>Μικρός Υπολογιστής</value>
+    <value>Υπολογιστής Ελάσσονος</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
-    <value>Οι μοντέλα ελέγχονται σε επίπεδο πελάτη και εξυπηρετητή βάσει σημειώσεων δεδομένων.</value>
+    <value>Τα μοντέλα ελέγχονται σε επίπεδο πελάτη και εξυπηρετητή βάσει σημειώσεων δεδομένων.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>Υποστήριξη Πολλαπλών Παρόχων Βάσης Δεδομένων</value>
@@ -196,31 +196,31 @@
     <value>Παίξε Τυχαία Μελωδία</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>Προστασία βασισμένη σε ρόλους (RBAC)</value>
+    <value>Εξουσιοδότηση RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Διαβάστε το έγγραφο</value>
+    <value>Διαβάστε την τεκμηρίωση</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Ευέλικτος Σχεδιασμός</value>
+    <value>Προσαρμόσιμος Σχεδιασμός</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
-    <value>Αξιόπιστη Δοκιμή Ενοποίησης</value>
+    <value>Ανθεκτικός Έλεγχος Ενοποίησης</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Διαχείριση Προγραμματισμένων Εργασιών</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Ολοκληρωμένη ενσωμάτωση με οποιοδήποτε προμηθευτή OpenID Connect, με αυτόματη συγχρονισμό ρόλων.</value>
+    <value>Απρόσκοπτη ενσωμάτωση με οποιονδήποτε πάροχο OpenID Connect, με αυτόματο συγχρονισμό ρόλων.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
-    <value>Δικτασία Σύντομης Μελωδίας</value>
+    <value>Υπαγόρευση Σύντομης Μελωδίας</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Έξυπνες Αντικαταστάσεις Ρυθμίσεων</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Έξυπνο σκοτεινό θέμα που προσαρμόζεται στις ρυθμίσεις του συστήματος του χρήστη.</value>
+    <value>Έξυπνη σκοτεινή λειτουργία που προσαρμόζεται στις ρυθμίσεις του συστήματος του χρήστη.</value>
   </data>
   <data name="Start Test" xml:space="preserve">
     <value>Ξεκίνα Τεστ</value>
@@ -232,7 +232,7 @@
     <value>Ξεκινήστε ένα νέο έργο</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Υποστηρίζει και τις δύο μεθόδους, μεταβλητές περιβάλλοντος και ρυθμίσεις που αποθηκεύονται σε βάση δεδομένων, με αυτόματη προτεραιότητα προς τις μεταβλητές περιβάλλοντος για ομαλές επικαλύψεις.</value>
+    <value>Υποστηρίζει τόσο μεταβλητές περιβάλλοντος όσο και ρυθμίσεις που αποθηκεύονται στη βάση δεδομένων, με αυτόματη προτεραιότητα στις μεταβλητές περιβάλλοντος για απρόσκοπτη αντικατάσταση.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Δοκιμάστε την ακοή σας, αναγνωρίζοντας μουσικά διαστήματα.</value>
@@ -241,13 +241,13 @@
     <value>Η Μαγεία του Κύκλου των Πέμπτων</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>Το μενού πλοήγησης προσαρμόζεται αυτόματα βάσει των ρόλων και των επιτροπών του χρήστη.</value>
+    <value>Η γραμμή πλοήγησης προσαρμόζεται αυτόματα με βάση τους ρόλους και τα δικαιώματα των χρηστών.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
-    <value>Η θεωρία μπορεί να είναι ξηρή, αλλά το να την παρακολουθείς σε πράξη είναι διασκεδαστικό. Η βασική αξία αυτού του εργαλείου είναι ο &apos;συγχρονισμός σε πραγματικό χρόνο&apos;. Όταν επιλέγετε μια νέα τονικότητα, ο Χρωματικός Κύκλος, ο Κύκλος των Πέμπτων, τα πλήκτρα του πιάνου και ο μουσικός συμβολισμός ενημερώνονται αμέσως. Θα καταλάβετε αμέσως γιαquoi η Σολ Ματζόρε έχει μόνο ένα δίεση!</value>
+    <value>Η θεωρία μπορεί να είναι ξηρή, αλλά το να την παρακολουθείς σε πράξη είναι διασκεδαστικό. Η βασική αξία αυτού του εργαλείου είναι ο &apos;συγχρονισμός σε πραγματικό χρόνο&apos;. Όταν επιλέγετε μια νέα τονικότητα, ο Χρωματικός Κύκλος, ο Κύκλος των Πέμπτων, τα πλήκτρα του πιάνου και ο μουσικός συμβολισμός ενημερώνονται αμέσως. Θα καταλάβετε αμέσως γιατί η Σολ Μείζονα έχει μόνο μία δίεση!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Αυτό είναι ένα πρότυπο έργο, όπου ξεκινάμε τον περιήγηση...</value>
+    <value>Αυτό είναι ένα πρότυπο έργο, από όπου ξεκινάμε το ταξίδι...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Προεπισκόπηση Διεπαφής Εργαλείου</value>
@@ -256,16 +256,16 @@
     <value>Εργαλεία</value>
   </data>
   <data name="Train your ear by identifying musical chords played on the piano." xml:space="preserve">
-    <value>Εξασκήστε το αυτί σας εντοπίζοντας μουσικά συγγράμματα που παίζονται στο πιάνο.</value>
+    <value>Εξασκήστε το αυτί σας αναγνωρίζοντας μουσικές συγχορδίες που παίζονται στο πιάνο.</value>
   </data>
   <data name="Train your ear by identifying musical intervals played on the piano." xml:space="preserve">
     <value>Εξασκήστε το αυτί σας εντοπίζοντας μουσικά διαστήματα που παίζονται στο πιάνο.</value>
   </data>
   <data name="Tuner" xml:space="preserve">
-    <value>Tuner</value>
+    <value>Χορδιστήρι</value>
   </data>
   <data name="Welcome" xml:space="preserve">
-    <value>Καλώς ήρθατε</value>
+    <value>Καλώς ορίσατε</value>
   </data>
   <data name="Welcome to MusicTools" xml:space="preserve">
     <value>Καλώς ήρθατε στο MusicTools</value>
@@ -283,7 +283,7 @@
     <value>Γιατί η μουσική είναι σχεδιασμένη έτσι;</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Γιατί να χρησιμοποιήσετε το πρότυπο Aiursoft;</value>
+    <value>Γιατί να χρησιμοποιήσετε το Πρότυπο Aiursoft;</value>
   </data>
 
 </root>

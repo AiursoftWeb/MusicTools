@@ -28,7 +28,7 @@
     <value>อนุญาตให้กำหนดหรือลบบทบาทสำหรับผู้ใช้ใดๆ</value>
   </data>
   <data name="Allows managing the score library and quiz questions." xml:space="preserve">
-    <value>อนุญาตให้จัดการคลังคะแนนและคำถามแบบทดสอบ</value>
+    <value>อนุญาตให้จัดการคลังโน้ตเพลงและคำถามแบบทดสอบ</value>
   </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>อนุญาตให้แก้ไขชื่อบทบาทและสิทธิ์ที่กำหนดให้</value>
@@ -43,7 +43,7 @@
     <value>อนุญาตให้ลบบัญชีผู้ใช้อย่างถาวร</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>อนุญาตให้ดูและแก้ไขการตั้งค่าแอปพลิเคชันแบบทั่วไป</value>
+    <value>อนุญาตให้ดูและแก้ไขการตั้งค่าส่วนกลางของแอปพลิเคชัน</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>อนุญาตให้ดูข้อมูลและการตั้งค่าระดับระบบ</value>
@@ -52,7 +52,7 @@
     <value>อนุญาตให้ดูแดชบอร์ดงานหลังบ้านและจัดการงานต่างๆ</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>อนุญาตให้ดูรายการสิทธิ์ทั้งหมดและสิทธิ์ที่มอบให้กับบทบาทและผู้ใช้</value>
+    <value>อนุญาตให้ดูรายการสิทธิ์ทั้งหมดและการกำหนดสิทธิ์ให้กับบทบาทและผู้ใช้</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>อนุญาตให้ดูรายชื่อผู้ใช้ทั้งหมด</value>
@@ -85,13 +85,13 @@
     <value>ให้สิทธิ์ในการรีสตาร์ทอินสแตนซ์แอปพลิเคชัน อาจทำให้เกิดการขัดจังหวะในการให้บริการ แต่การตั้งค่าและแคชทั้งหมดจะถูกโหลดใหม่</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>จัดการการตั้งค่าทั่วโลก</value>
+    <value>จัดการการตั้งค่าส่วนกลาง</value>
   </data>
   <data name="Manage Questions" xml:space="preserve">
     <value>จัดการคำถาม</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>ดูสิทธิ์การเข้าถึง</value>
+    <value>อ่านสิทธิ์</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>อ่านบทบาท</value>

@@ -34,7 +34,7 @@
     <value>Κλείδι Jianpu</value>
   </data>
   <data name="Key Signature" xml:space="preserve">
-    <value>Τονισμός</value>
+    <value>Οπλισμός</value>
   </data>
   <data name="Loop Playback" xml:space="preserve">
     <value>Επανάληψη Αναπαραγωγής</value>
@@ -64,7 +64,7 @@
     <value>Η Χρωματική Κλίμακα εμφανίζει και τις 12 νότες. Οι εσωτερικοί αριθμοί (1-7) επισημαίνουν τις νότες της μινόρεως κλίμακας για την επιλεγμένη τονικότητα.</value>
   </data>
   <data name="The Circle of Fifths organizes keys based on perfect fifths. Rotating this circle demonstrates how keys are related. Each click (a &apos;fifth&apos;) adds or removes one sharp/flat from the key signature." xml:space="preserve">
-    <value>Ο Κύκλος των Πέμπτων οργανώνει τις τονικότητες βάσει των τέλειων πέμπτων. Η περιστροφή αυτού του κύκλου δείχνει πώς οι τονικότητες σχετίζονται μεταξύ τους. Κάθε κλικ (μια «πέμπτη») προσθέτει ή αφαιρεί ένα δίεση/ύφεση από την οπλισμένη σκala.</value>
+    <value>Ο Κύκλος των Πέμπτων οργανώνει τις τονικότητες βάσει των τέλειων πέμπτων. Η περιστροφή αυτού του κύκλου δείχνει πώς οι τονικότητες σχετίζονται μεταξύ τους. Κάθε κλικ (μια «πέμπτη») προσθέτει ή αφαιρεί μία δίεση/ύφεση από τον οπλισμό.</value>
   </data>
   <data name="The Interactive Piano will automatically highlight all the notes (and their scale degrees) for the selected key." xml:space="preserve">
     <value>Το Διαδραστικό Πιάνο θα επισημάνει αυτόματα όλες τις νότες (και τους βαθμούς της κλίμακας) για την επιλεγμένη κλίμακα.</value>
@@ -79,7 +79,7 @@
     <value>Τονική</value>
   </data>
   <data name="Use the &apos;Rotate&apos; buttons under either circle to select a new key." xml:space="preserve">
-    <value>Χρησιμοποιήστε τα κουμπιά &apos;Rotate&apos; κάτω από οποιονδήποτε κύκλο για να επιλέξετε μια νέα κλίμακα.</value>
+    <value>Χρησιμοποιήστε τα κουμπιά «Περιστροφή» κάτω από οποιονδήποτε κύκλο για να επιλέξετε μια νέα τονικότητα.</value>
   </data>
   <data name="Welcome!" xml:space="preserve">
     <value>Καλώς ήρθατε!</value>

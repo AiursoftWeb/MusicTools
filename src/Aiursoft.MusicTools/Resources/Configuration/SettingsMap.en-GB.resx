@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Allow user to adjust nickname</value>
+    <value>Allow User Adjust Nickname</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Allow users to adjust their nickname in the profile management page.</value>
@@ -40,7 +40,7 @@
     <value>Project Name</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>The ICP licence number for China mainland users. Leave empty to hide.</value>
+    <value>The ICP license number for China mainland users. Leave empty to hide.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>The URL of the company or project. E.g. https://www.aiursoft.com</value>

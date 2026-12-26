@@ -46,7 +46,7 @@
     <value>Bereit. Drücken Sie auf „Wiedergabe“, um zuzuhören.</value>
   </data>
   <data name="Replay and compare the scores, or start a new attempt." xml:space="preserve">
-    <value>Hören Sie sich die Aufnahmen erneut an und vergleichen Sie die Ergebnisse, oder starten Sie einen neuen Versuch.</value>
+    <value>Hören Sie sich die Aufnahmen erneut an und vergleichen Sie die Partituren, oder starten Sie einen neuen Versuch.</value>
   </data>
   <data name="Replay target measure" xml:space="preserve">
     <value>Takt erneut abspielen</value>
@@ -55,7 +55,7 @@
     <value>Anfrage fehlgeschlagen ({0})</value>
   </data>
   <data name="Select measure position {0}" xml:space="preserve">
-    <value>Maßposition {0} auswählen</value>
+    <value>Taktposition {0} auswählen</value>
   </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>Auswahl geändert. Audio erneut vorbereiten.</value>
@@ -64,7 +64,7 @@
     <value>Der Ziel-Takt wird abgespielt — hier anhören.</value>
   </data>
   <data name="Target measure: {0}–{1} seconds. You can replay just this measure." xml:space="preserve">
-    <value>Zielmaß: {0}–{1} Sekunden. Sie können nur dieses Maß erneut abspielen.</value>
+    <value>Zieltakt: {0}–{1} Sekunden. Sie können nur diesen Takt erneut abspielen.</value>
   </data>
   <data name="The recording could not be loaded. Start a new attempt or try again later." xml:space="preserve">
     <value>Die Aufnahme konnte nicht geladen werden. Starten Sie einen neuen Versuch oder versuchen Sie es später erneut.</value>

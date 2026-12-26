@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Stöd för &quot;fire-and-forget&quot; för långvariga uppgifter (t.ex. e-post eller AI), med en GUI för köhantering, parallell bearbetning och avbrytning.</value>
+    <value>Stöd för "fire-and-forget" för långvariga uppgifter (t.ex. e-post eller AI), med en GUI för köhantering, parallell bearbetning och avbrott.</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>&apos;Se&apos; musikens språk</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>En inbyggd system för rollbaserad åtkomstkontroll (RBAC) för detaljerad behörighetshantering.</value>
+    <value>Ett inbyggt Role-Based Access Control (RBAC)-system för detaljerad behörighetshantering.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>En komplett lösning för användarautentisering och profilhantering.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>En helt responsiv layout som ser bra ut både på skrivbord och mobilenheter.</value>
+    <value>En helt responsiv layout som ser bra ut på både datorer och mobila enheter.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>En modern, funktionsrik och mycket utbyggbar grund för ditt nästa webbapplikation.</value>
+    <value>En modern, funktionsrik och mycket utbyggbar grund för ditt nästa webbprogram.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>En professionell tonläggare för att hjälpa dig att stämma dina instrument.</value>
@@ -46,16 +46,16 @@
     <value>AI-drivna översättningar</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>All beroenden registreras automatiskt och är alltid tillgängliga via konstruktörsinjektion.</value>
+    <value>Alla beroenden registreras automatiskt och är alltid tillgängliga via konstruktorinjektion.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
-    <value>Automatisk mörkt läge</value>
+    <value>Automatiskt mörkt läge</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Automatisk beroendespridning</value>
+    <value>Automatisk beroendeinjektion</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Automatisk tidszonhantering</value>
+    <value>Automatisk tidszonshantering</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>Automatisk, AI-driven översättning till 28 språk.</value>
@@ -82,16 +82,16 @@
     <value>Akordträning</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Kommer med Docker-stöd för förenklade och konsekventa distributioner.</value>
+    <value>Kommer med Docker-stöd för enklare och konsekventa distributioner.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
-    <value>Utförlig dokumentation</value>
+    <value>Omfattande dokumentation</value>
   </data>
   <data name="Connecting Everything" xml:space="preserve">
     <value>Kopplar samman allt</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>Konsistensvalidering</value>
+    <value>Konsekvensvalidering</value>
   </data>
   <data name="Deconstructing the 12-Tone System" xml:space="preserve">
     <value>Dekonstruerar det 12-tonssystemet</value>
@@ -103,13 +103,13 @@
     <value>Dockeriserat för enkel distribution</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
-    <value>Dynamisk navigeringsfält</value>
+    <value>Dynamiskt navigeringsfält</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Byt enkelt mellan databasleverantörer, inklusive SQLite, MySQL, SQL Server och en minnesdatabas för testning.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Skriv integrerationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulering av verkliga HTTP-begäran.</value>
+    <value>Skriv integrationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulering av verkliga HTTP-begäranden.</value>
   </data>
   <data name="Explore Major" xml:space="preserve">
     <value>Utforska dur</value>
@@ -118,7 +118,7 @@
     <value>Utforska moll</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Har en inbyggd filhanteringslösning med automatisk komprimering av avatarer och integritetsskydd.</value>
+    <value>Har ett inbyggt filhanteringssystem med automatisk komprimering av profilbilder och integritetsskydd.</value>
   </data>
   <data name="Four-Part Harmony" xml:space="preserve">
     <value>Fyrstämningssats</value>
@@ -127,13 +127,13 @@
     <value>Hantera återkommande jobb som rengöring och synkronisering med en omfattande GUI för att övervaka utförandehistorik och loggar.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
-    <value>Hej Värld!</value>
+    <value>Hej Världen!</value>
   </data>
   <data name="Identify the correct musical notation for the melody you hear." xml:space="preserve">
     <value>Identifiera den korrekta musiknotationen för melodin du hör.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Innehåller omfattande dokumentation och praktiska exempel för att snabbt komma igång.</value>
+    <value>Innehåller omfattande dokumentation och praktiska exempel för att du snabbt ska komma igång.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Integrerad filhantering</value>
@@ -190,13 +190,13 @@
     <value>Öppna</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
-    <value>Integration av OpenID Connect</value>
+    <value>OpenID Connect-integration</value>
   </data>
   <data name="Play Random Melody" xml:space="preserve">
     <value>Spela slumpmässig melodi</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC-autentisering</value>
+    <value>RBAC-auktorisering</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Läs dokumentet</value>
@@ -208,16 +208,16 @@
     <value>Robust integreringstestning</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
-    <value>Schemahantering av uppgifter</value>
+    <value>Schemauppgiftshantering</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Smygande integrering med vilken OpenID Connect-leverantör som helst, med automatisk rollsynkronisering.</value>
+    <value>Integrera sömlöst med valfri OpenID Connect-leverantör, med automatisk rollsynkronisering.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Diktat av korta melodier</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Smart Configuration Overrides</value>
+    <value>Smarta konfigurationsåsidosättningar</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Smart mörkt läge som anpassas efter användarens systeminställningar.</value>
@@ -232,7 +232,7 @@
     <value>Starta ett nytt projekt</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Stöder både miljövariabler och inställningar som lagras i databas, med automatisk prioritet till miljövariabler för smidiga åsidosättningar.</value>
+    <value>Stöder både miljövariabler och inställningar som lagras i databasen, med automatisk prioritet till miljövariabler för smidiga åsidosättningar.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Testa ditt öra genom att identifiera musikaliska intervall.</value>
@@ -241,13 +241,13 @@
     <value>Kvintcirkelns magi</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>Navigationsfältet anpassas automatiskt utifrån användarroller och behörigheter.</value>
+    <value>Navigeringsfältet anpassar sig automatiskt baserat på användarroller och behörigheter.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
     <value>Teori kan vara torr, men att se den i aktion är roligt. Kärnvärdet i detta verktyg är &apos;synkronisering i realtid&apos;. När du väljer en ny tonart uppdateras den kromatiska cirkeln, kvintcirkeln, pianotangenterna och notskriften omedelbart. Du kommer direkt att förstå varför G-dur bara har en korsförteckning!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Detta är ett mallprojekt där vi startar utforskaren...</value>
+    <value>Det här är ett mallprojekt, där vi börjar resan...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Förhandsvisning av verktygets gränssnitt</value>
@@ -283,7 +283,7 @@
     <value>Varför är musik utformad på detta sätt?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Varför använda Aiursoft-mallen?</value>
+    <value>Varför använda Aiursoft Template?</value>
   </data>
 
 </root>

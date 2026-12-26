@@ -79,7 +79,7 @@
     <value>Bilgi</value>
   </data>
   <data name="Key" xml:space="preserve">
-    <value>Ton</value>
+    <value>Anahtar</value>
   </data>
   <data name="Listen for the difference at: {0}" xml:space="preserve">
     <value>Farkı şu noktada dinleyin: {0}</value>

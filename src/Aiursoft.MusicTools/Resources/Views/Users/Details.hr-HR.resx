@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Account Details" xml:space="preserve">
-    <value>Podaci o računu</value>
+    <value>Detalji računa</value>
   </data>
   <data name="Assigned Roles" xml:space="preserve">
     <value>Dodijeljene uloge</value>
@@ -28,7 +28,7 @@
     <value>Natrag na popis</value>
   </data>
   <data name="Creation Time" xml:space="preserve">
-    <value>Vrijeme stvaranja</value>
+    <value>Vrijeme kreiranja</value>
   </data>
   <data name="Delete this User" xml:space="preserve">
     <value>Izbriši ovog korisnika</value>
@@ -37,7 +37,7 @@
     <value>Uredi ovog korisnika</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Učinkovite dopušte</value>
+    <value>Važeća dopuštenja</value>
   </data>
   <data name="Profile Details" xml:space="preserve">
     <value>Detalji profila</value>

@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Suporte &quot;fire-and-forget&quot; para tarefas de longa duração (como e-mails ou IA), com interface gráfica para gerenciamento de fila, processamento paralelo e cancelamento.</value>
+    <value>Suporte "fire-and-forget" para tarefas de longa duração (como e-mails ou IA), com uma interface gráfica para gerenciamento de fila, processamento paralelo e cancelamento.</value>
   </data>
   <data name="&apos;See&apos; the Language of Music" xml:space="preserve">
     <value>&apos;Veja&apos; a Linguagem da Música</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Um sistema integrado de Controle de Acesso Baseado em Papéis (RBAC) para gerenciamento de permissões granular.</value>
+    <value>Um sistema integrado de Controle de Acesso Baseado em Funções (RBAC) para gerenciamento de permissões refinado.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Uma solução completa para autenticação de usuário e gerenciamento de perfis.</value>
+    <value>Uma solução completa para autenticação de usuários e gerenciamento de perfis.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>Um layout totalmente responsivo que fica ótimo tanto em dispositivos desktop quanto móveis.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Uma base moderna, com muitos recursos e altamente extensível para o seu próximo aplicativo web.</value>
+    <value>Uma base moderna, rica em recursos e altamente extensível para sua próxima aplicação web.</value>
   </data>
   <data name="A professional tuner to help you tune your instruments." xml:space="preserve">
     <value>Um afinador profissional para ajudá-lo a afinar seus instrumentos.</value>
@@ -43,16 +43,16 @@
     <value>Um metrônomo simples e confiável para ajudá-lo a manter o tempo.</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Traduções com Inteligência Artificial</value>
+    <value>Traduções com IA</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Todas as dependências são registradas automaticamente e sempre disponíveis por meio de injeção de construtor.</value>
+    <value>Todas as dependências são registradas automaticamente e sempre disponíveis via injeção de construtor.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Modo Escuro Automático</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Injeção Automática de Dependências</value>
+    <value>Injeção Automática de Dependência</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Gerenciamento Automático de Fuso Horário</value>
@@ -97,7 +97,7 @@
     <value>Desconstruindo o Sistema de 12 Tons</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Desenvolva exclusivamente em UTC, enquanto o sistema converte e exibe automaticamente as datas no fuso horário local do usuário.</value>
+    <value>Desenvolva exclusivamente em UTC enquanto o sistema converte e exibe automaticamente as datas no fuso horário local do usuário.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
     <value>Dockerizado para Implantação Fácil</value>
@@ -124,16 +124,16 @@
     <value>Harmonia em Quatro Vozes</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Gerencie tarefas recorrentes, como limpeza e sincronização, com uma interface gráfica abrangente para monitorar o histórico de execução e os registros.</value>
+    <value>Gerencie tarefas recorrentes, como limpeza e sincronização, com uma interface gráfica abrangente para monitorar o histórico de execução e os logs.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
-    <value>Olá Mundo!</value>
+    <value>Olá, Mundo!</value>
   </data>
   <data name="Identify the correct musical notation for the melody you hear." xml:space="preserve">
     <value>Identifique a notação musical correta para a melodia que você ouve.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Inclui documentação extensa e exemplos práticos para começar rapidamente.</value>
+    <value>Inclui documentação extensa e exemplos práticos para você começar rapidamente.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Gerenciamento Integrado de Arquivos</value>
@@ -190,7 +190,7 @@
     <value>Abrir</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
-    <value>Integração com OpenID Connect</value>
+    <value>Integração OpenID Connect</value>
   </data>
   <data name="Play Random Melody" xml:space="preserve">
     <value>Tocar Melodia Aleatória</value>
@@ -199,7 +199,7 @@
     <value>Autorização RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
-    <value>Leia o documento</value>
+    <value>Ler a documentação</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Design Responsivo</value>
@@ -211,7 +211,7 @@
     <value>Gerenciamento de Tarefas Agendadas</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Integre-se de forma transparente a qualquer provedor do OpenID Connect, com sincronização automática de funções.</value>
+    <value>Integre-se perfeitamente com qualquer provedor OpenID Connect, com sincronização automática de funções.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Ditado de Melodia Curta</value>
@@ -232,7 +232,7 @@
     <value>Iniciar um novo projeto</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Suporta tanto variáveis de ambiente quanto configurações baseadas em banco de dados, com prioridade automática dada às variáveis de ambiente para substituições sem problemas.</value>
+    <value>Suporta tanto variáveis de ambiente quanto configurações armazenadas em banco de dados, com prioridade automática dada às variáveis de ambiente para substituições sem esforço.</value>
   </data>
   <data name="Test your ear by identifying musical intervals." xml:space="preserve">
     <value>Teste seu ouvido identificando intervalos musicais.</value>
@@ -241,13 +241,13 @@
     <value>A Magia do Círculo de Quintas</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>A barra de navegação se ajusta automaticamente com base nos papéis e permissões do usuário.</value>
+    <value>A barra de navegação ajusta-se automaticamente com base nas funções e permissões do usuário.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
     <value>A teoria pode ser árida, mas vê-la em ação é divertido. O valor central desta ferramenta é a &apos;sincronização em tempo real&apos;. Quando você seleciona uma nova tonalidade, o Círculo Cromático, o Círculo de Quintas, as teclas do piano e a notação na pauta atualizam-se instantaneamente. Você entenderá imediatamente por que o Sol Maior tem apenas um sustenido!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Este é um projeto modelo, onde iniciamos a jornada do viajante...</value>
+    <value>Este é um projeto de modelo, onde iniciamos a jornada...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Visualização da Interface da Ferramenta</value>
@@ -283,7 +283,7 @@
     <value>Por que a música é projetada dessa forma?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>Por que usar o Modelo Aiursoft?</value>
+    <value>Por que usar o Aiursoft Template?</value>
   </data>
 
 </root>

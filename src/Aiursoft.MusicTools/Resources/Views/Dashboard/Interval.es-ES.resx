@@ -82,10 +82,10 @@
     <value>Decimotercera mayor</value>
   </data>
   <data name="Major Twentieth" xml:space="preserve">
-    <value>Veintena mayor</value>
+    <value>Vigésima mayor</value>
   </data>
   <data name="Major Twenty-First" xml:space="preserve">
-    <value>Veintiuna Mayor</value>
+    <value>Vigésima primera mayor</value>
   </data>
   <data name="Minor Fourteenth" xml:space="preserve">
     <value>Décima Cuarta Menor</value>
@@ -121,7 +121,7 @@
     <value>Vigésima menor</value>
   </data>
   <data name="Minor Twenty-First" xml:space="preserve">
-    <value>Veintiuna menor</value>
+    <value>Vigésima primera menor</value>
   </data>
   <data name="Perfect Consonance" xml:space="preserve">
     <value>Consonancia perfecta</value>
@@ -151,7 +151,7 @@
     <value>Duodécima justa</value>
   </data>
   <data name="Perfect Twenty-Second" xml:space="preserve">
-    <value>Veintidósava Perfecta</value>
+    <value>Vigésima segunda justa</value>
   </data>
   <data name="Perfect Unison" xml:space="preserve">
     <value>Unísono Perfecto</value>

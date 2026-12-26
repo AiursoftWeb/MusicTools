@@ -49,7 +49,7 @@
     <value>No se encontraron preguntas. Vaya a la Biblioteca de Partituras para crear una.</value>
   </data>
   <data name="Pitch" xml:space="preserve">
-    <value>Afinación</value>
+    <value>Altura</value>
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Vista previa</value>

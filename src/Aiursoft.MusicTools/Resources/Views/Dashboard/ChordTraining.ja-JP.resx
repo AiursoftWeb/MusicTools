@@ -46,7 +46,7 @@
     <value>正解！</value>
   </data>
   <data name="Diminished 7th" xml:space="preserve">
-    <value>diminished 7th</value>
+    <value>ディミニッシュ7th</value>
   </data>
   <data name="Diminished Triad" xml:space="preserve">
     <value>減三和音</value>
@@ -58,7 +58,7 @@
     <value>第五音</value>
   </data>
   <data name="First Inversion" xml:space="preserve">
-    <value>First Inversion</value>
+    <value>第1転回形</value>
   </data>
   <data name="Half-Diminished 7th" xml:space="preserve">
     <value>半減七和音</value>
@@ -70,7 +70,7 @@
     <value>和音を聞き、その種類を特定してください。</value>
   </data>
   <data name="Major 7th" xml:space="preserve">
-    <value>メジャーセブス</value>
+    <value>メジャー7th</value>
   </data>
   <data name="Major Triad" xml:space="preserve">
     <value>長三和音</value>
@@ -91,7 +91,7 @@
     <value>ランダムな転回</value>
   </data>
   <data name="Random Root" xml:space="preserve">
-    <value>Random Root</value>
+    <value>ランダムなルート音</value>
   </data>
   <data name="Random Scale" xml:space="preserve">
     <value>ランダムスケール</value>
@@ -100,28 +100,28 @@
     <value>ランダムスタート</value>
   </data>
   <data name="Root Position" xml:space="preserve">
-    <value>Root Position</value>
+    <value>基本形</value>
   </data>
   <data name="Root as C" xml:space="preserve">
-    <value>Root as C</value>
+    <value>ルート音をCに固定</value>
   </data>
   <data name="Root note" xml:space="preserve">
     <value>ルート音</value>
   </data>
   <data name="Root position (Root is lowest)" xml:space="preserve">
-    <value>ルートポジション（ルートが最下位）</value>
+    <value>基本形（ルート音が最低音）</value>
   </data>
   <data name="Second Inversion" xml:space="preserve">
-    <value>Second Inversion</value>
+    <value>第2転回形</value>
   </data>
   <data name="Seventh note" xml:space="preserve">
-    <value>7th note</value>
+    <value>第七音</value>
   </data>
   <data name="Start from C" xml:space="preserve">
     <value>Cから始める</value>
   </data>
   <data name="Third Inversion" xml:space="preserve">
-    <value>第三転位</value>
+    <value>第3転回形</value>
   </data>
   <data name="Third note" xml:space="preserve">
     <value>三度音</value>

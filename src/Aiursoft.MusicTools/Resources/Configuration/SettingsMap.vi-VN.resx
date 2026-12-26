@@ -31,16 +31,16 @@
     <value>Tên thương hiệu</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Số ICP</value>
+    <value>Số đăng ký ICP</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Logo Dự Án</value>
+    <value>Logo dự án</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Tên dự án</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Số giấy phép ICP dành cho người dùng Trung Quốc đại lục. Để trống để ẩn.</value>
+    <value>Số giấy phép ICP cho người dùng tại Trung Quốc đại lục. Để trống để ẩn.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>Địa chỉ URL của công ty hoặc dự án. Ví dụ: https://www.aiursoft.com</value>
@@ -52,7 +52,7 @@
     <value>Logo của dự án được hiển thị trong thanh điều hướng và chân trang. Hỗ trợ định dạng jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Tên của dự án được hiển thị trên giao diện người dùng</value>
+    <value>Tên dự án được hiển thị trên giao diện người dùng</value>
   </data>
 
 </root>

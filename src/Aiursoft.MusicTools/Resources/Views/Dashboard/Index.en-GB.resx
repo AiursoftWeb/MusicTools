@@ -31,7 +31,7 @@
     <value>A complete solution for user authentication and profile management.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>A fully responsive layout that looks great on both desktop and mobile devices.</value>
+    <value>A fully responsive layout that looks fantastic on both desktop and mobile devices.</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>A modern, feature-rich, and highly extensible foundation for your next web application.</value>
@@ -46,7 +46,7 @@
     <value>AI-Powered Translations</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>All dependencies are automatically registered and always available via constructor injection.</value>
+    <value>All dependencies are automatically registered and are always available via constructor injection.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Automatic Dark Mode</value>
@@ -64,7 +64,7 @@
     <value>Background Job Processing</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
-    <value>Built-in User Management</value>
+    <value>Integrated User Management</value>
   </data>
   <data name="Calculate major scales and chords based on a root note." xml:space="preserve">
     <value>Calculate major scales and chords based on a root note.</value>
@@ -133,7 +133,7 @@
     <value>Identify the correct musical notation for the melody you hear.</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Includes extensive documentation and practical examples to get you started quickly.</value>
+    <value>Includes comprehensive documentation and practical examples to get you started quickly.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Integrated File Management</value>
@@ -196,7 +196,7 @@
     <value>Play Random Melody</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
-    <value>RBAC Authorization</value>
+    <value>RBAC Authorisation</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Read the documentation</value>
@@ -211,7 +211,7 @@
     <value>Scheduled Task Management</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization.</value>
+    <value>Seamlessly integrate with any OpenID Connect provider, with automatic role synchronisation.</value>
   </data>
   <data name="Short Melody Dictation" xml:space="preserve">
     <value>Short Melody Dictation</value>
@@ -241,13 +241,13 @@
     <value>The Magic of the Circle of Fifths</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>The navigation bar automatically adjusts based on user roles and permissions.</value>
+    <value>The navigation bar automatically adjusts according to user roles and permissions.</value>
   </data>
   <data name="Theory can be dry, but watching it in action is fun. The core value of this tool is &apos;real-time synchronization.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!" xml:space="preserve">
     <value>Music theory can be dry, but watching it in action is brilliant. The core value of this tool is &apos;real-time synchronisation.&apos; When you select a new key, the Chromatic Circle, Circle of Fifths, piano keys, and staff notation update instantly. You&apos;ll immediately understand why G Major has only one sharp!</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>This is a template project, where we start the voyager...</value>
+    <value>This is a template project, where we begin the voyage...</value>
   </data>
   <data name="Tool Interface Preview" xml:space="preserve">
     <value>Tool Interface Preview</value>

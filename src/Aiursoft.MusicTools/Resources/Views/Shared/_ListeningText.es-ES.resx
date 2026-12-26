@@ -55,7 +55,7 @@
     <value>Error en la solicitud ({0})</value>
   </data>
   <data name="Select measure position {0}" xml:space="preserve">
-    <value>Selecciona la posición de la compás {0}</value>
+    <value>Selecciona la posición del compás {0}</value>
   </data>
   <data name="Selection changed. Prepare audio again." xml:space="preserve">
     <value>La selección ha cambiado. Vuelve a preparar el audio.</value>

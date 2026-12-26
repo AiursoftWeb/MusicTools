@@ -31,7 +31,7 @@
     <value>Aanmaakdatum</value>
   </data>
   <data name="Delete" xml:space="preserve">
-    <value>Verwijder</value>
+    <value>Verwijderen</value>
   </data>
   <data name="Draft" xml:space="preserve">
     <value>Concept</value>
@@ -55,7 +55,7 @@
     <value>Voorbeeld</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Verwerking</value>
+    <value>Verwerken</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Gepubliceerd</value>

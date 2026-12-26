@@ -46,7 +46,7 @@
     <value>균등 (1:1)</value>
   </data>
   <data name="Excerpt Preview" xml:space="preserve">
-    <value>간편 보기</value>
+    <value>발췌 미리보기</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>실패</value>
@@ -76,7 +76,7 @@
     <value>연습 열기</value>
   </data>
   <data name="Pitch" xml:space="preserve">
-    <value>음정</value>
+    <value>음높이</value>
   </data>
   <data name="Play" xml:space="preserve">
     <value>재생</value>
@@ -118,7 +118,7 @@
     <value>짧게–길게 (1:3)</value>
   </data>
   <data name="Source Score" xml:space="preserve">
-    <value>원곡 난이도</value>
+    <value>원본 악보</value>
   </data>
   <data name="Start Measure" xml:space="preserve">
     <value>시작 마디</value>

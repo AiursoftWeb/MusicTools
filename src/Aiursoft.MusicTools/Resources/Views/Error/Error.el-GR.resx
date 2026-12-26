@@ -58,13 +58,13 @@
     <value>Η σελίδα που αναζητάτε ίσως να έχει αφαιρεθεί, να έχει αλλάξει όνομα ή να είναι προσωρινά μη διαθέσιμη.</value>
   </data>
   <data name="Try again" xml:space="preserve">
-    <value>Ξαναπροσπάθησε</value>
+    <value>Προσπάθησε ξανά</value>
   </data>
   <data name="We&apos;re sorry, something went wrong while processing your request." xml:space="preserve">
     <value>Συγγνώμη, κάτι πήγε στραβά κατά την επεξεργασία του αιτήματός σας.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>Ο περιηγητής σας έστειλε μια αίτηση που αυτός ο διακομιστής δεν μπόρεσε να καταλάβει.</value>
+    <value>Ο περιηγητής σας έστειλε αίτημα που αυτός ο διακομιστής δεν μπόρεσε να κατανοήσει.</value>
   </data>
 
 </root>

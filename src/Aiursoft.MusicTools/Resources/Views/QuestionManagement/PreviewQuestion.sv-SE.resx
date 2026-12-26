@@ -49,7 +49,7 @@
     <value>Utdragsförhandsvisning</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Misslyckad</value>
+    <value>Misslyckades</value>
   </data>
   <data name="I auditioned every version in context. Each is musically plausible, audibly distinct, and suitable to be selected as the answer." xml:space="preserve">
     <value>Jag har lyssnat igenom varje version i sitt sammanhang. Varje version är musikaliskt rimlig, tydligt urskiljbar att höra och lämplig att väljas som svar.</value>
@@ -82,7 +82,7 @@
     <value>Spela</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Bearbetning</value>
+    <value>Bearbetar</value>
   </data>
   <data name="Published" xml:space="preserve">
     <value>Publicerad</value>
